@@ -3136,7 +3136,7 @@ URL: https://araujo19con.github.io/questaodiaria/prova-teorica-cnh/
 Atualizado em: 2026-12-07
 Prova teórica da CNH 2026: 30 questões, 20 acertos, uma hora e tentativas sem limite pela Resolução Contran 1.020/2025. Questões grátis do CTB comentadas.
 
-Seções: Quantas questões e quantos acertos tem a prova teórica da CNH? | A prova teórica da CNH pode ser feita de casa? | Quantas vezes posso refazer a prova teórica? | Como estudar para a prova teórica em poucos dias? | 10 regras do CTB para memorizar | Teste-se com questões do CTB | Amostra grátis e material completo | Perguntas frequentes
+Seções: Quantas questões e quantos acertos tem a prova teórica da CNH? | A prova teórica da CNH pode ser feita de casa? | Quantas vezes posso refazer a prova teórica? | Como estudar para a prova teórica em poucos dias? | 10 regras do CTB para memorizar | Teste-se com questões do CTB | Leia também | Amostra grátis e material completo | Perguntas frequentes
 P: Quantas questões tem a prova teórica da CNH?
 R: A Resolução Contran 1.020/2025 prevê 30 questões objetivas, com quatro alternativas e uma correta (arts. 31 e 33, § 1º).
 P: Quantos acertos são necessários para passar?
@@ -3152,6 +3152,32 @@ R: Do Banco Nacional de Questões mantido pela União, que deve ficar disponíve
 P: O que mais cai na prova teórica?
 R: Legislação de trânsito (CTB), sinalização, direção defensiva, primeiros socorros, meio ambiente e mecânica básica. O material daqui cobre a parte de legislação do CTB.
 
+## CNH sem autoescola: o que mudou para tirar a primeira habilitação
+URL: https://araujo19con.github.io/questaodiaria/prova-teorica-cnh/cnh-sem-autoescola/
+Atualizado em: 2026-12-07
+CNH sem autoescola obrigatória: curso teórico sem carga mínima, 2 horas de aula prática, carro próprio no exame. O que a Resolução Contran 1.020/2025 diz.
+
+Seções: Curso teórico: onde fazer | Aulas práticas: mínimo de duas horas | Provas | Leia também | Amostra grátis e material completo | Perguntas frequentes
+P: A autoescola ainda é obrigatória para tirar a CNH?
+R: Não. O curso teórico pode ser feito na Senatran, em autoescola ou em outras entidades (art. 20), e as aulas práticas podem ser com instrutor autônomo (art. 36).
+P: Quantas horas de aula prática são obrigatórias?
+R: No mínimo duas horas, contínuas ou fracionadas (art. 38). Para A e B ao mesmo tempo, duas horas em cada categoria.
+P: Posso fazer o exame prático com meu próprio carro?
+R: Sim. O veículo do exame pode ser do Detran ou do candidato, inclusive de terceiros (art. 44), desde que atenda às condições de circulação e segurança.
+
+## Exame prático da CNH: como funciona a pontuação
+URL: https://araujo19con.github.io/questaodiaria/prova-teorica-cnh/exame-pratico-pontuacao/
+Atualizado em: 2026-12-07
+No exame de direção da CNH, o candidato começa com zero e reprova acima de 10 pontos. Pesos por infração e regras da Resolução Contran 1.020/2025.
+
+Seções: Peso de cada infração no exame | Como o exame é conduzido | Se reprovar | Leia também | Amostra grátis e material completo | Perguntas frequentes
+P: Quantos pontos reprovam no exame prático da CNH?
+R: Mais de 10 pontos. O candidato é aprovado com nota não superior a 10 (Resolução Contran 1.020/2025, art. 47).
+P: Quanto vale cada falta no exame de direção?
+R: Leve vale 1, média 2, grave 4 e gravíssima 6 pontos (art. 45, § 1º).
+P: Posso refazer o exame prático no mesmo dia?
+R: Sim, se houver disponibilidade operacional (art. 47, § 3º). A segunda tentativa pode ser agendada sem taxa adicional (art. 47, § 2º).
+
 ## Prova teórica da CNH no Paraná: duração, reteste e o que mudou
 URL: https://araujo19con.github.io/questaodiaria/prova-teorica-cnh/parana/
 Atualizado em: 2026-12-07
@@ -3166,6 +3192,71 @@ P: O primeiro reteste é gratuito no Paraná?
 R: O Detran-PR informa que a gratuidade do primeiro reteste prevista na resolução ainda não é aplicada, pendente de manifestação da PGE-PR. Confirme no site do Detran-PR.
 P: As questões do Paraná são as do banco nacional?
 R: Segundo o Detran-PR, as questões da prova ainda não estão sincronizadas com o banco nacional.
+
+## Primeira habilitação em 2026: o passo a passo oficial
+URL: https://araujo19con.github.io/questaodiaria/prova-teorica-cnh/passo-a-passo-primeira-habilitacao/
+Atualizado em: 2026-12-07
+Primeira habilitação passo a passo pela Resolução Contran 1.020/2025: requisitos, curso, biometria, provas, aulas práticas e Permissão.
+
+Seções: Requisitos | As etapas, na ordem | Onde a maioria tropeça | Leia também | Amostra grátis e material completo | Perguntas frequentes
+P: Qual a ordem para tirar a primeira habilitação?
+R: Requerimento, curso teórico, biometria, exames médico e psicológico, prova teórica, Licença de Aprendizagem, aulas práticas, exame de direção e Permissão para Dirigir (Resolução Contran 1.020/2025, arts. 15 a 48).
+P: Quais os requisitos para tirar a CNH?
+R: Ser penalmente imputável, saber ler e escrever, ter documento de identificação e CPF (art. 17).
+P: Quando recebo a CNH definitiva?
+R: Depois de um ano de Permissão para Dirigir sem infração grave ou gravíssima e sem reincidência em infração média (CTB, art. 148, § 3º).
+
+## Pontos na CNH: quanto vale cada infração e quando a carteira é suspensa
+URL: https://araujo19con.github.io/questaodiaria/prova-teorica-cnh/pontos-na-cnh/
+Atualizado em: 2026-12-07
+Gravíssima 7, grave 5, média 4, leve 3 pontos. Suspensão com 20, 30 ou 40 pontos em 12 meses. Regras do CTB que caem na prova teórica da CNH.
+
+Seções: Pontos por infração (CTB, art. 259) | Quando o direito de dirigir é suspenso (CTB, art. 261, I) | E quem está na Permissão para Dirigir? | Não confunda com a nota do exame prático | Leia também | Amostra grátis e material completo | Perguntas frequentes
+P: Quantos pontos vale uma infração gravíssima?
+R: Sete pontos (CTB, art. 259, I).
+P: Com quantos pontos a CNH é suspensa?
+R: Com 20 pontos em 12 meses se houver duas ou mais gravíssimas, 30 se houver uma e 40 se não houver nenhuma (CTB, art. 261, I).
+P: O que acontece se eu cometer infração grave na Permissão para Dirigir?
+R: Não recebe a CNH definitiva ao fim do ano e precisa reiniciar o processo de habilitação (CTB, art. 148, §§ 3º e 4º).
+
+## Dá para fazer a prova teórica da CNH de casa?
+URL: https://araujo19con.github.io/questaodiaria/prova-teorica-cnh/prova-teorica-de-casa/
+Atualizado em: 2026-12-07
+A Resolução Contran 1.020/2025 permite prova teórica da CNH remota, com monitoramento eletrônico. Veja quem decide o formato e as regras da prova.
+
+Seções: Os três jeitos de aplicar a prova | Quem decide se a minha prova será remota? | Regras que valem em qualquer formato | Leia também | Amostra grátis e material completo | Perguntas frequentes
+P: A prova teórica da CNH pode ser online?
+R: Pode, se o Detran do seu estado adotar a forma remota, que é feita em local e horário escolhidos pelo candidato com monitoramento eletrônico (Resolução Contran 1.020/2025, art. 32).
+P: Posso consultar material durante a prova remota?
+R: Não. A prova é individual e é vedado recorrer a qualquer tipo de consulta (art. 31, § 2º).
+P: Como o Detran confirma que sou eu fazendo a prova?
+R: Por validação biométrica com os dados coletados na abertura do processo (art. 27).
+
+## Quantas questões de cada matéria caem na prova teórica da CNH?
+URL: https://araujo19con.github.io/questaodiaria/prova-teorica-cnh/quantas-questoes-de-cada-materia/
+Atualizado em: 2026-12-07
+A prova teórica da CNH tem 30 questões do Banco Nacional de Questões. Veja o que a Resolução Contran 1.020/2025 diz sobre a divisão por matéria e o que estudar.
+
+Seções: O que a regra oficial diz sobre a prova | Então quantas questões são de legislação, sinalização e direção defensiva? | Como dividir o estudo sem a tabela oficial | Leia também | Amostra grátis e material completo | Perguntas frequentes
+P: Quantas questões tem a prova teórica da CNH?
+R: Trinta questões de múltipla escolha, com quatro alternativas e uma correta (Resolução Contran 1.020/2025, arts. 31 e 33, § 1º).
+P: Existe uma divisão oficial de questões por matéria?
+R: A resolução diz que as 30 questões serão distribuídas conforme critérios da Senatran, mas não traz a tabela no próprio texto.
+P: O banco de questões é público?
+R: Sim. O art. 33, § 6º, determina que o Banco Nacional de Questões fique disponível para a sociedade nos canais oficiais da Senatran.
+
+## Reprovei na prova teórica da CNH: e agora?
+URL: https://araujo19con.github.io/questaodiaria/prova-teorica-cnh/reprovei-na-prova-teorica/
+Atualizado em: 2026-12-07
+Reprovou na prova teórica do Detran? Pela Resolução Contran 1.020/2025 não há limite de tentativas e a segunda é sem taxa adicional.
+
+Seções: O que diz a regra nacional | E no meu estado? | Como estudar para a próxima tentativa | Leia também | Amostra grátis e material completo | Perguntas frequentes
+P: Quantas vezes posso fazer a prova teórica da CNH?
+R: Não há limite de tentativas até a aprovação (Resolução Contran 1.020/2025, art. 34, § 1º).
+P: Preciso pagar de novo se reprovar na prova teórica?
+R: A segunda tentativa pode ser feita sem cobrança de taxas adicionais (art. 34, § 1º). A partir da terceira, vale a taxa fixada pelo Detran do seu estado (art. 26).
+P: Quantos acertos preciso para passar?
+R: Vinte acertos em trinta questões (art. 34).
 
 ## Prova teórica da CNH no Rio Grande do Sul: taxa, duração e reteste
 URL: https://araujo19con.github.io/questaodiaria/prova-teorica-cnh/rio-grande-do-sul/

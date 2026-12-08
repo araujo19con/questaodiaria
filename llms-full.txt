@@ -4362,3 +4362,35 @@ P: Até quando o relatório de desempenho do PLS é enviado ao CNJ?
 R: Até 28 de fevereiro do ano seguinte, pelo PLS-Jud (art. 10-A, § 3º).
 P: Qual a meta de neutralidade de carbono da Res. CNJ 400?
 R: Alcançar a neutralidade de carbono até 2030 (art. 24).
+
+## Which US licensing exams does Questão Diária cover?
+URL: https://araujo19con.github.io/questaodiaria/us/
+Atualizado em: 2026-12-08
+Independent study guides in English for US state licensing exams, written from the official law texts. First guide: the New York notary public exam.
+
+Seções: Available guides | Frequently asked questions
+P: Are these guides official?
+R: No. They are independent study materials, not affiliated with or endorsed by any state agency or exam provider. They are not courses and issue no certificate.
+P: What do the guides contain?
+R: A summary by topic, a table of numbers, common traps and original practice questions, each explanation quoting the official text it relies on.
+
+## New York Notary Public Exam: what does the Notary Public License Law actually ask?
+URL: https://araujo19con.github.io/questaodiaria/us/new-york-notary-exam/
+Atualizado em: 2026-12-08
+What the New York notary public exam covers, per the official License Law booklet: fees, term, acknowledgments, oaths, identity and e-notarization.
+
+Seções: What the official booklet covers | Numbers candidates mix up | Try five practice questions | The study guide | Frequently asked questions
+P: What is on the New York notary public exam?
+R: The Department of State says the exam is multiple choice and its topics include license law, general terms and the duties and functions of a notary public, as outlined in the "Notary Public License Law" booklet. Applicants have 1 hour, counted from the end of the instructions.
+P: How much does the New York notary exam cost?
+R: $15 for each exam, paid on the exam date by check, money order, MasterCard or Visa; cash is not accepted and the fee is non-refundable. The commission application is a separate $60 fee.
+P: Do I need to register for the notary exam?
+R: Outside New York City the written exam is walk-in, first come, first served, with no pre-registration. For New York City sites the Department of State says you must be pre-registered. Check the current schedule on dos.ny.gov.
+P: What should I bring to the notary exam?
+R: A current government-issued photo ID with signature, the $15 fee and two #2 pencils. Books, notes and other reference materials are not allowed at the exam center.
+P: How is the notary exam scored?
+R: Results are reported only as passed or failed, with no numerical score, and are valid for two years. If you fail, you may retake the exam on another date. The official notice does not state the number of questions or a passing percentage.
+P: Who is exempt from the New York notary exam?
+R: New York attorneys and court clerks of the Unified Court System are exempt from the examination, according to the Department of State.
+P: Is this study guide official?
+R: No. It is independent study material, not affiliated with or endorsed by the New York Department of State. It is not a course and issues no certificate.

@@ -6,6 +6,24 @@
  "feed_url": "https://araujo19con.github.io/questaodiaria/feed.json",
  "items": [
   {
+   "id": "https://araujo19con.github.io/questaodiaria/us/new-york-notary-exam/",
+   "url": "https://araujo19con.github.io/questaodiaria/us/new-york-notary-exam/",
+   "title": "NY Notary Public Exam: what the License Law asks",
+   "summary": "What the New York notary public exam covers, per the official License Law booklet: fees, term, acknowledgments, oaths, identity and e-notarization.",
+   "date_published": "2026-12-08T12:00:00Z",
+   "date_modified": "2026-12-08T12:00:00Z",
+   "image": "https://araujo19con.github.io/questaodiaria/img/pins-auto/us-new-york-notary-exam.jpg"
+  },
+  {
+   "id": "https://araujo19con.github.io/questaodiaria/us/",
+   "url": "https://araujo19con.github.io/questaodiaria/us/",
+   "title": "Study guides for US licensing exams",
+   "summary": "Independent study guides in English for US state licensing exams, written from the official law texts. First guide: the New York notary public exam.",
+   "date_published": "2026-12-08T12:00:00Z",
+   "date_modified": "2026-12-08T12:00:00Z",
+   "image": "https://araujo19con.github.io/questaodiaria/img/pins-auto/us.jpg"
+  },
+  {
    "id": "https://araujo19con.github.io/questaodiaria/trt8/resolucao-cnj-400-2021-sustentabilidade-resumo/",
    "url": "https://araujo19con.github.io/questaodiaria/trt8/resolucao-cnj-400-2021-sustentabilidade-resumo/",
    "title": "Resolução CNJ 400/2021 resumida: PLS, prazos e Comissão Gestora",
@@ -526,24 +544,6 @@
    "date_published": "2026-12-08T12:00:00Z",
    "date_modified": "2026-12-08T12:00:00Z",
    "image": "https://araujo19con.github.io/questaodiaria/img/capa-pack-previdenciario.jpg"
-  },
-  {
-   "id": "https://araujo19con.github.io/questaodiaria/posts-para-advogados/ideias/loas/",
-   "url": "https://araujo19con.github.io/questaodiaria/posts-para-advogados/ideias/loas/",
-   "title": "Ideias de posts para advogado de Assistência Social (LOAS e BPC): 10 temas",
-   "summary": "10 ideias de post informativo para advogados de Assistência Social (LOAS e BPC), cada uma com a base legal e uma legenda de exemplo, dentro do Provimento 205/2021.",
-   "date_published": "2026-12-08T12:00:00Z",
-   "date_modified": "2026-12-08T12:00:00Z",
-   "image": "https://araujo19con.github.io/questaodiaria/img/capa-pack-loas.jpg"
-  },
-  {
-   "id": "https://araujo19con.github.io/questaodiaria/posts-para-advogados/ideias/lgpd/",
-   "url": "https://araujo19con.github.io/questaodiaria/posts-para-advogados/ideias/lgpd/",
-   "title": "Ideias de posts para advogado de LGPD (proteção de dados): 10 temas",
-   "summary": "10 ideias de post informativo para advogados de LGPD (proteção de dados), cada uma com a base legal e uma legenda de exemplo, dentro do Provimento 205/2021.",
-   "date_published": "2026-12-08T12:00:00Z",
-   "date_modified": "2026-12-08T12:00:00Z",
-   "image": "https://araujo19con.github.io/questaodiaria/img/capa-pack-lgpd.jpg"
   }
  ]
 }

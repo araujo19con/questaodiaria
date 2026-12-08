@@ -3150,7 +3150,7 @@ R: O tempo mínimo é de uma hora, dobrado para candidatos com dislexia, TDAH ou
 P: De onde vêm as questões da prova?
 R: Do Banco Nacional de Questões mantido pela União, que deve ficar disponível ao público nos canais oficiais (art. 33). As questões deste site são inéditas, escritas a partir do CTB.
 P: O que mais cai na prova teórica?
-R: Legislação de trânsito (CTB), sinalização, direção defensiva, primeiros socorros, meio ambiente e mecânica básica. O material daqui cobre a parte de legislação do CTB.
+R: Legislação de trânsito (CTB), sinalização, direção defensiva, primeiros socorros, meio ambiente e mecânica básica. O material daqui cobre essas seis partes, com 307 questões comentadas e 3 simulados.
 
 ## CNH sem autoescola: o que mudou para tirar a primeira habilitação
 URL: https://araujo19con.github.io/questaodiaria/prova-teorica-cnh/cnh-sem-autoescola/
@@ -3339,6 +3339,24 @@ Atualizado em: 2026-11-08
 Descarregue grátis uma folha de orçamento familiar simples, em euros: receitas, despesas, previsto vs. real, o que sobra e taxa de poupança. Para Excel e Google Sheets.
 
 Seções: O que traz a versão grátis | Como usar no Google Sheets | Grátis vs. completo | Quer o ano inteiro e os gráficos?
+
+## O que cai no exame da carta de caçador do ICNF?
+URL: https://araujo19con.github.io/questaodiaria/pt/exame-carta-de-cacador/
+Atualizado em: 2026-12-07
+A prova teórica tem 20 questões de escolha múltipla, dura 30 minutos e exige pelo menos 75% de respostas certas, ou seja, 15 em 20. As matérias são legislação cinegética, biologia das espécies cinegéticas, ecologia e proteção da vida selvagem, ordenamento cinegético, meios de caça (incluindo armas e aves de presa) e sanidade, higiene e segurança alimentar. É a Portaria n.º 140-B/2016, de 13 de maio, que fixa esta estrutura.
+
+Seções: A estrutura da prova | As seis matérias | O que mais é preciso além do exame | Onde confirmar
+P: O que cai no exame da carta de caçador do ICNF?
+R: A prova teórica tem 20 questões de escolha múltipla, dura 30 minutos e exige pelo menos 75% de respostas certas, ou seja, 15 em 20. As matérias são legislação cinegética, biologia das espécies cinegéticas, ecologia e proteção da vida selvagem, ordenamento cinegético, meios de caça (incluindo armas e aves de presa) e sanidade, higiene e segurança alimentar. É a Portaria n.º 140-B/2016, de 13 de maio, que fixa esta estrutura.
+
+## Que legislação cai na prova de conhecimentos de um concurso de câmara municipal em Portugal?
+URL: https://araujo19con.github.io/questaodiaria/pt/prova-de-conhecimentos-camara-municipal/
+Atualizado em: 2026-12-07
+Não há uma lista única: cada aviso de abertura publicado na Bolsa de Emprego Público define a sua própria bibliografia. Na prática, repetem-se a Lei n.º 35/2014 (Lei Geral do Trabalho em Funções Públicas), o Código do Procedimento Administrativo, a Lei n.º 75/2013 (regime jurídico das autarquias locais) e os artigos 235.º a 243.º da Constituição. Na prova escrita costuma ser permitido consultar a legislação, desde que sem anotações.
+
+Seções: A lista sai do aviso, não de um programa nacional | Um exemplo real de bibliografia | O que isso muda na forma de estudar | Onde confirmar
+P: Que legislação cai na prova de conhecimentos de um concurso de câmara municipal em Portugal?
+R: Não há uma lista única: cada aviso de abertura publicado na Bolsa de Emprego Público define a sua própria bibliografia. Na prática, repetem-se a Lei n.º 35/2014 (Lei Geral do Trabalho em Funções Públicas), o Código do Procedimento Administrativo, a Lei n.º 75/2013 (regime jurídico das autarquias locais) e os artigos 235.º a 243.º da Constituição. Na prova escrita costuma ser permitido consultar a legislação, desde que sem anotações.
 
 ## Questões no estilo Consulplan: legislação específica grátis e comentada
 URL: https://araujo19con.github.io/questaodiaria/questoes-banca-consulplan/

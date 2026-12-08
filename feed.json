@@ -1,0 +1,549 @@
+{
+ "version": "https://jsonfeed.org/version/1.1",
+ "title": "Questão Diária: novidades",
+ "language": "pt-BR",
+ "home_page_url": "https://araujo19con.github.io/questaodiaria/",
+ "feed_url": "https://araujo19con.github.io/questaodiaria/feed.json",
+ "items": [
+  {
+   "id": "https://araujo19con.github.io/questaodiaria/trt8/resolucao-cnj-400-2021-sustentabilidade-resumo/",
+   "url": "https://araujo19con.github.io/questaodiaria/trt8/resolucao-cnj-400-2021-sustentabilidade-resumo/",
+   "title": "Resolução CNJ 400/2021 resumida: PLS, prazos e Comissão Gestora",
+   "summary": "Res. CNJ 400/2021: PLS, revisão a cada 2 anos, Comissão Gestora, prazos do PLS-Jud e neutralidade de carbono até 2030, com o artigo de cada regra.",
+   "date_published": "2026-12-08T12:00:00Z",
+   "date_modified": "2026-12-08T12:00:00Z",
+   "image": "https://araujo19con.github.io/questaodiaria/img/capa-trt8.jpg"
+  },
+  {
+   "id": "https://araujo19con.github.io/questaodiaria/trt8/regimento-interno-trt8-composicao-eleicao-pleno/",
+   "url": "https://araujo19con.github.io/questaodiaria/trt8/regimento-interno-trt8-composicao-eleicao-pleno/",
+   "title": "Regimento Interno do TRT-8: composição, eleição e Tribunal Pleno",
+   "summary": "Composição do TRT-8 (23 Desembargadores), eleição de Presidente, Vice e Corregedor e quórum do Tribunal Pleno no Regimento Interno.",
+   "date_published": "2026-12-08T12:00:00Z",
+   "date_modified": "2026-12-08T12:00:00Z",
+   "image": "https://araujo19con.github.io/questaodiaria/img/capa-trt8.jpg"
+  },
+  {
+   "id": "https://araujo19con.github.io/questaodiaria/trt8/codigo-etica-servidores-trt8-res-88-2012/",
+   "url": "https://araujo19con.github.io/questaodiaria/trt8/codigo-etica-servidores-trt8-res-88-2012/",
+   "title": "Código de Ética do TRT-8 (Res. 88/2012): vedações e presentes",
+   "summary": "Vedações, presentes e brindes, quarentena e Comitê de Ética e Integridade no Código de Ética do TRT-8 (Res. TRT8 88/2012), com o artigo de cada regra.",
+   "date_published": "2026-12-08T12:00:00Z",
+   "date_modified": "2026-12-08T12:00:00Z",
+   "image": "https://araujo19con.github.io/questaodiaria/img/capa-trt8.jpg"
+  },
+  {
+   "id": "https://araujo19con.github.io/questaodiaria/trt8/assedio-discriminacao-trt8-resolucao-65-2025/",
+   "url": "https://araujo19con.github.io/questaodiaria/trt8/assedio-discriminacao-trt8-resolucao-65-2025/",
+   "title": "Assédio no TRT-8: Resolução 65/2025, prazos e subcomitês",
+   "summary": "Res. TRT8 65/2025: retaliação, subcomitês, 20 horas de capacitação, apuração em 30 dias e Semana de Combate, com o artigo de cada regra.",
+   "date_published": "2026-12-08T12:00:00Z",
+   "date_modified": "2026-12-08T12:00:00Z",
+   "image": "https://araujo19con.github.io/questaodiaria/img/capa-trt8.jpg"
+  },
+  {
+   "id": "https://araujo19con.github.io/questaodiaria/trilha-concursos-goias/",
+   "url": "https://araujo19con.github.io/questaodiaria/trilha-concursos-goias/",
+   "title": "Concursos em Goiás 2026/2027: provas, bancas e legislação",
+   "summary": "Calendário dos concursos de Câmaras e do TCE-GO em Goiás com prova de dezembro de 2026 a março de 2027: data, banca e legislação de cada um.",
+   "date_published": "2026-12-08T12:00:00Z",
+   "date_modified": "2026-12-08T12:00:00Z",
+   "image": "https://araujo19con.github.io/questaodiaria/img/capa-camara-cristalina.jpg"
+  },
+  {
+   "id": "https://araujo19con.github.io/questaodiaria/tribunais/",
+   "url": "https://araujo19con.github.io/questaodiaria/tribunais/",
+   "title": "Concursos de Tribunal: legislação e questões comentadas",
+   "summary": "Concurso de Tribunal (TRT e outros): Regimento Interno, Código de Ética, resoluções do CNJ e do CSJT e direitos da pessoa com deficiência em resumos e questões.",
+   "date_published": "2026-12-08T12:00:00Z",
+   "date_modified": "2026-12-08T12:00:00Z",
+   "image": "https://araujo19con.github.io/questaodiaria/img/logo.png"
+  },
+  {
+   "id": "https://araujo19con.github.io/questaodiaria/sobre/",
+   "url": "https://araujo19con.github.io/questaodiaria/sobre/",
+   "title": "Sobre o Questão Diária Concursos: como o material é feito e conferido",
+   "summary": "Quem faz o Questão Diária Concursos, como os resumos e as questões são produzidos, como cada artigo é conferido com o texto oficial e o que o material não promete.",
+   "date_published": "2026-12-08T12:00:00Z",
+   "date_modified": "2026-12-08T12:00:00Z",
+   "image": "https://araujo19con.github.io/questaodiaria/img/logo.png"
+  },
+  {
+   "id": "https://araujo19con.github.io/questaodiaria/recurso-multa-transito/",
+   "url": "https://araujo19con.github.io/questaodiaria/recurso-multa-transito/",
+   "title": "Como recorrer de multa de trânsito: prazos e passo a passo",
+   "summary": "Entenda as etapas do processo de multa de trânsito, os prazos de notificação, quando o auto é arquivado e como recorrer sem pagar antes, com os artigos do CTB.",
+   "date_published": "2026-12-08T12:00:00Z",
+   "date_modified": "2026-12-08T12:00:00Z",
+   "image": "https://araujo19con.github.io/questaodiaria/img/logo.png"
+  },
+  {
+   "id": "https://araujo19con.github.io/questaodiaria/questoes-banca-selecon/",
+   "url": "https://araujo19con.github.io/questaodiaria/questoes-banca-selecon/",
+   "title": "Questões no estilo Selecon grátis: legislação específica comentada",
+   "summary": "20 questões grátis comentadas no estilo Selecon para 2 concursos com prova prevista, com gabarito, trecho da lei e amostra em PDF.",
+   "date_published": "2026-12-08T12:00:00Z",
+   "date_modified": "2026-12-08T12:00:00Z",
+   "image": "https://araujo19con.github.io/questaodiaria/img/logo.png"
+  },
+  {
+   "id": "https://araujo19con.github.io/questaodiaria/questoes-banca-itame/",
+   "url": "https://araujo19con.github.io/questaodiaria/questoes-banca-itame/",
+   "title": "Questões no estilo ITAME grátis: legislação específica comentada",
+   "summary": "25 questões grátis comentadas no estilo ITAME para 3 concursos com prova prevista, com gabarito, trecho da lei e amostra em PDF.",
+   "date_published": "2026-12-08T12:00:00Z",
+   "date_modified": "2026-12-08T12:00:00Z",
+   "image": "https://araujo19con.github.io/questaodiaria/img/logo.png"
+  },
+  {
+   "id": "https://araujo19con.github.io/questaodiaria/questoes-banca-fgv/",
+   "url": "https://araujo19con.github.io/questaodiaria/questoes-banca-fgv/",
+   "title": "Questões no estilo FGV grátis: legislação específica comentada",
+   "summary": "20 questões grátis comentadas no estilo FGV para 2 concursos com prova prevista, com gabarito, trecho da lei e amostra em PDF.",
+   "date_published": "2026-12-08T12:00:00Z",
+   "date_modified": "2026-12-08T12:00:00Z",
+   "image": "https://araujo19con.github.io/questaodiaria/img/logo.png"
+  },
+  {
+   "id": "https://araujo19con.github.io/questaodiaria/questoes-banca-fcc/",
+   "url": "https://araujo19con.github.io/questaodiaria/questoes-banca-fcc/",
+   "title": "Questões no estilo FCC grátis: legislação específica comentada",
+   "summary": "20 questões grátis comentadas no estilo FCC para 2 concursos com prova prevista, com gabarito, trecho da lei e amostra em PDF.",
+   "date_published": "2026-12-08T12:00:00Z",
+   "date_modified": "2026-12-08T12:00:00Z",
+   "image": "https://araujo19con.github.io/questaodiaria/img/logo.png"
+  },
+  {
+   "id": "https://araujo19con.github.io/questaodiaria/questoes-banca-consulplan/",
+   "url": "https://araujo19con.github.io/questaodiaria/questoes-banca-consulplan/",
+   "title": "Questões no estilo Consulplan grátis: legislação específica comentada",
+   "summary": "15 questões grátis comentadas no estilo Consulplan para 2 concursos com prova prevista, com gabarito, trecho da lei e amostra em PDF.",
+   "date_published": "2026-12-08T12:00:00Z",
+   "date_modified": "2026-12-08T12:00:00Z",
+   "image": "https://araujo19con.github.io/questaodiaria/img/logo.png"
+  },
+  {
+   "id": "https://araujo19con.github.io/questaodiaria/pt/prova-de-conhecimentos-camara-municipal/",
+   "url": "https://araujo19con.github.io/questaodiaria/pt/prova-de-conhecimentos-camara-municipal/",
+   "title": "Que legislação cai na prova de conhecimentos de um concurso de câmara municipal em Portugal?",
+   "summary": "Não há uma lista única: cada aviso de abertura publicado na Bolsa de Emprego Público define a sua própria bibliografia. Na prática, repetem-se a Lei n.º 35/2014 (Lei Geral do Trabalho em Funções Públicas), o Código do Procedimento Administrativo, a Lei n.º 75/2013 (regime jurídico das autarquias locais) e os artigos 235.º a 243.º da Constituição. Na prova escrita costuma ser permitido consultar a legislação, desde que sem anotações.",
+   "date_published": "2026-12-08T12:00:00Z",
+   "date_modified": "2026-12-08T12:00:00Z",
+   "image": "https://araujo19con.github.io/questaodiaria/img/logo.png"
+  },
+  {
+   "id": "https://araujo19con.github.io/questaodiaria/pt/exame-carta-de-cacador/",
+   "url": "https://araujo19con.github.io/questaodiaria/pt/exame-carta-de-cacador/",
+   "title": "O que cai no exame da carta de caçador do ICNF?",
+   "summary": "A prova teórica tem 20 questões de escolha múltipla, dura 30 minutos e exige pelo menos 75% de respostas certas, ou seja, 15 em 20. As matérias são legislação cinegética, biologia das espécies cinegéticas, ecologia e proteção da vida selvagem, ordenamento cinegético, meios de caça (incluindo armas e aves de presa) e sanidade, higiene e segurança alimentar. É a Portaria n.º 140-B/2016, de 13 de maio, que fixa esta estrutura.",
+   "date_published": "2026-12-08T12:00:00Z",
+   "date_modified": "2026-12-08T12:00:00Z",
+   "image": "https://araujo19con.github.io/questaodiaria/img/logo.png"
+  },
+  {
+   "id": "https://araujo19con.github.io/questaodiaria/prova-teorica-cnh/rio-grande-do-sul/",
+   "url": "https://araujo19con.github.io/questaodiaria/prova-teorica-cnh/rio-grande-do-sul/",
+   "title": "Prova teórica da CNH no RS: taxa, tempo e reteste (Detran-RS)",
+   "summary": "Prova teórica da CNH no Rio Grande do Sul: taxa de R$ 55,93, 60 minutos, prova eletrônica no CFC e reteste no dia seguinte, conforme o Detran-RS.",
+   "date_published": "2026-12-08T12:00:00Z",
+   "date_modified": "2026-12-08T12:00:00Z",
+   "image": "https://araujo19con.github.io/questaodiaria/img/capa-prova-teorica-cnh.png"
+  },
+  {
+   "id": "https://araujo19con.github.io/questaodiaria/prova-teorica-cnh/reprovei-na-prova-teorica/",
+   "url": "https://araujo19con.github.io/questaodiaria/prova-teorica-cnh/reprovei-na-prova-teorica/",
+   "title": "Reprovei na prova teórica da CNH: quantas vezes posso refazer?",
+   "summary": "Reprovou na prova teórica do Detran? Pela Resolução Contran 1.020/2025 não há limite de tentativas e a segunda é sem taxa adicional.",
+   "date_published": "2026-12-08T12:00:00Z",
+   "date_modified": "2026-12-08T12:00:00Z",
+   "image": "https://araujo19con.github.io/questaodiaria/img/capa-prova-teorica-cnh.png"
+  },
+  {
+   "id": "https://araujo19con.github.io/questaodiaria/prova-teorica-cnh/quantas-questoes-de-cada-materia/",
+   "url": "https://araujo19con.github.io/questaodiaria/prova-teorica-cnh/quantas-questoes-de-cada-materia/",
+   "title": "Quantas questões de cada matéria caem na prova teórica da CNH?",
+   "summary": "A prova teórica da CNH tem 30 questões do Banco Nacional de Questões. Veja o que a Resolução Contran 1.020/2025 diz sobre a divisão por matéria e o que estudar.",
+   "date_published": "2026-12-08T12:00:00Z",
+   "date_modified": "2026-12-08T12:00:00Z",
+   "image": "https://araujo19con.github.io/questaodiaria/img/capa-prova-teorica-cnh.png"
+  },
+  {
+   "id": "https://araujo19con.github.io/questaodiaria/prova-teorica-cnh/prova-teorica-de-casa/",
+   "url": "https://araujo19con.github.io/questaodiaria/prova-teorica-cnh/prova-teorica-de-casa/",
+   "title": "Prova teórica da CNH de casa: como funciona a prova remota",
+   "summary": "A Resolução Contran 1.020/2025 permite prova teórica da CNH remota, com monitoramento eletrônico. Veja quem decide o formato e as regras da prova.",
+   "date_published": "2026-12-08T12:00:00Z",
+   "date_modified": "2026-12-08T12:00:00Z",
+   "image": "https://araujo19con.github.io/questaodiaria/img/capa-prova-teorica-cnh.png"
+  },
+  {
+   "id": "https://araujo19con.github.io/questaodiaria/prova-teorica-cnh/pontos-na-cnh/",
+   "url": "https://araujo19con.github.io/questaodiaria/prova-teorica-cnh/pontos-na-cnh/",
+   "title": "Pontos na CNH: quantos pontos vale cada infração e quando suspende",
+   "summary": "Gravíssima 7, grave 5, média 4, leve 3 pontos. Suspensão com 20, 30 ou 40 pontos em 12 meses. Regras do CTB que caem na prova teórica da CNH.",
+   "date_published": "2026-12-08T12:00:00Z",
+   "date_modified": "2026-12-08T12:00:00Z",
+   "image": "https://araujo19con.github.io/questaodiaria/img/capa-prova-teorica-cnh.png"
+  },
+  {
+   "id": "https://araujo19con.github.io/questaodiaria/prova-teorica-cnh/passo-a-passo-primeira-habilitacao/",
+   "url": "https://araujo19con.github.io/questaodiaria/prova-teorica-cnh/passo-a-passo-primeira-habilitacao/",
+   "title": "Passo a passo para tirar a primeira habilitação em 2026",
+   "summary": "Primeira habilitação passo a passo pela Resolução Contran 1.020/2025: requisitos, curso, biometria, provas, aulas práticas e Permissão.",
+   "date_published": "2026-12-08T12:00:00Z",
+   "date_modified": "2026-12-08T12:00:00Z",
+   "image": "https://araujo19con.github.io/questaodiaria/img/capa-prova-teorica-cnh.png"
+  },
+  {
+   "id": "https://araujo19con.github.io/questaodiaria/prova-teorica-cnh/parana/",
+   "url": "https://araujo19con.github.io/questaodiaria/prova-teorica-cnh/parana/",
+   "title": "Prova teórica da CNH no Paraná: regras e reteste (Detran-PR)",
+   "summary": "Prova teórica da CNH no Paraná: 30 questões, 20 acertos, 60 minutos e como está o reteste gratuito na transição da Resolução Contran 1.020/2025.",
+   "date_published": "2026-12-08T12:00:00Z",
+   "date_modified": "2026-12-08T12:00:00Z",
+   "image": "https://araujo19con.github.io/questaodiaria/img/capa-prova-teorica-cnh.png"
+  },
+  {
+   "id": "https://araujo19con.github.io/questaodiaria/prova-teorica-cnh/exame-pratico-pontuacao/",
+   "url": "https://araujo19con.github.io/questaodiaria/prova-teorica-cnh/exame-pratico-pontuacao/",
+   "title": "Exame prático da CNH: quantos pontos reprovam e como é a nota",
+   "summary": "No exame de direção da CNH, o candidato começa com zero e reprova acima de 10 pontos. Pesos por infração e regras da Resolução Contran 1.020/2025.",
+   "date_published": "2026-12-08T12:00:00Z",
+   "date_modified": "2026-12-08T12:00:00Z",
+   "image": "https://araujo19con.github.io/questaodiaria/img/capa-prova-teorica-cnh.png"
+  },
+  {
+   "id": "https://araujo19con.github.io/questaodiaria/prova-teorica-cnh/cnh-sem-autoescola/",
+   "url": "https://araujo19con.github.io/questaodiaria/prova-teorica-cnh/cnh-sem-autoescola/",
+   "title": "CNH sem autoescola: o que mudou com a Resolução Contran 1.020/2025",
+   "summary": "CNH sem autoescola obrigatória: curso teórico sem carga mínima, 2 horas de aula prática, carro próprio no exame. O que a Resolução Contran 1.020/2025 diz.",
+   "date_published": "2026-12-08T12:00:00Z",
+   "date_modified": "2026-12-08T12:00:00Z",
+   "image": "https://araujo19con.github.io/questaodiaria/img/capa-prova-teorica-cnh.png"
+  },
+  {
+   "id": "https://araujo19con.github.io/questaodiaria/prova-teorica-cnh/",
+   "url": "https://araujo19con.github.io/questaodiaria/prova-teorica-cnh/",
+   "title": "Prova teórica da CNH 2026: quantas questões e quantos acertos",
+   "summary": "Prova teórica da CNH 2026: 30 questões, 20 acertos, uma hora e tentativas sem limite pela Resolução Contran 1.020/2025. Questões grátis do CTB comentadas.",
+   "date_published": "2026-12-08T12:00:00Z",
+   "date_modified": "2026-12-08T12:00:00Z",
+   "image": "https://araujo19con.github.io/questaodiaria/img/capa-prova-teorica-cnh.png"
+  },
+  {
+   "id": "https://araujo19con.github.io/questaodiaria/posts-para-advogados/provimento-205-2021-o-que-advogado-pode-postar-instagram/",
+   "url": "https://araujo19con.github.io/questaodiaria/posts-para-advogados/provimento-205-2021-o-que-advogado-pode-postar-instagram/",
+   "title": "Provimento 205/2021: o que o advogado pode e não pode postar no Instagram",
+   "summary": "Guia em linguagem simples sobre o que o Provimento 205/2021 da OAB permite e veda na publicidade do advogado nas redes sociais. Material independente.",
+   "date_published": "2026-12-08T12:00:00Z",
+   "date_modified": "2026-12-08T12:00:00Z",
+   "image": "https://araujo19con.github.io/questaodiaria/img/capa-clube-posts-advogados.jpg"
+  },
+  {
+   "id": "https://araujo19con.github.io/questaodiaria/posts-para-advogados/packs/trabalho/",
+   "url": "https://araujo19con.github.io/questaodiaria/posts-para-advogados/packs/trabalho/",
+   "title": "Posts para advogados: Direito do Trabalho (CLT), 30 posts editáveis",
+   "summary": "30 posts editáveis de Direito do Trabalho (CLT) para o Instagram do escritório, com legenda pronta e o artigo de lei em cada um. Veja 3 de amostra e os 30 temas.",
+   "date_published": "2026-12-08T12:00:00Z",
+   "date_modified": "2026-12-08T12:00:00Z",
+   "image": "https://araujo19con.github.io/questaodiaria/img/capa-pack-trabalho.jpg"
+  },
+  {
+   "id": "https://araujo19con.github.io/questaodiaria/posts-para-advogados/packs/sucessoes/",
+   "url": "https://araujo19con.github.io/questaodiaria/posts-para-advogados/packs/sucessoes/",
+   "title": "Posts para advogados: Direito das Sucessões, 30 posts editáveis",
+   "summary": "30 posts editáveis de Direito das Sucessões para o Instagram do escritório, com legenda pronta e o artigo de lei em cada um. Veja 3 de amostra e os 30 temas.",
+   "date_published": "2026-12-08T12:00:00Z",
+   "date_modified": "2026-12-08T12:00:00Z",
+   "image": "https://araujo19con.github.io/questaodiaria/img/capa-pack-sucessoes.jpg"
+  },
+  {
+   "id": "https://araujo19con.github.io/questaodiaria/posts-para-advogados/packs/respcivil/",
+   "url": "https://araujo19con.github.io/questaodiaria/posts-para-advogados/packs/respcivil/",
+   "title": "Posts para advogados: Responsabilidade Civil, 30 posts editáveis",
+   "summary": "30 posts editáveis de Responsabilidade Civil para o Instagram do escritório, com legenda pronta e o artigo de lei em cada um. Veja 3 de amostra e os 30 temas.",
+   "date_published": "2026-12-08T12:00:00Z",
+   "date_modified": "2026-12-08T12:00:00Z",
+   "image": "https://araujo19con.github.io/questaodiaria/img/capa-pack-respcivil.jpg"
+  },
+  {
+   "id": "https://araujo19con.github.io/questaodiaria/posts-para-advogados/packs/reais/",
+   "url": "https://araujo19con.github.io/questaodiaria/posts-para-advogados/packs/reais/",
+   "title": "Posts para advogados: Direitos Reais, 30 posts editáveis",
+   "summary": "30 posts editáveis de Direitos Reais para o Instagram do escritório, com legenda pronta e o artigo de lei em cada um. Veja 3 de amostra e os 30 temas.",
+   "date_published": "2026-12-08T12:00:00Z",
+   "date_modified": "2026-12-08T12:00:00Z",
+   "image": "https://araujo19con.github.io/questaodiaria/img/capa-pack-reais.jpg"
+  },
+  {
+   "id": "https://araujo19con.github.io/questaodiaria/posts-para-advogados/packs/processo-civil/",
+   "url": "https://araujo19con.github.io/questaodiaria/posts-para-advogados/packs/processo-civil/",
+   "title": "Posts para advogados: Processo Civil (CPC), 30 posts editáveis",
+   "summary": "30 posts editáveis de Processo Civil (CPC) para o Instagram do escritório, com legenda pronta e o artigo de lei em cada um. Veja 3 de amostra e os 30 temas.",
+   "date_published": "2026-12-08T12:00:00Z",
+   "date_modified": "2026-12-08T12:00:00Z",
+   "image": "https://araujo19con.github.io/questaodiaria/img/capa-pack-processo-civil.jpg"
+  },
+  {
+   "id": "https://araujo19con.github.io/questaodiaria/posts-para-advogados/packs/previdenciario/",
+   "url": "https://araujo19con.github.io/questaodiaria/posts-para-advogados/packs/previdenciario/",
+   "title": "Posts para advogados: Previdenciário (Lei 8.213), 30 posts editáveis",
+   "summary": "30 posts editáveis de Previdenciário (Lei 8.213) para o Instagram do escritório, com legenda pronta e o artigo de lei em cada um. Veja 3 de amostra e os 30 temas.",
+   "date_published": "2026-12-08T12:00:00Z",
+   "date_modified": "2026-12-08T12:00:00Z",
+   "image": "https://araujo19con.github.io/questaodiaria/img/capa-pack-previdenciario.jpg"
+  },
+  {
+   "id": "https://araujo19con.github.io/questaodiaria/posts-para-advogados/packs/loas/",
+   "url": "https://araujo19con.github.io/questaodiaria/posts-para-advogados/packs/loas/",
+   "title": "Posts para advogados: Assistência Social (LOAS e BPC), 30 posts editáveis",
+   "summary": "30 posts editáveis de Assistência Social (LOAS e BPC) para o Instagram do escritório, com legenda pronta e o artigo de lei em cada um. Veja 3 de amostra e os 30 temas.",
+   "date_published": "2026-12-08T12:00:00Z",
+   "date_modified": "2026-12-08T12:00:00Z",
+   "image": "https://araujo19con.github.io/questaodiaria/img/capa-pack-loas.jpg"
+  },
+  {
+   "id": "https://araujo19con.github.io/questaodiaria/posts-para-advogados/packs/lgpd/",
+   "url": "https://araujo19con.github.io/questaodiaria/posts-para-advogados/packs/lgpd/",
+   "title": "Posts para advogados: LGPD (proteção de dados), 30 posts editáveis",
+   "summary": "30 posts editáveis de LGPD (proteção de dados) para o Instagram do escritório, com legenda pronta e o artigo de lei em cada um. Veja 3 de amostra e os 30 temas.",
+   "date_published": "2026-12-08T12:00:00Z",
+   "date_modified": "2026-12-08T12:00:00Z",
+   "image": "https://araujo19con.github.io/questaodiaria/img/capa-pack-lgpd.jpg"
+  },
+  {
+   "id": "https://araujo19con.github.io/questaodiaria/posts-para-advogados/packs/imobiliario/",
+   "url": "https://araujo19con.github.io/questaodiaria/posts-para-advogados/packs/imobiliario/",
+   "title": "Posts para advogados: Imobiliário e Locação (Lei 8.245), 30 posts editáveis",
+   "summary": "30 posts editáveis de Imobiliário e Locação (Lei 8.245) para o Instagram do escritório, com legenda pronta e o artigo de lei em cada um. Veja 3 de amostra e os 30 temas.",
+   "date_published": "2026-12-08T12:00:00Z",
+   "date_modified": "2026-12-08T12:00:00Z",
+   "image": "https://araujo19con.github.io/questaodiaria/img/capa-pack-imobiliario.jpg"
+  },
+  {
+   "id": "https://araujo19con.github.io/questaodiaria/posts-para-advogados/packs/familia/",
+   "url": "https://araujo19con.github.io/questaodiaria/posts-para-advogados/packs/familia/",
+   "title": "Posts para advogados: Direito de Família (Código Civil), 30 posts editáveis",
+   "summary": "30 posts editáveis de Direito de Família (Código Civil) para o Instagram do escritório, com legenda pronta e o artigo de lei em cada um. Veja 3 de amostra e os 30 temas.",
+   "date_published": "2026-12-08T12:00:00Z",
+   "date_modified": "2026-12-08T12:00:00Z",
+   "image": "https://araujo19con.github.io/questaodiaria/img/capa-pack-familia.jpg"
+  },
+  {
+   "id": "https://araujo19con.github.io/questaodiaria/posts-para-advogados/packs/empresarial/",
+   "url": "https://araujo19con.github.io/questaodiaria/posts-para-advogados/packs/empresarial/",
+   "title": "Posts para advogados: Direito Empresarial, 30 posts editáveis",
+   "summary": "30 posts editáveis de Direito Empresarial para o Instagram do escritório, com legenda pronta e o artigo de lei em cada um. Veja 3 de amostra e os 30 temas.",
+   "date_published": "2026-12-08T12:00:00Z",
+   "date_modified": "2026-12-08T12:00:00Z",
+   "image": "https://araujo19con.github.io/questaodiaria/img/capa-pack-empresarial.jpg"
+  },
+  {
+   "id": "https://araujo19con.github.io/questaodiaria/posts-para-advogados/packs/eca/",
+   "url": "https://araujo19con.github.io/questaodiaria/posts-para-advogados/packs/eca/",
+   "title": "Posts para advogados: Criança e Adolescente (ECA), 30 posts editáveis",
+   "summary": "30 posts editáveis de Criança e Adolescente (ECA) para o Instagram do escritório, com legenda pronta e o artigo de lei em cada um. Veja 3 de amostra e os 30 temas.",
+   "date_published": "2026-12-08T12:00:00Z",
+   "date_modified": "2026-12-08T12:00:00Z",
+   "image": "https://araujo19con.github.io/questaodiaria/img/capa-pack-eca.jpg"
+  },
+  {
+   "id": "https://araujo19con.github.io/questaodiaria/posts-para-advogados/packs/consumidor/",
+   "url": "https://araujo19con.github.io/questaodiaria/posts-para-advogados/packs/consumidor/",
+   "title": "Posts para advogados: Direito do Consumidor (CDC), 30 posts editáveis",
+   "summary": "30 posts editáveis de Direito do Consumidor (CDC) para o Instagram do escritório, com legenda pronta e o artigo de lei em cada um. Veja 3 de amostra e os 30 temas.",
+   "date_published": "2026-12-08T12:00:00Z",
+   "date_modified": "2026-12-08T12:00:00Z",
+   "image": "https://araujo19con.github.io/questaodiaria/img/capa-pack-consumidor.jpg"
+  },
+  {
+   "id": "https://araujo19con.github.io/questaodiaria/posts-para-advogados/packs/civil/",
+   "url": "https://araujo19con.github.io/questaodiaria/posts-para-advogados/packs/civil/",
+   "title": "Posts para advogados: Direito Civil (Contratos), 30 posts editáveis",
+   "summary": "30 posts editáveis de Direito Civil (Contratos) para o Instagram do escritório, com legenda pronta e o artigo de lei em cada um. Veja 3 de amostra e os 30 temas.",
+   "date_published": "2026-12-08T12:00:00Z",
+   "date_modified": "2026-12-08T12:00:00Z",
+   "image": "https://araujo19con.github.io/questaodiaria/img/capa-pack-civil.jpg"
+  },
+  {
+   "id": "https://araujo19con.github.io/questaodiaria/posts-para-advogados/ideias/trabalho/",
+   "url": "https://araujo19con.github.io/questaodiaria/posts-para-advogados/ideias/trabalho/",
+   "title": "Ideias de posts para advogado de Direito do Trabalho (CLT): 10 temas",
+   "summary": "10 ideias de post informativo para advogados de Direito do Trabalho (CLT), cada uma com a base legal e uma legenda de exemplo, dentro do Provimento 205/2021.",
+   "date_published": "2026-12-08T12:00:00Z",
+   "date_modified": "2026-12-08T12:00:00Z",
+   "image": "https://araujo19con.github.io/questaodiaria/img/capa-pack-trabalho.jpg"
+  },
+  {
+   "id": "https://araujo19con.github.io/questaodiaria/posts-para-advogados/ideias/sucessoes/",
+   "url": "https://araujo19con.github.io/questaodiaria/posts-para-advogados/ideias/sucessoes/",
+   "title": "Ideias de posts para advogado de Direito das Sucessões: 10 temas",
+   "summary": "10 ideias de post informativo para advogados de Direito das Sucessões, cada uma com a base legal e uma legenda de exemplo, dentro do Provimento 205/2021.",
+   "date_published": "2026-12-08T12:00:00Z",
+   "date_modified": "2026-12-08T12:00:00Z",
+   "image": "https://araujo19con.github.io/questaodiaria/img/capa-pack-sucessoes.jpg"
+  },
+  {
+   "id": "https://araujo19con.github.io/questaodiaria/posts-para-advogados/ideias/respcivil/",
+   "url": "https://araujo19con.github.io/questaodiaria/posts-para-advogados/ideias/respcivil/",
+   "title": "Ideias de posts para advogado de Responsabilidade Civil: 10 temas",
+   "summary": "10 ideias de post informativo para advogados de Responsabilidade Civil, cada uma com a base legal e uma legenda de exemplo, dentro do Provimento 205/2021.",
+   "date_published": "2026-12-08T12:00:00Z",
+   "date_modified": "2026-12-08T12:00:00Z",
+   "image": "https://araujo19con.github.io/questaodiaria/img/capa-pack-respcivil.jpg"
+  },
+  {
+   "id": "https://araujo19con.github.io/questaodiaria/posts-para-advogados/ideias/reais/",
+   "url": "https://araujo19con.github.io/questaodiaria/posts-para-advogados/ideias/reais/",
+   "title": "Ideias de posts para advogado de Direitos Reais: 10 temas",
+   "summary": "10 ideias de post informativo para advogados de Direitos Reais, cada uma com a base legal e uma legenda de exemplo, dentro do Provimento 205/2021.",
+   "date_published": "2026-12-08T12:00:00Z",
+   "date_modified": "2026-12-08T12:00:00Z",
+   "image": "https://araujo19con.github.io/questaodiaria/img/capa-pack-reais.jpg"
+  },
+  {
+   "id": "https://araujo19con.github.io/questaodiaria/posts-para-advogados/ideias/processo-civil/",
+   "url": "https://araujo19con.github.io/questaodiaria/posts-para-advogados/ideias/processo-civil/",
+   "title": "Ideias de posts para advogado de Processo Civil (CPC): 10 temas",
+   "summary": "10 ideias de post informativo para advogados de Processo Civil (CPC), cada uma com a base legal e uma legenda de exemplo, dentro do Provimento 205/2021.",
+   "date_published": "2026-12-08T12:00:00Z",
+   "date_modified": "2026-12-08T12:00:00Z",
+   "image": "https://araujo19con.github.io/questaodiaria/img/capa-pack-processo-civil.jpg"
+  },
+  {
+   "id": "https://araujo19con.github.io/questaodiaria/posts-para-advogados/ideias/previdenciario/",
+   "url": "https://araujo19con.github.io/questaodiaria/posts-para-advogados/ideias/previdenciario/",
+   "title": "Ideias de posts para advogado de Previdenciário (Lei 8.213): 10 temas",
+   "summary": "10 ideias de post informativo para advogados de Previdenciário (Lei 8.213), cada uma com a base legal e uma legenda de exemplo, dentro do Provimento 205/2021.",
+   "date_published": "2026-12-08T12:00:00Z",
+   "date_modified": "2026-12-08T12:00:00Z",
+   "image": "https://araujo19con.github.io/questaodiaria/img/capa-pack-previdenciario.jpg"
+  },
+  {
+   "id": "https://araujo19con.github.io/questaodiaria/posts-para-advogados/ideias/loas/",
+   "url": "https://araujo19con.github.io/questaodiaria/posts-para-advogados/ideias/loas/",
+   "title": "Ideias de posts para advogado de Assistência Social (LOAS e BPC): 10 temas",
+   "summary": "10 ideias de post informativo para advogados de Assistência Social (LOAS e BPC), cada uma com a base legal e uma legenda de exemplo, dentro do Provimento 205/2021.",
+   "date_published": "2026-12-08T12:00:00Z",
+   "date_modified": "2026-12-08T12:00:00Z",
+   "image": "https://araujo19con.github.io/questaodiaria/img/capa-pack-loas.jpg"
+  },
+  {
+   "id": "https://araujo19con.github.io/questaodiaria/posts-para-advogados/ideias/lgpd/",
+   "url": "https://araujo19con.github.io/questaodiaria/posts-para-advogados/ideias/lgpd/",
+   "title": "Ideias de posts para advogado de LGPD (proteção de dados): 10 temas",
+   "summary": "10 ideias de post informativo para advogados de LGPD (proteção de dados), cada uma com a base legal e uma legenda de exemplo, dentro do Provimento 205/2021.",
+   "date_published": "2026-12-08T12:00:00Z",
+   "date_modified": "2026-12-08T12:00:00Z",
+   "image": "https://araujo19con.github.io/questaodiaria/img/capa-pack-lgpd.jpg"
+  },
+  {
+   "id": "https://araujo19con.github.io/questaodiaria/posts-para-advogados/ideias/imobiliario/",
+   "url": "https://araujo19con.github.io/questaodiaria/posts-para-advogados/ideias/imobiliario/",
+   "title": "Ideias de posts para advogado de Imobiliário e Locação (Lei 8.245): 10 temas",
+   "summary": "10 ideias de post informativo para advogados de Imobiliário e Locação (Lei 8.245), cada uma com a base legal e uma legenda de exemplo, dentro do Provimento 205/2021.",
+   "date_published": "2026-12-08T12:00:00Z",
+   "date_modified": "2026-12-08T12:00:00Z",
+   "image": "https://araujo19con.github.io/questaodiaria/img/capa-pack-imobiliario.jpg"
+  },
+  {
+   "id": "https://araujo19con.github.io/questaodiaria/posts-para-advogados/ideias/familia/",
+   "url": "https://araujo19con.github.io/questaodiaria/posts-para-advogados/ideias/familia/",
+   "title": "Ideias de posts para advogado de Direito de Família (Código Civil): 10 temas",
+   "summary": "10 ideias de post informativo para advogados de Direito de Família (Código Civil), cada uma com a base legal e uma legenda de exemplo, dentro do Provimento 205/2021.",
+   "date_published": "2026-12-08T12:00:00Z",
+   "date_modified": "2026-12-08T12:00:00Z",
+   "image": "https://araujo19con.github.io/questaodiaria/img/capa-pack-familia.jpg"
+  },
+  {
+   "id": "https://araujo19con.github.io/questaodiaria/posts-para-advogados/ideias/empresarial/",
+   "url": "https://araujo19con.github.io/questaodiaria/posts-para-advogados/ideias/empresarial/",
+   "title": "Ideias de posts para advogado de Direito Empresarial: 10 temas",
+   "summary": "10 ideias de post informativo para advogados de Direito Empresarial, cada uma com a base legal e uma legenda de exemplo, dentro do Provimento 205/2021.",
+   "date_published": "2026-12-08T12:00:00Z",
+   "date_modified": "2026-12-08T12:00:00Z",
+   "image": "https://araujo19con.github.io/questaodiaria/img/capa-pack-empresarial.jpg"
+  },
+  {
+   "id": "https://araujo19con.github.io/questaodiaria/posts-para-advogados/ideias/eca/",
+   "url": "https://araujo19con.github.io/questaodiaria/posts-para-advogados/ideias/eca/",
+   "title": "Ideias de posts para advogado de Criança e Adolescente (ECA): 10 temas",
+   "summary": "10 ideias de post informativo para advogados de Criança e Adolescente (ECA), cada uma com a base legal e uma legenda de exemplo, dentro do Provimento 205/2021.",
+   "date_published": "2026-12-08T12:00:00Z",
+   "date_modified": "2026-12-08T12:00:00Z",
+   "image": "https://araujo19con.github.io/questaodiaria/img/capa-pack-eca.jpg"
+  },
+  {
+   "id": "https://araujo19con.github.io/questaodiaria/posts-para-advogados/ideias/consumidor/",
+   "url": "https://araujo19con.github.io/questaodiaria/posts-para-advogados/ideias/consumidor/",
+   "title": "Ideias de posts para advogado de Direito do Consumidor (CDC): 10 temas",
+   "summary": "10 ideias de post informativo para advogados de Direito do Consumidor (CDC), cada uma com a base legal e uma legenda de exemplo, dentro do Provimento 205/2021.",
+   "date_published": "2026-12-08T12:00:00Z",
+   "date_modified": "2026-12-08T12:00:00Z",
+   "image": "https://araujo19con.github.io/questaodiaria/img/capa-pack-consumidor.jpg"
+  },
+  {
+   "id": "https://araujo19con.github.io/questaodiaria/posts-para-advogados/ideias/civil/",
+   "url": "https://araujo19con.github.io/questaodiaria/posts-para-advogados/ideias/civil/",
+   "title": "Ideias de posts para advogado de Direito Civil (Contratos): 10 temas",
+   "summary": "10 ideias de post informativo para advogados de Direito Civil (Contratos), cada uma com a base legal e uma legenda de exemplo, dentro do Provimento 205/2021.",
+   "date_published": "2026-12-08T12:00:00Z",
+   "date_modified": "2026-12-08T12:00:00Z",
+   "image": "https://araujo19con.github.io/questaodiaria/img/capa-pack-civil.jpg"
+  },
+  {
+   "id": "https://araujo19con.github.io/questaodiaria/posts-para-advogados/ideias/",
+   "url": "https://araujo19con.github.io/questaodiaria/posts-para-advogados/ideias/",
+   "title": "Ideias de posts para advogados por área",
+   "summary": "Ideias de posts informativos para advogados, por área do Direito, com a base legal de cada tema.",
+   "date_published": "2026-12-08T12:00:00Z",
+   "date_modified": "2026-12-08T12:00:00Z",
+   "image": "https://araujo19con.github.io/questaodiaria/img/capa-pack-civil.jpg"
+  },
+  {
+   "id": "https://araujo19con.github.io/questaodiaria/posts-para-advogados/duvidas/whatsapp-e-mensagens/",
+   "url": "https://araujo19con.github.io/questaodiaria/posts-para-advogados/duvidas/whatsapp-e-mensagens/",
+   "title": "Advogado pode mandar mensagem em massa no WhatsApp?",
+   "summary": "O art. 46, parágrafo único, do CED admite mensagens a destinatários certos, desde que não ofereçam serviços nem sejam forma de captação de clientela.",
+   "date_published": "2026-12-08T12:00:00Z",
+   "date_modified": "2026-12-08T12:00:00Z",
+   "image": "https://araujo19con.github.io/questaodiaria/img/capa-pack-civil.jpg"
+  },
+  {
+   "id": "https://araujo19con.github.io/questaodiaria/posts-para-advogados/duvidas/resultados-e-casos/",
+   "url": "https://araujo19con.github.io/questaodiaria/posts-para-advogados/duvidas/resultados-e-casos/",
+   "title": "Advogado pode divulgar resultados e casos no Instagram?",
+   "summary": "Não. O Provimento 205/2021 veda a menção a decisões judiciais e resultados obtidos nos processos que o advogado patrocina, e o uso de casos concretos para oferta de atuação profissional.",
+   "date_published": "2026-12-08T12:00:00Z",
+   "date_modified": "2026-12-08T12:00:00Z",
+   "image": "https://araujo19con.github.io/questaodiaria/img/capa-pack-civil.jpg"
+  },
+  {
+   "id": "https://araujo19con.github.io/questaodiaria/posts-para-advogados/duvidas/responder-duvidas-nas-redes/",
+   "url": "https://araujo19con.github.io/questaodiaria/posts-para-advogados/duvidas/responder-duvidas-nas-redes/",
+   "title": "Advogado pode responder dúvidas jurídicas nas redes sociais?",
+   "summary": "O art. 42, I, do CED veda responder com habitualidade a consulta sobre matéria jurídica nos meios de comunicação social.",
+   "date_published": "2026-12-08T12:00:00Z",
+   "date_modified": "2026-12-08T12:00:00Z",
+   "image": "https://araujo19con.github.io/questaodiaria/img/capa-pack-civil.jpg"
+  },
+  {
+   "id": "https://araujo19con.github.io/questaodiaria/posts-para-advogados/duvidas/rankings-e-premios/",
+   "url": "https://araujo19con.github.io/questaodiaria/posts-para-advogados/duvidas/rankings-e-premios/",
+   "title": "Advogado pode pagar para aparecer em rankings e prêmios?",
+   "summary": "Não. O art. 5º, § 1º, do Provimento 205/2021 veda pagamento, patrocínio ou despesa para viabilizar aparição em rankings, prêmios ou honrarias que destaquem profissionais.",
+   "date_published": "2026-12-08T12:00:00Z",
+   "date_modified": "2026-12-08T12:00:00Z",
+   "image": "https://araujo19con.github.io/questaodiaria/img/capa-pack-civil.jpg"
+  },
+  {
+   "id": "https://araujo19con.github.io/questaodiaria/posts-para-advogados/duvidas/ostentacao/",
+   "url": "https://araujo19con.github.io/questaodiaria/posts-para-advogados/duvidas/ostentacao/",
+   "title": "Advogado pode mostrar carro, viagens e bens nas redes?",
+   "summary": "Em publicidade profissional, não: o parágrafo único do art. 6º do Provimento 205/2021 veda a ostentação de bens, como veículos, viagens, hospedagens e bens de consumo.",
+   "date_published": "2026-12-08T12:00:00Z",
+   "date_modified": "2026-12-08T12:00:00Z",
+   "image": "https://araujo19con.github.io/questaodiaria/img/capa-pack-civil.jpg"
+  }
+ ]
+}

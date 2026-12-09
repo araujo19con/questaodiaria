@@ -284,7 +284,7 @@ Seções: Quer o resumo completo e as questões comentadas? | Mais conteúdo gr�
 
 ## Como é a prova de Arrais-Amador e o que a NORMAM-211 cobra?
 URL: https://araujo19con.github.io/questaodiaria/arrais-amador/
-Atualizado em: 2026-12-08
+Atualizado em: 2026-12-09
 Prova de Arrais-Amador: 40 questões, 2 horas e nota mínima 5,0, segundo a NORMAM-211/DPC. Resumo da norma e do RIPEAM com questões comentadas grátis.
 
 Seções: O exame em números (Anexo 5-A) | O que o programa cobra | Teste-se com questões comentadas | Material de estudo e revisão para o exame de Arrais-Amador | Leia também | Perguntas frequentes
@@ -352,6 +352,38 @@ R: Não. A GRU de candidato reprovado ou faltoso não pode ser reutilizada, e no
 P: A prova é escrita ou no computador?
 R: A norma prevê prova eletrônica ou escrita, conforme a Capitania, Delegacia ou Agência que aplica o exame (Anexo 5-A, seção I, item 3, b).
 
+## Tem simulado grátis de Arrais-Amador com gabarito comentado?
+URL: https://araujo19con.github.io/questaodiaria/arrais-amador/simulado/
+Atualizado em: 2026-12-09
+Simulado de Arrais-Amador com gabarito comentado: 8 questões do RIPEAM e da NORMAM-211. A prova real tem 40 questões, duas horas e nota mínima 5,0.
+
+Seções: Como usar este simulado | Simulado: 8 questões com gabarito comentado | Para estudar o que errou | Amostra grátis e material completo | Leia também | Perguntas frequentes
+P: Quantas questões tem a prova de Arrais-Amador?
+R: 40 questões, com duração máxima de duas horas (NORMAM-211/DPC, Anexo 5-A, seção I, item 3, b).
+P: Qual a nota mínima para ser aprovado?
+R: A prova vale 10,0 pontos e é aprovado quem alcançar pelo menos 5,0 (Anexo 5-A, seção I, item 3, c).
+P: Este simulado traz questões da prova da Marinha?
+R: Não. Pelo Anexo 5-A, as provas são destruídas depois da correção. As questões daqui são inéditas, de elaboração própria, com o trecho da norma em cada comentário.
+P: O que o simulado cobre?
+R: Amostra do RIPEAM (vigilância, regras de governo, sinais sonoros) e da NORMAM-211 (salvatagem). O programa completo do exame está no Anexo 5-A, seção I, item 3.1.
+
+## Qual a validade da CHA de Arrais-Amador e como renovar?
+URL: https://araujo19con.github.io/questaodiaria/arrais-amador/validade-da-cha/
+Atualizado em: 2026-12-09
+A CHA de Arrais-Amador vale 10 anos (5 anos a partir dos 65). Veja a renovação, o protocolo de 30 dias e a dispensa, segundo a NORMAM-211/DPC.
+
+Seções: Validade da CHA (item 5.5.1) | Renovação (item 5.5.4) | Porte e dispensa | Amostra grátis e material completo | Leia também | Perguntas frequentes
+P: Qual a validade da CHA de Arrais-Amador?
+R: Dez anos a partir da emissão, em todo o território nacional. Para quem tem 65 anos ou mais na emissão, cinco anos (NORMAM-211/DPC, item 5.5.1, b e c).
+P: Preciso portar a CHA para conduzir a embarcação?
+R: Sim. O porte é obrigatório e a CHA pode ser física ou digital (item 5.3.3). A CNH não substitui a CHA.
+P: E se a CHA venceu há muito tempo?
+R: Passados cinco anos do vencimento, é preciso nova inscrição, salvo se a renovação foi iniciada até a data limite, com o pagamento da GRU (notas do item 5.5.4).
+P: Posso conduzir enquanto renovo?
+R: Com o protocolo de renovação emitido pela Capitania, Delegacia ou Agência, é autorizado conduzir por até 30 dias após a expedição do protocolo (notas do item 5.5.4).
+P: Quem é dispensado da habilitação de amador?
+R: Condutores de dispositivos flutuantes e de embarcações miúdas sem propulsão mecânica, usados para recreio ou esporte (item 5.5.6). Ter menos de 6 metros ou motor pequeno não dispensa.
+
 ## Concursos de Assembleia Legislativa: legislação e questões
 URL: https://araujo19con.github.io/questaodiaria/assembleias-legislativas/
 Atualizado em: 2026-12-08
@@ -361,7 +393,7 @@ Seções: Escolha o concurso | Provas por data | Páginas de apoio (resumos e ar
 
 ## Provas da Comperve: legislação e questões por concurso
 URL: https://araujo19con.github.io/questaodiaria/bancas/comperve/
-Atualizado em: 2026-12-08
+Atualizado em: 2026-12-09
 Materiais de legislação para provas da Comperve (Câmara de Goianinha, Câmara de Mossoró): resumos, questões inéditas no estilo da banca e a data de cada prova.
 
 Seções: Escolha o concurso | Provas por data | Páginas de apoio (resumos e artigos grátis) | Outros temas
@@ -396,7 +428,7 @@ Seções: Escolha o concurso | Provas por data | Páginas de apoio (resumos e ar
 
 ## Provas da Selecon: legislação e questões por concurso
 URL: https://araujo19con.github.io/questaodiaria/bancas/selecon/
-Atualizado em: 2026-12-08
+Atualizado em: 2026-12-09
 Materiais de legislação para provas da Selecon (Câmara de Cuiabá, GCM São Gonçalo): resumos, questões inéditas no estilo da banca e a data de cada prova.
 
 Seções: Escolha o concurso | Provas por data | Páginas de apoio (resumos e artigos grátis) | Outros temas
@@ -820,10 +852,10 @@ Seções: 1.7 Vereadores (RI, arts. 64 a 89) | Quer o resumo completo e as quest
 
 ## Legislação Câmara de Cuiabá 2026: Lei Orgânica, Regimento, Estatuto e Plano de Cargos
 URL: https://araujo19con.github.io/questaodiaria/camara-cuiaba/
-Atualizado em: 2026-12-08
+Atualizado em: 2026-12-09
 Legislação da Câmara de Cuiabá/MT 2026 (Selecon): Lei Orgânica, Regimento Interno, Estatuto (LC 93/2003) e Plano de Cargos (LC 235/2011 e LC 609/2026). 10 questões grátis comentadas e amostra em PDF.
 
-Seções: O que vem no material | Concurso Câmara de Cuiabá 2026: o bloco de Legislação | Os quatro itens de Legislação e o que mais cai | O que diz o edital | Material: Legislação Câmara de Cuiabá 2026 (Selecon) | Como funciona a compra | 10 questões grátis da Lei Orgânica, do Regimento Interno, do Estatuto e do Plano de Cargos de Cuiabá | Amostra grátis em PDF | Quer treinar com simulados? | Conteúdo grátis de Câmara de Cuiabá | E o Português da prova? | Perguntas frequentes | Outros materiais de legislação | Salve esta imagem no Pinterest
+Seções: O que vem no material | Concurso Câmara de Cuiabá 2026: o bloco de Legislação | Os quatro itens de Legislação e o que mais cai | O que diz o edital | Material: Legislação Câmara de Cuiabá 2026 (Selecon) | Como funciona a compra | 10 questões grátis da Lei Orgânica, do Regimento Interno, do Estatuto e do Plano de Cargos de Cuiabá | Amostra grátis em PDF | Quer treinar com simulados? | Conteúdo grátis de Câmara de Cuiabá | E o Português da prova? | Perguntas frequentes | Outros materiais de legislação | Salve esta imagem no Pinterest | Busque a norma pelo nome oficial
 P: Serve para o meu cargo?
 R: O Anexo V cobra Legislação (os quatro itens) dos cargos de nível superior. Para o nível médio, o edital pede organização e funcionamento do Poder Legislativo Municipal, e a Lei Orgânica e o Regimento ajudam. Confira no edital os itens do seu cargo.
 P: As questões são de provas anteriores?
@@ -931,6 +963,32 @@ R: Não, o prazo terminou em 30/11/2026.
 P: Qual a banca?
 R: Instituto Selecon, no site www.selecon.org.br.
 
+## O que dizem a Lei Complementar nº 235, de 3 de junho de 2011, e a LC 609/2026 sobre o plano de cargos da Câmara de Cuiabá?
+URL: https://araujo19con.github.io/questaodiaria/camara-cuiaba/lei-complementar-235-2011-plano-de-cargos-camara-de-cuiaba/
+Atualizado em: 2026-12-09
+Lei Complementar nº 235/2011 (plano de cargos, carreiras e vencimentos da Câmara de Cuiabá) e a LC 609/2026: classes, referências, evolução e cargos.
+
+Seções: Regras da LC 235/2011 com o artigo | O que a LC 609/2026 mudou | Perguntas frequentes | Material completo: Legislação Câmara de Cuiabá 2026 | Mais conteúdo grátis
+P: Quantas classes e referências tem o plano de cargos da Câmara de Cuiabá?
+R: 4 classes (A a D) e 13 referências (LC 235/2011, art. 13).
+P: Quanto é o adicional por tempo de serviço na Câmara de Cuiabá?
+R: 2% do vencimento base por ano de efetivo exercício, até 50% (art. 16, § 1º, a).
+P: O que a LC 609/2026 alterou na Câmara de Cuiabá?
+R: Reestruturou o quadro efetivo: incluiu o Analista Legislativo de TI e fixou 2 cargos de Controlador Interno, alterando a LC 235/2011.
+
+## O que cai da Lei Complementar nº 93, de 23 de junho de 2003 (Estatuto dos Servidores Públicos de Cuiabá)?
+URL: https://araujo19con.github.io/questaodiaria/camara-cuiaba/lei-complementar-93-2003-estatuto-dos-servidores-de-cuiaba/
+Atualizado em: 2026-12-09
+Lei Complementar nº 93, de 23 de junho de 2003, Estatuto dos Servidores de Cuiabá: posse, exercício, estágio, férias, penalidades e prescrição com os artigos.
+
+Seções: Prazos e regras com o artigo | Perguntas frequentes | Material completo: Legislação Câmara de Cuiabá 2026 | Mais conteúdo grátis
+P: Qual o prazo de posse no Estatuto dos Servidores de Cuiabá?
+R: 30 dias contados da publicação do ato de provimento, prorrogáveis uma vez por igual período (LC 93/2003, art. 24, § 2º).
+P: Quanto dura o estágio probatório em Cuiabá?
+R: 3 anos, conforme o art. 28 da Lei Complementar nº 93/2003.
+P: Qual o limite da suspensão disciplinar em Cuiabá?
+R: 90 dias, sem remuneração (art. 142).
+
 ## Lei Orgânica de Cuiabá: Câmara, Mesa e processo legislativo (resumo)
 URL: https://araujo19con.github.io/questaodiaria/camara-cuiaba/lei-organica-cuiaba-resumo/
 Atualizado em: 2026-12-08
@@ -986,6 +1044,19 @@ Atualizado em: 2026-12-08
 Resumo dos Vereadores no Regimento Interno da Câmara Municipal de Cuiabá/MT (Res. 08/2016, arts. 88 a 112) para a prova do Instituto Selecon: direitos, deveres, licenças e perda do mandato.
 
 Seções: 9. Vereadores (RI, arts. 88 a 112) | Quer o resumo completo e as questões comentadas? | Mais conteúdo grátis de Câmara de Cuiabá
+
+## O que diz o Regimento Interno da Câmara Municipal de Cuiabá (Resolução nº 08, de 15 de dezembro de 2016)?
+URL: https://araujo19con.github.io/questaodiaria/camara-cuiaba/regimento-interno-da-camara-municipal-de-cuiaba-resolucao-08-2016/
+Atualizado em: 2026-12-09
+Regimento Interno da Câmara Municipal de Cuiabá (Resolução nº 08/2016) com as alterações até 2026: sessões, Mesa, comissões, veto e urgência, com artigos.
+
+Seções: Regras com o artigo | Perguntas frequentes | Material completo: Legislação Câmara de Cuiabá 2026 | Mais conteúdo grátis
+P: Qual é o nome oficial do Regimento Interno da Câmara de Cuiabá?
+R: Resolução nº 08, de 15 de dezembro de 2016, que dispõe sobre o Regimento Interno da Câmara Municipal de Cuiabá. Foi alterada depois, por exemplo pelas Resoluções 25/2021, 20/2024 e 18/2026.
+P: Quando começa e termina a sessão legislativa da Câmara de Cuiabá?
+R: De 2 de fevereiro a 22 de dezembro de cada ano (Regimento Interno, art. 18).
+P: Quantos votos destituem um membro da Mesa em Cuiabá?
+R: 2/3 dos membros da Câmara, em representação de qualquer Vereador acolhida pelo Plenário (art. 31).
 
 ## Quando sai o resultado do concurso da Câmara de Cuiabá e como é a nomeação?
 URL: https://araujo19con.github.io/questaodiaria/camara-cuiaba/resultado-e-posse/
@@ -1175,10 +1246,10 @@ Seções: Redação final, sanção, veto e promulgação | Mais conteúdo grát
 
 ## Legislação Câmara de Mossoró 2026: questões do Regimento Interno e da Lei Orgânica
 URL: https://araujo19con.github.io/questaodiaria/camara-mossoro/
-Atualizado em: 2026-12-08
+Atualizado em: 2026-12-09
 Regimento Interno da Câmara de Mossoró (Res. 25/2025), Lei Orgânica e Improbidade: 10 questões grátis comentadas, estilo Comperve 2026. Amostra grátis em PDF.
 
-Seções: A prova da Câmara de Mossoró já foi aplicada | O que vem no material | Concurso Câmara de Mossoró 2026: o bloco de Legislação | Regimento Interno da Câmara de Mossoró e o que mais cai | O que diz o edital | Revisão em vídeo | 10 questões grátis do Regimento Interno da Câmara de Mossoró e da Lei Orgânica | Amostra grátis em PDF | Plano de estudos até a prova | Dúvida na hora de estudar? Pergunte ao Tutor com IA | Conteúdo grátis de Câmara de Mossoró | E o Português da prova? | Perguntas frequentes | Outros materiais de legislação | Salve esta imagem no Pinterest
+Seções: A prova da Câmara de Mossoró já foi aplicada | O que vem no material | Concurso Câmara de Mossoró 2026: o bloco de Legislação | Regimento Interno da Câmara de Mossoró e o que mais cai | O que diz o edital | Revisão em vídeo | 10 questões grátis do Regimento Interno da Câmara de Mossoró e da Lei Orgânica | Amostra grátis em PDF | Plano de estudos até a prova | Dúvida na hora de estudar? Pergunte ao Tutor com IA | Conteúdo grátis de Câmara de Mossoró | E o Português da prova? | Perguntas frequentes | Outros materiais de legislação | Salve esta imagem no Pinterest | Busque a norma pelo nome ofici
 P: Serve para o meu cargo?
 R: Sim. As 10 questões de legislação são comuns a todos os cargos. Confira no edital os itens exatos.
 P: As questões são de provas anteriores?
@@ -1220,6 +1291,19 @@ R: Regimento Interno (Res. 25/2025), Lei Orgânica e Lei de Improbidade. Materia
 P: Este material é oficial?
 R: Não. É um material independente, sem vínculo com o órgão ou com a banca, e não garante aprovação.
 
+## Saiu o gabarito da Câmara Municipal de Mossoró (Comperve, Edital 01/2026)?
+URL: https://araujo19con.github.io/questaodiaria/camara-mossoro/gabarito-e-recurso/
+Atualizado em: 2026-12-09
+Gabarito oficial preliminar da Câmara Municipal de Mossoró (Edital 01/2026, Comperve) divulgado em 06/12/2026, prazo de recurso e onde conferir.
+
+Seções: O que a Comperve publicou | Onde conferir | A Legislação da prova | Perguntas frequentes | Mais conteúdo grátis
+P: Saiu o gabarito da Câmara de Mossoró?
+R: Saiu o Gabarito Oficial Preliminar, divulgado pela Comperve em 06/12/2026 para os 9 cargos do Edital 01/2026.
+P: Até quando foi o recurso contra o gabarito da Câmara de Mossoró?
+R: Até as 20 horas de 08/12/2026, conforme a página de Recursos da Comperve.
+P: Onde vejo o gabarito definitivo?
+R: Na página de Gabaritos do concurso no site da Comperve. Na consulta de 09/12/2026 ainda constava só o preliminar.
+
 ## Lei de Improbidade com a reforma da Lei 14.230/2021: resumo
 URL: https://araujo19con.github.io/questaodiaria/camara-mossoro/lei-de-improbidade-resumo/
 Atualizado em: 2026-12-08
@@ -1234,6 +1318,19 @@ P: Qual a sanção para ato de improbidade que atenta contra os princípios da a
 R: Multa civil de até 24 vezes o valor da remuneração percebida pelo agente e proibição de contratar com o poder público ou receber benefícios ou incentivos fiscais ou creditícios por prazo não superior a 4 anos (Lei 8.429/1992, art. 12, III).
 P: Qual o prazo de prescrição da ação de improbidade administrativa?
 R: Oito anos, contados da ocorrência do fato ou, nas infrações permanentes, do dia em que cessou a permanência (Lei 8.429/1992, art. 23). A instauração de inquérito civil ou processo administrativo suspende o prazo por no máximo 180 dias corridos (art. 23, § 1º).
+
+## Qual é a Lei Orgânica do Município de Mossoró/RN e suas alterações que vale hoje?
+URL: https://araujo19con.github.io/questaodiaria/camara-mossoro/lei-organica-do-municipio-de-mossoro-rn-e-suas-alteracoes/
+Atualizado em: 2026-12-09
+Quais emendas valem na Lei Orgânica de Mossoró/RN (texto compilado 2024) e os quóruns, prazos e mandatos mais cobrados, com o artigo de cada regra.
+
+Seções: Quais emendas formam o texto atual | Regras que mais caem, com o artigo | Pegadinha frequente | Perguntas frequentes | Mais conteúdo grátis
+P: Qual a Lei Orgânica do Município de Mossoró/RN e suas alterações cobrada pela Comperve?
+R: O texto compilado em 2024 da Lei Orgânica do Município de Mossoró, com as Emendas 01/2012 a 11/2022. Em 15/10/2026 o SAPL da Câmara não registrava emenda posterior.
+P: Quantos Vereadores tem a Câmara de Mossoró?
+R: 23 Vereadores, conforme o art. 28 da Lei Orgânica, na redação da Emenda 10/2020.
+P: Qual o prazo do Prefeito de Mossoró para vetar um projeto?
+R: 15 dias úteis do recebimento, com comunicação dos motivos ao Presidente da Câmara em 48 horas (art. 60, § 1º).
 
 ## Lei Orgânica do Município de Mossoró: resumo para a Comperve
 URL: https://araujo19con.github.io/questaodiaria/camara-mossoro/lei-organica-mossoro-resumo/
@@ -1406,10 +1503,10 @@ R: Em 15 dias da convocação, salvo justo motivo aceito pela Câmara (Regimento
 
 ## Legislação Câmara de Petrolina 2026: Lei Orgânica e Regimento Interno
 URL: https://araujo19con.github.io/questaodiaria/camara-petrolina/
-Atualizado em: 2026-12-08
+Atualizado em: 2026-12-09
 Legislação da Câmara de Petrolina/PE 2026 (IDECAN): Lei Orgânica e Regimento Interno, com quadro de divergências entre as normas. 10 questões grátis comentadas e amostra em PDF.
 
-Seções: O que vem no material | Concurso Câmara de Petrolina 2026: o bloco de Legislação | As duas normas e o que mais cai | Material: Legislação Câmara de Petrolina 2026 (IDECAN) | Como funciona a compra | 10 questões grátis da Lei Orgânica e do Regimento Interno de Petrolina | Amostra grátis em PDF | Quer treinar com simulados? | Conteúdo grátis de Câmara de Petrolina | E o Português da prova? | Perguntas frequentes | Outros materiais de legislação | Salve esta imagem no Pinterest
+Seções: O que vem no material | Concurso Câmara de Petrolina 2026: o bloco de Legislação | As duas normas e o que mais cai | Material: Legislação Câmara de Petrolina 2026 (IDECAN) | Como funciona a compra | 10 questões grátis da Lei Orgânica e do Regimento Interno de Petrolina | Amostra grátis em PDF | Quer treinar com simulados? | Conteúdo grátis de Câmara de Petrolina | E o Português da prova? | Perguntas frequentes | Outros materiais de legislação | Salve esta imagem no Pinterest | Busque a norma pelo nome oficial
 P: Serve para o meu cargo?
 R: O material cobre a Lei Orgânica e o Regimento Interno da Câmara. Confira no edital se esses itens aparecem no conteúdo do seu cargo.
 P: As questões são de provas anteriores?
@@ -1466,6 +1563,19 @@ Atualizado em: 2026-11-26
 Resumo do que o vereador de Petrolina/PE não pode fazer (LOM, art. 20, e RI, art. 76), com as hipóteses de perda do mandato, para a prova do IDECAN, com os artigos.
 
 Seções: 11. Impedimentos, incompatibilidades e perda do mandato | Quer o resumo completo e as questões comentadas? | Mais conteúdo grátis de Câmara de Petrolina
+
+## O que diz a Lei Orgânica do Município de Petrolina/PE, atualizada até 2024, para o concurso da Câmara (IDECAN)?
+URL: https://araujo19con.github.io/questaodiaria/camara-petrolina/lei-organica-do-municipio-de-petrolina-pe/
+Atualizado em: 2026-12-09
+Lei Orgânica do Município de Petrolina/PE atualizada até a Emenda 031/2024: 21 Vereadores, Mesa, sessões, veto e quóruns, com o artigo de cada regra.
+
+Seções: Regras com o artigo | Detalhe que a banca pode explorar | Perguntas frequentes | Material completo: Legislação Câmara de Petrolina 2026 | Mais conteúdo grátis
+P: Quantos Vereadores tem a Câmara de Petrolina?
+R: 21 Vereadores, eleitos para legislatura de 4 anos (Lei Orgânica, art. 15).
+P: Qual o prazo do Prefeito de Petrolina para vetar um projeto?
+R: 10 dias úteis do recebimento, comunicando os motivos em 48 horas ao Presidente da Câmara (art. 46, § 1º).
+P: Qual o mandato da Mesa da Câmara de Petrolina?
+R: 2 anos, sendo proibida a reeleição de qualquer membro para o mesmo cargo (art. 26).
 
 ## Mesa, sessões e comissões da Câmara de Petrolina (Regimento Interno): resumo
 URL: https://araujo19con.github.io/questaodiaria/camara-petrolina/mesa-sessoes-comissoes-camara-petrolina-regimento-resumo/
@@ -1527,6 +1637,19 @@ P: Como se aprova uma emenda à Lei Orgânica de Petrolina e uma lei complementa
 R: A emenda à Lei Orgânica exige dois turnos de votação, com dois terços dos membros em ambos (art. 35, § 1º). A lei complementar exige maioria absoluta (art. 36).
 P: Qual o prazo do pedido de informações da Câmara ao Executivo?
 R: Quinze dias, prorrogáveis por igual período, com justificativa (Lei Orgânica, art. 12, § 2º).
+
+## O que diz o Regimento Interno da Câmara Municipal de Petrolina (Resolução nº 004, de 20 de dezembro de 2001)?
+URL: https://araujo19con.github.io/questaodiaria/camara-petrolina/regimento-interno-da-camara-municipal-de-petrolina-resolucao-004-2001/
+Atualizado em: 2026-12-09
+Regimento Interno da Câmara Municipal de Petrolina/PE (Resolução nº 004/2001), atualizado até 2023: Mesa, destituição, comissões e votação, com artigos.
+
+Seções: Regras com o artigo | Perguntas frequentes | Material completo: Legislação Câmara de Petrolina 2026 | Mais conteúdo grátis
+P: Qual é o nome oficial do Regimento Interno da Câmara de Petrolina?
+R: Resolução nº 004, de 20 de dezembro de 2001, atualizada até a Emenda 115/2023 na versão consultada.
+P: Quantos votos destituem um membro da Mesa em Petrolina?
+R: 2/3 dos membros da Câmara, por resolução, assegurado o direito de defesa (Regimento Interno, art. 8º).
+P: Qual o mandato da Mesa no Regimento de Petrolina?
+R: 2 anos, vedada a recondução para o mesmo cargo na eleição imediatamente subsequente (art. 9º).
 
 ## Existe simulado para o concurso da Câmara Municipal de Petrolina/PE?
 URL: https://araujo19con.github.io/questaodiaria/camara-petrolina/simulados-finais/
@@ -2217,7 +2340,7 @@ Seções: Prazos e quóruns do Regimento Interno | Alterações recentes | Quest
 
 ## Concursos de Câmara Municipal: legislação e questões
 URL: https://araujo19con.github.io/questaodiaria/camaras-municipais/
-Atualizado em: 2026-12-08
+Atualizado em: 2026-12-09
 Concursos de Câmara Municipal: Regimento Interno, Lei Orgânica e Estatuto em resumos e questões inéditas no estilo da banca. Veja por cidade, banca e data da prova.
 
 Seções: Escolha o concurso | Provas por data | Por estado | Por banca | Páginas de apoio (resumos e artigos grátis) | Outros temas
@@ -2238,7 +2361,7 @@ Seções: Escolha o concurso | Provas por data | Páginas de apoio (resumos e ar
 
 ## Concursos de Câmara Municipal em Rio Grande do Norte: legislação e questões
 URL: https://araujo19con.github.io/questaodiaria/camaras-municipais/rn/
-Atualizado em: 2026-12-08
+Atualizado em: 2026-12-09
 Concursos de Câmara Municipal em Rio Grande do Norte: Goianinha, Mossoró. Regimento Interno e Lei Orgânica em resumos e questões inéditas no estilo da banca.
 
 Seções: Escolha o concurso | Provas por data | Páginas de apoio (resumos e artigos grátis)
@@ -3996,7 +4119,7 @@ Seções: Como funciona | Exemplos do tipo de resposta | Assinatura
 
 ## Como é a prova teórica da ANAC para piloto de drone e quem precisa fazer?
 URL: https://araujo19con.github.io/questaodiaria/prova-anac-drone/
-Atualizado em: 2026-12-08
+Atualizado em: 2026-12-09
 Prova teórica da ANAC para piloto de drone: obrigatória a partir de 01/01/2027 (RBAC 100), com consulta e nota mínima de 70%. Resumo, números e questões grátis.
 
 Seções: Quem precisa fazer a prova da ANAC de drone a partir de 2027? | Como é a avaliação teórica da ANAC? | Números que mais confundem | Teste-se com questões comentadas | Resumo de consulta rápida: para abrir ao lado da prova | Leia também | Perguntas frequentes
@@ -4066,9 +4189,22 @@ R: O RBAC nº 100 exige que o piloto remoto menor de 18 anos esteja acompanhado 
 P: Até quando vale a dispensa da prova?
 R: Até 31/12/2026, pelo art. 2º, parágrafo único, da Resolução ANAC nº 805/2026.
 
+## Tem simulado grátis da prova da ANAC de drone com gabarito comentado?
+URL: https://araujo19con.github.io/questaodiaria/prova-anac-drone/simulado/
+Atualizado em: 2026-12-09
+Simulado da prova da ANAC para piloto de drone com gabarito comentado: 10 questões do RBAC nº 100, cada uma com o dispositivo que decide a resposta.
+
+Seções: Como usar este simulado | Simulado: 10 questões com gabarito comentado | Para estudar o que errou | Amostra grátis e material completo | Leia também | Perguntas frequentes
+P: Todo piloto de drone precisa passar na prova da ANAC?
+R: Pelo RBAC nº 100, item 100.13(b), todo piloto remoto de UA sujeito ao regulamento deve ter sido aprovado em exame de conhecimento teórico da ANAC. A Resolução ANAC nº 805/2026 dispensou o requisito temporariamente, até 31/12/2026.
+P: Este simulado reproduz a prova da ANAC?
+R: Não. São questões inéditas, de elaboração própria, cada uma com o dispositivo do RBAC nº 100 que decide a resposta.
+P: Posso consultar material durante a prova?
+R: Veja as regras da avaliação na página sobre consulta e nota mínima, com a fonte da ANAC.
+
 ## Prova teórica da CNH 2026: quantas questões, quantos acertos e como passar
 URL: https://araujo19con.github.io/questaodiaria/prova-teorica-cnh/
-Atualizado em: 2026-12-07
+Atualizado em: 2026-12-09
 Prova teórica da CNH 2026: 30 questões, 20 acertos, uma hora e tentativas sem limite pela Resolução Contran 1.020/2025. Questões grátis do CTB comentadas.
 
 Seções: Quantas questões e quantos acertos tem a prova teórica da CNH? | A prova teórica da CNH pode ser feita de casa? | Quantas vezes posso refazer a prova teórica? | Como estudar para a prova teórica em poucos dias? | 10 regras do CTB para memorizar | Teste-se com questões do CTB | Leia também | Amostra grátis e material completo | Perguntas frequentes
@@ -4207,6 +4343,21 @@ P: Quanto tempo dura a prova teórica no RS?
 R: O Detran-RS informa 60 minutos.
 P: Quando posso refazer a prova se reprovar no RS?
 R: O Detran-RS informa que o reteste pode ser feito no dia seguinte. O primeiro reteste, dentro de 30 dias, custa R$ 27,96.
+
+## Tem simulado grátis da prova teórica da CNH com gabarito comentado?
+URL: https://araujo19con.github.io/questaodiaria/prova-teorica-cnh/simulado-detran/
+Atualizado em: 2026-12-09
+Simulado da prova teórica da CNH com gabarito comentado: 10 questões de CTB, sinalização e direção defensiva. A prova real tem 30 questões e exige 20 acertos.
+
+Seções: Como usar este simulado | Simulado: 10 questões com gabarito comentado | Quantos acertos você fez? | Amostra grátis e material completo | Leia também | Perguntas frequentes
+P: Quantas questões tem a prova teórica da CNH?
+R: A Resolução Contran 1.020/2025 prevê 30 questões objetivas, com quatro alternativas e uma correta (arts. 31 e 33, § 1º).
+P: Quantos acertos são necessários para passar?
+R: O mínimo é de 20 acertos em 30 questões (art. 34 da Resolução Contran 1.020/2025), cerca de 67%.
+P: Este simulado é o do Detran?
+R: Não. São questões inéditas, escritas a partir do CTB e dos manuais oficiais. A prova real usa o Banco Nacional de Questões mantido pela União (art. 33).
+P: Posso refazer a prova teórica se reprovar?
+R: A resolução não fixa limite de tentativas, e a segunda pode ocorrer sem taxas adicionais (art. 34, § 1º). Cada Detran informa como aplica isso.
 
 ## O que é o psicotécnico do Detran e o que ele avalia?
 URL: https://araujo19con.github.io/questaodiaria/psicotecnico-detran/
@@ -4351,7 +4502,7 @@ Seções: Questões grátis e amostras por concurso | Escolha o concurso | Outra
 
 ## O que é a reciclagem do vigilante e o que a lei exige hoje?
 URL: https://araujo19con.github.io/questaodiaria/reciclagem-vigilante/
-Atualizado em: 2026-12-08
+Atualizado em: 2026-12-09
 Reciclagem de vigilante na Lei 14.967/2024 e no Decreto 13.012/2026: curso de atualização, escola autorizada pela PF e certificado. Resumo e questões grátis.
 
 Seções: O que a "reciclagem" é na lei de hoje | Por que manter o curso válido | Teste-se com questões comentadas | Material de estudo e revisão sobre a lei do vigilante | Leia também | Perguntas frequentes
@@ -4398,6 +4549,23 @@ R: Não. Quem concluiu curso de formação ou aperfeiçoamento homologado antes 
 P: Até quando posso fazer novo aperfeiçoamento sem exigir escolaridade?
 R: Por dois anos, a contar da publicação do Decreto nº 13.012/2026, que é de 9 de junho de 2026 (art. 69, § 2º). Depois disso será exigida a conclusão do ensino fundamental ou médio, conforme o caso.
 
+## A reciclagem de vigilante pode ser feita online (EAD)?
+URL: https://araujo19con.github.io/questaodiaria/reciclagem-vigilante/reciclagem-online-ead/
+Atualizado em: 2026-12-09
+A reciclagem do vigilante é presencial pelo Decreto 13.012/2026; aulas a distância só em casos excepcionais autorizados pela PF. Veja certificado e carga.
+
+Seções: O que o Decreto nº 13.012/2026 diz sobre aulas a distância | Certificado, carga horária e pré-requisito | Na prática | Amostra grátis e material completo | Leia também | Perguntas frequentes
+P: A reciclagem de vigilante pode ser feita 100% online?
+R: Em regra, não. As aulas dos cursos de formação, aperfeiçoamento e atualização são presenciais. Em situações excepcionais, como pandemias e catástrofes naturais, a Polícia Federal pode autorizar aulas teóricas a distância (Decreto nº 13.012/2026, art. 30, § 11).
+P: Quem emite o certificado do curso?
+R: Depois da homologação do curso pela Polícia Federal, o aluno aprovado tem certificado emitido eletronicamente pela Polícia Federal, válido em todo o território nacional (art. 30, § 3º).
+P: Qual a carga horária mínima da atualização?
+R: 50 horas nos cursos de aperfeiçoamento e de atualização, e 200 horas na formação (Lei nº 14.967/2024, art. 26, § 2º). Os planos de curso ficam em ato da Polícia Federal (Decreto, art. 30, § 8º).
+P: Quem pode dar as aulas?
+R: Instrutores previamente credenciados, na forma definida em ato normativo da Polícia Federal (art. 30, § 10).
+P: Preciso do curso de formação para fazer a atualização?
+R: Sim. Cada formação ou aperfeiçoamento é pré-requisito da atualização correspondente, e o curso de formação de vigilante é pré-requisito do aperfeiçoamento (art. 30, § 4º).
+
 ## Quais os requisitos para ser vigilante pela lei de hoje?
 URL: https://araujo19con.github.io/questaodiaria/reciclagem-vigilante/requisitos-para-ser-vigilante/
 Atualizado em: 2026-12-08
@@ -4414,6 +4582,19 @@ P: Que certidões são exigidas para a matrícula?
 R: Certidões negativas de antecedentes criminais da Justiça Federal, da Estadual ou do DF e Territórios, da Justiça Militar da União, da Justiça Eleitoral e da Justiça Militar Estadual ou do DF e Territórios, referentes ao local onde o profissional residiu nos últimos cinco anos e ao local do curso (Decreto, art. 53, §§ 1º e 2º).
 P: Quem tem antecedentes criminais pode ser vigilante?
 R: Não pode quem tem antecedentes registrados por crimes dolosos ou está cumprindo pena, enquanto não obtida a reabilitação (Lei, art. 28, V). O decreto veda também a matrícula de quem foi indiciado ou responde a processo por crime doloso incompatível com a atividade (art. 53, § 3º, II).
+
+## Tem simulado grátis de reciclagem de vigilante com gabarito comentado?
+URL: https://araujo19con.github.io/questaodiaria/reciclagem-vigilante/simulado/
+Atualizado em: 2026-12-09
+Simulado de legislação para o vigilante com gabarito comentado: 8 questões da Lei 14.967/2024 e do Decreto 13.012/2026, com o artigo de cada resposta.
+
+Seções: Como usar este simulado | Simulado: 8 questões com gabarito comentado | Para estudar o que errou | Amostra grátis e material completo | Leia também | Perguntas frequentes
+P: Qual lei o simulado cobre?
+R: A Lei nº 14.967/2024 (Estatuto da Segurança Privada) e o Decreto nº 13.012/2026, que a regulamenta. A Lei nº 7.102/1983 foi revogada pelo art. 70 da Lei nº 14.967/2024.
+P: Este simulado é a prova do curso de reciclagem?
+R: Não. São questões inéditas de estudo da legislação. O curso obrigatório é feito em escola autorizada pela Polícia Federal.
+P: Qual a carga horária mínima dos cursos?
+R: 200 horas na formação e 50 horas no aperfeiçoamento e na atualização (Lei nº 14.967/2024, art. 26, § 2º).
 
 ## Como recorrer de multa de trânsito: prazos e passo a passo
 URL: https://araujo19con.github.io/questaodiaria/recurso-multa-transito/

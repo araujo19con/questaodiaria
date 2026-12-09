@@ -6,6 +6,15 @@
  "feed_url": "https://araujo19con.github.io/questaodiaria/feed.json",
  "items": [
   {
+   "id": "https://araujo19con.github.io/questaodiaria/pmal-cbmal/simulados-finais/",
+   "url": "https://araujo19con.github.io/questaodiaria/pmal-cbmal/simulados-finais/",
+   "title": "Simulados Finais PMAL e CBMAL (Cebraspe): R$ 14,90",
+   "summary": "Simulado de legislação para a prova da PMAL e CBMAL (Cebraspe), com formato, preço de R$ 14,90 e como se compara ao material completo.",
+   "date_published": "2026-12-08T12:00:00Z",
+   "date_modified": "2026-12-09T12:00:00Z",
+   "image": "https://araujo19con.github.io/questaodiaria/img/logo.png"
+  },
+  {
    "id": "https://araujo19con.github.io/questaodiaria/legislacao-federal-concursos-municipais/",
    "url": "https://araujo19con.github.io/questaodiaria/legislacao-federal-concursos-municipais/",
    "title": "Legislação federal para concursos municipais: o que cai e o que mudou",
@@ -22,6 +31,33 @@
    "date_published": "2026-12-08T12:00:00Z",
    "date_modified": "2026-12-09T12:00:00Z",
    "image": "https://araujo19con.github.io/questaodiaria/img/pins-auto/campo-limpo-goias-simulados-finais.jpg"
+  },
+  {
+   "id": "https://araujo19con.github.io/questaodiaria/camara-vila-boa/regimento-interno-camara-de-vila-boa/",
+   "url": "https://araujo19con.github.io/questaodiaria/camara-vila-boa/regimento-interno-camara-de-vila-boa/",
+   "title": "Regimento Interno da Câmara de Vila Boa: prazos, quóruns e questões",
+   "summary": "Regimento Interno da Câmara Municipal de Vila Boa/GO (concurso 2027, ITAME): prazos, quóruns e artigos que mais caem, com as alterações das Resoluções de 2025 e 2026 e questões comentadas.",
+   "date_published": "2026-12-08T12:00:00Z",
+   "date_modified": "2026-12-09T12:00:00Z",
+   "image": "https://araujo19con.github.io/questaodiaria/img/capa-camara-vila-boa.jpg"
+  },
+  {
+   "id": "https://araujo19con.github.io/questaodiaria/camara-vila-boa/lei-organica-de-vila-boa/",
+   "url": "https://araujo19con.github.io/questaodiaria/camara-vila-boa/lei-organica-de-vila-boa/",
+   "title": "Lei Orgânica de Vila Boa: o que cai na prova da Câmara",
+   "summary": "Lei Orgânica do Município de Vila Boa/GO (concurso da Câmara 2027, ITAME): quóruns, prazos de veto, urgência e contas do Prefeito, com o artigo e questões comentadas.",
+   "date_published": "2026-12-08T12:00:00Z",
+   "date_modified": "2026-12-09T12:00:00Z",
+   "image": "https://araujo19con.github.io/questaodiaria/img/capa-camara-vila-boa.jpg"
+  },
+  {
+   "id": "https://araujo19con.github.io/questaodiaria/camara-vila-boa/",
+   "url": "https://araujo19con.github.io/questaodiaria/camara-vila-boa/",
+   "title": "Câmara de Vila Boa 2027 (ITAME): Regimento, Lei Orgânica e Estatuto em questões",
+   "summary": "Concurso da Câmara de Vila Boa/GO 2027 (ITAME): o que cai em Legislação, divergências entre Regimento, Lei Orgânica e Estatuto e 5 questões grátis comentadas.",
+   "date_published": "2026-12-08T12:00:00Z",
+   "date_modified": "2026-12-09T12:00:00Z",
+   "image": "https://araujo19con.github.io/questaodiaria/img/capa-camara-vila-boa.jpg"
   },
   {
    "id": "https://araujo19con.github.io/questaodiaria/camara-unai/simulados-finais/",
@@ -508,42 +544,6 @@
    "date_published": "2026-12-08T12:00:00Z",
    "date_modified": "2026-12-08T12:00:00Z",
    "image": "https://araujo19con.github.io/questaodiaria/img/capa-pack-respcivil.jpg"
-  },
-  {
-   "id": "https://araujo19con.github.io/questaodiaria/posts-para-advogados/packs/reais/",
-   "url": "https://araujo19con.github.io/questaodiaria/posts-para-advogados/packs/reais/",
-   "title": "Posts para advogados: Direitos Reais, 30 posts editáveis",
-   "summary": "30 posts editáveis de Direitos Reais para o Instagram do escritório, com legenda pronta e o artigo de lei em cada um. Veja 3 de amostra e os 30 temas.",
-   "date_published": "2026-12-08T12:00:00Z",
-   "date_modified": "2026-12-08T12:00:00Z",
-   "image": "https://araujo19con.github.io/questaodiaria/img/capa-pack-reais.jpg"
-  },
-  {
-   "id": "https://araujo19con.github.io/questaodiaria/posts-para-advogados/packs/processo-civil/",
-   "url": "https://araujo19con.github.io/questaodiaria/posts-para-advogados/packs/processo-civil/",
-   "title": "Posts para advogados: Processo Civil (CPC), 30 posts editáveis",
-   "summary": "30 posts editáveis de Processo Civil (CPC) para o Instagram do escritório, com legenda pronta e o artigo de lei em cada um. Veja 3 de amostra e os 30 temas.",
-   "date_published": "2026-12-08T12:00:00Z",
-   "date_modified": "2026-12-08T12:00:00Z",
-   "image": "https://araujo19con.github.io/questaodiaria/img/capa-pack-processo-civil.jpg"
-  },
-  {
-   "id": "https://araujo19con.github.io/questaodiaria/posts-para-advogados/packs/previdenciario/",
-   "url": "https://araujo19con.github.io/questaodiaria/posts-para-advogados/packs/previdenciario/",
-   "title": "Posts para advogados: Previdenciário (Lei 8.213), 30 posts editáveis",
-   "summary": "30 posts editáveis de Previdenciário (Lei 8.213) para o Instagram do escritório, com legenda pronta e o artigo de lei em cada um. Veja 3 de amostra e os 30 temas.",
-   "date_published": "2026-12-08T12:00:00Z",
-   "date_modified": "2026-12-08T12:00:00Z",
-   "image": "https://araujo19con.github.io/questaodiaria/img/capa-pack-previdenciario.jpg"
-  },
-  {
-   "id": "https://araujo19con.github.io/questaodiaria/posts-para-advogados/packs/loas/",
-   "url": "https://araujo19con.github.io/questaodiaria/posts-para-advogados/packs/loas/",
-   "title": "Posts para advogados: Assistência Social (LOAS e BPC), 30 posts editáveis",
-   "summary": "30 posts editáveis de Assistência Social (LOAS e BPC) para o Instagram do escritório, com legenda pronta e o artigo de lei em cada um. Veja 3 de amostra e os 30 temas.",
-   "date_published": "2026-12-08T12:00:00Z",
-   "date_modified": "2026-12-08T12:00:00Z",
-   "image": "https://araujo19con.github.io/questaodiaria/img/capa-pack-loas.jpg"
   }
  ]
 }

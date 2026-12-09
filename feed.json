@@ -6,6 +6,105 @@
  "feed_url": "https://araujo19con.github.io/questaodiaria/feed.json",
  "items": [
   {
+   "id": "https://araujo19con.github.io/questaodiaria/legislacao-federal-concursos-municipais/",
+   "url": "https://araujo19con.github.io/questaodiaria/legislacao-federal-concursos-municipais/",
+   "title": "Legislação federal para concursos municipais: o que cai e o que mudou",
+   "summary": "As 8 leis federais que mais aparecem em concursos de câmaras e prefeituras, 3 questões grátis e as redações revogadas que o material antigo repete.",
+   "date_published": "2026-12-08T12:00:00Z",
+   "date_modified": "2026-12-09T12:00:00Z",
+   "image": "https://araujo19con.github.io/questaodiaria/img/pins-auto/legislacao-federal-concursos-municipais.jpg"
+  },
+  {
+   "id": "https://araujo19con.github.io/questaodiaria/campo-limpo-goias/simulados-finais/",
+   "url": "https://araujo19con.github.io/questaodiaria/campo-limpo-goias/simulados-finais/",
+   "title": "Simulados Finais Campo Limpo de Goiás (ITAME): R$ 14,90",
+   "summary": "Simulado de legislação para a prova da Campo Limpo de Goiás (ITAME), com formato, preço de R$ 14,90 e como se compara ao material completo.",
+   "date_published": "2026-12-08T12:00:00Z",
+   "date_modified": "2026-12-09T12:00:00Z",
+   "image": "https://araujo19con.github.io/questaodiaria/img/pins-auto/campo-limpo-goias-simulados-finais.jpg"
+  },
+  {
+   "id": "https://araujo19con.github.io/questaodiaria/camara-unai/simulados-finais/",
+   "url": "https://araujo19con.github.io/questaodiaria/camara-unai/simulados-finais/",
+   "title": "Simulados Finais Câmara de Unaí (Consulplan): R$ 14,90",
+   "summary": "Simulado de legislação para a prova da Câmara de Unaí (Consulplan), com formato, preço de R$ 14,90 e como se compara ao material completo.",
+   "date_published": "2026-12-08T12:00:00Z",
+   "date_modified": "2026-12-09T12:00:00Z",
+   "image": "https://araujo19con.github.io/questaodiaria/img/pins-auto/camara-unai-simulados-finais.jpg"
+  },
+  {
+   "id": "https://araujo19con.github.io/questaodiaria/camara-tupaciguara/simulados-finais/",
+   "url": "https://araujo19con.github.io/questaodiaria/camara-tupaciguara/simulados-finais/",
+   "title": "Simulados Finais Câmara de Tupaciguara (IADHED): R$ 14,90",
+   "summary": "Simulado de legislação para a prova da Câmara de Tupaciguara (IADHED), com formato, preço de R$ 14,90 e como se compara ao material completo.",
+   "date_published": "2026-12-08T12:00:00Z",
+   "date_modified": "2026-12-09T12:00:00Z",
+   "image": "https://araujo19con.github.io/questaodiaria/img/pins-auto/camara-tupaciguara-simulados-finais.jpg"
+  },
+  {
+   "id": "https://araujo19con.github.io/questaodiaria/camara-sao-francisco-do-sul/simulados-finais/",
+   "url": "https://araujo19con.github.io/questaodiaria/camara-sao-francisco-do-sul/simulados-finais/",
+   "title": "Simulados Finais Câmara de São Francisco do Sul: R$ 14,90",
+   "summary": "Simulado de legislação para a prova da Câmara de São Francisco do Sul (FURB), com formato, preço de R$ 14,90 e como se compara ao material completo.",
+   "date_published": "2026-12-08T12:00:00Z",
+   "date_modified": "2026-12-09T12:00:00Z",
+   "image": "https://araujo19con.github.io/questaodiaria/img/pins-auto/camara-sao-francisco-do-sul-simulados-finais.jpg"
+  },
+  {
+   "id": "https://araujo19con.github.io/questaodiaria/camara-santa-helena/simulados-finais/",
+   "url": "https://araujo19con.github.io/questaodiaria/camara-santa-helena/simulados-finais/",
+   "title": "Simulados Finais Câmara de Santa Helena de Goiás: R$ 14,90",
+   "summary": "Simulado de legislação para a prova da Câmara de Santa Helena de Goiás (ITAME), com formato, preço de R$ 14,90 e como se compara ao material completo.",
+   "date_published": "2026-12-08T12:00:00Z",
+   "date_modified": "2026-12-09T12:00:00Z",
+   "image": "https://araujo19con.github.io/questaodiaria/img/pins-auto/camara-santa-helena-simulados-finais.jpg"
+  },
+  {
+   "id": "https://araujo19con.github.io/questaodiaria/camara-pires-do-rio/simulados-finais/",
+   "url": "https://araujo19con.github.io/questaodiaria/camara-pires-do-rio/simulados-finais/",
+   "title": "Simulados Finais Câmara de Pires do Rio: R$ 14,90",
+   "summary": "Simulado de legislação para a prova da Câmara de Pires do Rio (Instituto Verbena/UFG), com formato, preço de R$ 14,90 e como se compara ao material completo.",
+   "date_published": "2026-12-08T12:00:00Z",
+   "date_modified": "2026-12-09T12:00:00Z",
+   "image": "https://araujo19con.github.io/questaodiaria/img/pins-auto/camara-pires-do-rio-simulados-finais.jpg"
+  },
+  {
+   "id": "https://araujo19con.github.io/questaodiaria/camara-petrolina/simulados-finais/",
+   "url": "https://araujo19con.github.io/questaodiaria/camara-petrolina/simulados-finais/",
+   "title": "Simulados Finais Câmara de Petrolina (IDECAN): R$ 14,90",
+   "summary": "Simulado de legislação para a prova da Câmara de Petrolina (IDECAN), com formato, preço de R$ 14,90 e como se compara ao material completo.",
+   "date_published": "2026-12-08T12:00:00Z",
+   "date_modified": "2026-12-09T12:00:00Z",
+   "image": "https://araujo19con.github.io/questaodiaria/img/pins-auto/camara-petrolina-simulados-finais.jpg"
+  },
+  {
+   "id": "https://araujo19con.github.io/questaodiaria/camara-cuiaba/simulados-finais/",
+   "url": "https://araujo19con.github.io/questaodiaria/camara-cuiaba/simulados-finais/",
+   "title": "Simulados Finais Câmara de Cuiabá (Selecon): R$ 14,90",
+   "summary": "Simulado de legislação para a prova da Câmara de Cuiabá (Selecon), com formato, preço de R$ 14,90 e como se compara ao material completo.",
+   "date_published": "2026-12-08T12:00:00Z",
+   "date_modified": "2026-12-09T12:00:00Z",
+   "image": "https://araujo19con.github.io/questaodiaria/img/pins-auto/camara-cuiaba-simulados-finais.jpg"
+  },
+  {
+   "id": "https://araujo19con.github.io/questaodiaria/camara-cristalina/simulados-finais/",
+   "url": "https://araujo19con.github.io/questaodiaria/camara-cristalina/simulados-finais/",
+   "title": "Simulados Finais Câmara de Cristalina (Consulplan): R$ 14,90",
+   "summary": "Simulado de legislação para a prova da Câmara de Cristalina (Consulplan), com formato, preço de R$ 14,90 e como se compara ao material completo.",
+   "date_published": "2026-12-08T12:00:00Z",
+   "date_modified": "2026-12-09T12:00:00Z",
+   "image": "https://araujo19con.github.io/questaodiaria/img/pins-auto/camara-cristalina-simulados-finais.jpg"
+  },
+  {
+   "id": "https://araujo19con.github.io/questaodiaria/camara-cachoeiro-de-itapemirim/simulados-finais/",
+   "url": "https://araujo19con.github.io/questaodiaria/camara-cachoeiro-de-itapemirim/simulados-finais/",
+   "title": "Simulados Finais Câmara de Cachoeiro de Itapemirim: R$ 14,90",
+   "summary": "Simulado de legislação para a prova da Câmara de Cachoeiro de Itapemirim (Instituto ACCESS): formato, preço de R$ 14,90 e comparação com o material completo.",
+   "date_published": "2026-12-08T12:00:00Z",
+   "date_modified": "2026-12-09T12:00:00Z",
+   "image": "https://araujo19con.github.io/questaodiaria/img/pins-auto/camara-cachoeiro-de-itapemirim-simulados-finais.jpg"
+  },
+  {
    "id": "https://araujo19con.github.io/questaodiaria/us/new-york-notary-exam/",
    "url": "https://araujo19con.github.io/questaodiaria/us/new-york-notary-exam/",
    "title": "NY Notary Public Exam: what the License Law asks",
@@ -22,6 +121,15 @@
    "date_published": "2026-12-08T12:00:00Z",
    "date_modified": "2026-12-08T12:00:00Z",
    "image": "https://araujo19con.github.io/questaodiaria/img/pins-auto/us.jpg"
+  },
+  {
+   "id": "https://araujo19con.github.io/questaodiaria/trt8/simulados-finais/",
+   "url": "https://araujo19con.github.io/questaodiaria/trt8/simulados-finais/",
+   "title": "Simulados Finais TRT-8 (FCC): R$ 14,90",
+   "summary": "Simulado de legislação para a prova da TRT-8 (FCC), com formato, preço de R$ 14,90 e como se compara ao material completo.",
+   "date_published": "2026-12-08T12:00:00Z",
+   "date_modified": "2026-12-08T12:00:00Z",
+   "image": "https://araujo19con.github.io/questaodiaria/img/logo.png"
   },
   {
    "id": "https://araujo19con.github.io/questaodiaria/trt8/resolucao-cnj-400-2021-sustentabilidade-resumo/",
@@ -82,6 +190,15 @@
    "url": "https://araujo19con.github.io/questaodiaria/tribunais/",
    "title": "Concursos de Tribunal: legislação e questões comentadas",
    "summary": "Concurso de Tribunal (TRT e outros): Regimento Interno, Código de Ética, resoluções do CNJ e do CSJT e direitos da pessoa com deficiência em resumos e questões.",
+   "date_published": "2026-12-08T12:00:00Z",
+   "date_modified": "2026-12-08T12:00:00Z",
+   "image": "https://araujo19con.github.io/questaodiaria/img/logo.png"
+  },
+  {
+   "id": "https://araujo19con.github.io/questaodiaria/tce-go/simulados-finais/",
+   "url": "https://araujo19con.github.io/questaodiaria/tce-go/simulados-finais/",
+   "title": "Simulados Finais TCE-GO (FCC): R$ 14,90",
+   "summary": "Simulado de legislação para a prova da TCE-GO (FCC), com formato, preço de R$ 14,90 e como se compara ao material completo.",
    "date_published": "2026-12-08T12:00:00Z",
    "date_modified": "2026-12-08T12:00:00Z",
    "image": "https://araujo19con.github.io/questaodiaria/img/logo.png"
@@ -427,123 +544,6 @@
    "date_published": "2026-12-08T12:00:00Z",
    "date_modified": "2026-12-08T12:00:00Z",
    "image": "https://araujo19con.github.io/questaodiaria/img/capa-pack-loas.jpg"
-  },
-  {
-   "id": "https://araujo19con.github.io/questaodiaria/posts-para-advogados/packs/lgpd/",
-   "url": "https://araujo19con.github.io/questaodiaria/posts-para-advogados/packs/lgpd/",
-   "title": "Posts para advogados: LGPD (proteção de dados), 30 posts editáveis",
-   "summary": "30 posts editáveis de LGPD (proteção de dados) para o Instagram do escritório, com legenda pronta e o artigo de lei em cada um. Veja 3 de amostra e os 30 temas.",
-   "date_published": "2026-12-08T12:00:00Z",
-   "date_modified": "2026-12-08T12:00:00Z",
-   "image": "https://araujo19con.github.io/questaodiaria/img/capa-pack-lgpd.jpg"
-  },
-  {
-   "id": "https://araujo19con.github.io/questaodiaria/posts-para-advogados/packs/imobiliario/",
-   "url": "https://araujo19con.github.io/questaodiaria/posts-para-advogados/packs/imobiliario/",
-   "title": "Posts para advogados: Imobiliário e Locação (Lei 8.245), 30 posts editáveis",
-   "summary": "30 posts editáveis de Imobiliário e Locação (Lei 8.245) para o Instagram do escritório, com legenda pronta e o artigo de lei em cada um. Veja 3 de amostra e os 30 temas.",
-   "date_published": "2026-12-08T12:00:00Z",
-   "date_modified": "2026-12-08T12:00:00Z",
-   "image": "https://araujo19con.github.io/questaodiaria/img/capa-pack-imobiliario.jpg"
-  },
-  {
-   "id": "https://araujo19con.github.io/questaodiaria/posts-para-advogados/packs/familia/",
-   "url": "https://araujo19con.github.io/questaodiaria/posts-para-advogados/packs/familia/",
-   "title": "Posts para advogados: Direito de Família (Código Civil), 30 posts editáveis",
-   "summary": "30 posts editáveis de Direito de Família (Código Civil) para o Instagram do escritório, com legenda pronta e o artigo de lei em cada um. Veja 3 de amostra e os 30 temas.",
-   "date_published": "2026-12-08T12:00:00Z",
-   "date_modified": "2026-12-08T12:00:00Z",
-   "image": "https://araujo19con.github.io/questaodiaria/img/capa-pack-familia.jpg"
-  },
-  {
-   "id": "https://araujo19con.github.io/questaodiaria/posts-para-advogados/packs/empresarial/",
-   "url": "https://araujo19con.github.io/questaodiaria/posts-para-advogados/packs/empresarial/",
-   "title": "Posts para advogados: Direito Empresarial, 30 posts editáveis",
-   "summary": "30 posts editáveis de Direito Empresarial para o Instagram do escritório, com legenda pronta e o artigo de lei em cada um. Veja 3 de amostra e os 30 temas.",
-   "date_published": "2026-12-08T12:00:00Z",
-   "date_modified": "2026-12-08T12:00:00Z",
-   "image": "https://araujo19con.github.io/questaodiaria/img/capa-pack-empresarial.jpg"
-  },
-  {
-   "id": "https://araujo19con.github.io/questaodiaria/posts-para-advogados/packs/eca/",
-   "url": "https://araujo19con.github.io/questaodiaria/posts-para-advogados/packs/eca/",
-   "title": "Posts para advogados: Criança e Adolescente (ECA), 30 posts editáveis",
-   "summary": "30 posts editáveis de Criança e Adolescente (ECA) para o Instagram do escritório, com legenda pronta e o artigo de lei em cada um. Veja 3 de amostra e os 30 temas.",
-   "date_published": "2026-12-08T12:00:00Z",
-   "date_modified": "2026-12-08T12:00:00Z",
-   "image": "https://araujo19con.github.io/questaodiaria/img/capa-pack-eca.jpg"
-  },
-  {
-   "id": "https://araujo19con.github.io/questaodiaria/posts-para-advogados/packs/consumidor/",
-   "url": "https://araujo19con.github.io/questaodiaria/posts-para-advogados/packs/consumidor/",
-   "title": "Posts para advogados: Direito do Consumidor (CDC), 30 posts editáveis",
-   "summary": "30 posts editáveis de Direito do Consumidor (CDC) para o Instagram do escritório, com legenda pronta e o artigo de lei em cada um. Veja 3 de amostra e os 30 temas.",
-   "date_published": "2026-12-08T12:00:00Z",
-   "date_modified": "2026-12-08T12:00:00Z",
-   "image": "https://araujo19con.github.io/questaodiaria/img/capa-pack-consumidor.jpg"
-  },
-  {
-   "id": "https://araujo19con.github.io/questaodiaria/posts-para-advogados/packs/civil/",
-   "url": "https://araujo19con.github.io/questaodiaria/posts-para-advogados/packs/civil/",
-   "title": "Posts para advogados: Direito Civil (Contratos), 30 posts editáveis",
-   "summary": "30 posts editáveis de Direito Civil (Contratos) para o Instagram do escritório, com legenda pronta e o artigo de lei em cada um. Veja 3 de amostra e os 30 temas.",
-   "date_published": "2026-12-08T12:00:00Z",
-   "date_modified": "2026-12-08T12:00:00Z",
-   "image": "https://araujo19con.github.io/questaodiaria/img/capa-pack-civil.jpg"
-  },
-  {
-   "id": "https://araujo19con.github.io/questaodiaria/posts-para-advogados/ideias/trabalho/",
-   "url": "https://araujo19con.github.io/questaodiaria/posts-para-advogados/ideias/trabalho/",
-   "title": "Ideias de posts para advogado de Direito do Trabalho (CLT): 10 temas",
-   "summary": "10 ideias de post informativo para advogados de Direito do Trabalho (CLT), cada uma com a base legal e uma legenda de exemplo, dentro do Provimento 205/2021.",
-   "date_published": "2026-12-08T12:00:00Z",
-   "date_modified": "2026-12-08T12:00:00Z",
-   "image": "https://araujo19con.github.io/questaodiaria/img/capa-pack-trabalho.jpg"
-  },
-  {
-   "id": "https://araujo19con.github.io/questaodiaria/posts-para-advogados/ideias/sucessoes/",
-   "url": "https://araujo19con.github.io/questaodiaria/posts-para-advogados/ideias/sucessoes/",
-   "title": "Ideias de posts para advogado de Direito das Sucessões: 10 temas",
-   "summary": "10 ideias de post informativo para advogados de Direito das Sucessões, cada uma com a base legal e uma legenda de exemplo, dentro do Provimento 205/2021.",
-   "date_published": "2026-12-08T12:00:00Z",
-   "date_modified": "2026-12-08T12:00:00Z",
-   "image": "https://araujo19con.github.io/questaodiaria/img/capa-pack-sucessoes.jpg"
-  },
-  {
-   "id": "https://araujo19con.github.io/questaodiaria/posts-para-advogados/ideias/respcivil/",
-   "url": "https://araujo19con.github.io/questaodiaria/posts-para-advogados/ideias/respcivil/",
-   "title": "Ideias de posts para advogado de Responsabilidade Civil: 10 temas",
-   "summary": "10 ideias de post informativo para advogados de Responsabilidade Civil, cada uma com a base legal e uma legenda de exemplo, dentro do Provimento 205/2021.",
-   "date_published": "2026-12-08T12:00:00Z",
-   "date_modified": "2026-12-08T12:00:00Z",
-   "image": "https://araujo19con.github.io/questaodiaria/img/capa-pack-respcivil.jpg"
-  },
-  {
-   "id": "https://araujo19con.github.io/questaodiaria/posts-para-advogados/ideias/reais/",
-   "url": "https://araujo19con.github.io/questaodiaria/posts-para-advogados/ideias/reais/",
-   "title": "Ideias de posts para advogado de Direitos Reais: 10 temas",
-   "summary": "10 ideias de post informativo para advogados de Direitos Reais, cada uma com a base legal e uma legenda de exemplo, dentro do Provimento 205/2021.",
-   "date_published": "2026-12-08T12:00:00Z",
-   "date_modified": "2026-12-08T12:00:00Z",
-   "image": "https://araujo19con.github.io/questaodiaria/img/capa-pack-reais.jpg"
-  },
-  {
-   "id": "https://araujo19con.github.io/questaodiaria/posts-para-advogados/ideias/processo-civil/",
-   "url": "https://araujo19con.github.io/questaodiaria/posts-para-advogados/ideias/processo-civil/",
-   "title": "Ideias de posts para advogado de Processo Civil (CPC): 10 temas",
-   "summary": "10 ideias de post informativo para advogados de Processo Civil (CPC), cada uma com a base legal e uma legenda de exemplo, dentro do Provimento 205/2021.",
-   "date_published": "2026-12-08T12:00:00Z",
-   "date_modified": "2026-12-08T12:00:00Z",
-   "image": "https://araujo19con.github.io/questaodiaria/img/capa-pack-processo-civil.jpg"
-  },
-  {
-   "id": "https://araujo19con.github.io/questaodiaria/posts-para-advogados/ideias/previdenciario/",
-   "url": "https://araujo19con.github.io/questaodiaria/posts-para-advogados/ideias/previdenciario/",
-   "title": "Ideias de posts para advogado de Previdenciário (Lei 8.213): 10 temas",
-   "summary": "10 ideias de post informativo para advogados de Previdenciário (Lei 8.213), cada uma com a base legal e uma legenda de exemplo, dentro do Provimento 205/2021.",
-   "date_published": "2026-12-08T12:00:00Z",
-   "date_modified": "2026-12-08T12:00:00Z",
-   "image": "https://araujo19con.github.io/questaodiaria/img/capa-pack-previdenciario.jpg"
   }
  ]
 }

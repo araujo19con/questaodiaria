@@ -4045,6 +4045,27 @@ R: Sim, na alínea "b" do inciso XVI do art. 37: professor com outro cargo de qu
 P: Os prazos do art. 25 da Lei 13.460/2017 são em anos?
 R: Não. São 360, 540 e 720 dias.
 
+## Existe simulado de legislação federal para concurso de câmara ou prefeitura?
+URL: https://araujo19con.github.io/questaodiaria/legislacao-federal-concursos-municipais/simulados-finais/
+Atualizado em: 2026-12-10
+Simulados Finais Legislação Federal Base: 50 itens Certo/Errado sobre Lei 14.133, 4.320, LRF, LAI, LGPD, 13.460 e 8.159, por R$ 14,90.
+
+Seções: Perguntas frequentes
+P: Existe simulado de legislação federal para concurso de câmara ou prefeitura?
+R: Sim. O Simulados Finais Legislação Federal Base reúne 2 simulados de 25 itens Certo/Errado sobre as leis federais que as bancas municipais mais repetem, com gabarito comentado e o trecho da lei em cada resposta. Custa R$ 14,90.
+P: Quais leis o simulado cobra?
+R: Lei 14.133/2021 (licitações), Lei 4.320/1964 (orçamento), Lei Complementar 101/2000 (LRF), Lei 12.527/2011 (acesso à informação), Lei 13.709/2018 (LGPD), Lei 13.460/2017 (direitos do usuário de serviços públicos) e Lei 8.159/1991 (arquivos).
+P: Quantos itens tem e qual o formato?
+R: 50 itens Certo/Errado, divididos em 2 simulados de 25, com gabarito comentado e o texto literal da lei que sustenta cada resposta.
+P: Quanto custa e tem garantia?
+R: O Simulados Finais custa R$ 14,90, com 7 dias de garantia pela Hotmart.
+P: Qual a diferença para o material Legislação Federal Base?
+R: O material traz o resumo das normas e 41 questões comentadas (R$ 24,90). O simulado traz 50 itens novos, de outros dispositivos, para treinar em volume perto da prova.
+P: Serve para qualquer concurso municipal?
+R: Serve para cargos em que o edital cobra legislação federal, como licitações, orçamento, responsabilidade fiscal, acesso à informação e proteção de dados. Confira o conteúdo programático do seu edital.
+P: Este material é oficial?
+R: Não. É um material independente, sem vínculo com órgão público ou banca, e não garante aprovação.
+
 ## MEI 2027: o que muda com a LC 238/2026 (limite, empregados e remissão)
 URL: https://araujo19con.github.io/questaodiaria/mei-2027/
 Atualizado em: 2026-12-05

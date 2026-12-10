@@ -436,7 +436,7 @@ Seções: Escolha o concurso | Provas por data | Páginas de apoio (resumos e ar
 
 ## Provas da ITAME: legislação e questões por concurso
 URL: https://araujo19con.github.io/questaodiaria/bancas/itame/
-Atualizado em: 2026-12-08
+Atualizado em: 2026-12-10
 Materiais de legislação para provas da ITAME (Câmara de Vila Boa, Câmara de Santa Helena de Goiás, Campo Limpo de Goiás): resumos, questões inéditas no estilo da banca e a data de cada prova.
 
 Seções: Escolha o concurso | Provas por data | Páginas de apoio (resumos e artigos grátis) | Outros temas
@@ -2356,10 +2356,10 @@ R: Não. É um material independente, sem vínculo com o órgão ou com a banca,
 
 ## Câmara de Vila Boa 2027 (ITAME): Regimento, Lei Orgânica e Estatuto em questões
 URL: https://araujo19con.github.io/questaodiaria/camara-vila-boa/
-Atualizado em: 2026-12-09
+Atualizado em: 2026-12-10
 Concurso da Câmara de Vila Boa/GO 2027 (ITAME): o que cai em Legislação, divergências entre Regimento, Lei Orgânica e Estatuto e 5 questões grátis comentadas.
 
-Seções: O que o edital diz | Onde as normas divergem | Quanto vale a legislação em cada cargo | 5 questões grátis de Legislação da Câmara de Vila Boa | Material completo: Legislação Câmara de Vila Boa 2027 | Auxiliar Administrativo e Controlador Interno: a legislação é federal | Salve esta imagem no Pinterest | Quer treinar com simulados?
+Seções: O que o edital diz | Onde as normas divergem | Quanto vale a legislação em cada cargo | 5 questões grátis de Legislação da Câmara de Vila Boa | Material completo: Legislação Câmara de Vila Boa 2027 | Auxiliar Administrativo e Controlador Interno: a legislação é federal | Salve esta imagem no Pinterest | Quer treinar com simulados? | Situações de busca deste concurso
 P: O material é oficial da ITAME ou do órgão?
 R: Não. É um material independente, sem vínculo com Câmara Municipal de Vila Boa/GO nem com a banca. As questões são inéditas, elaboradas no estilo da banca, e não garantem aprovação.
 P: Em que formato vem e quanto custa?
@@ -2376,10 +2376,10 @@ Seções: 3.1 Regras gerais | 3.2 As 4 Comissões Permanentes (RI, art. 34): 3 V
 
 ## Quando é a prova do concurso da Câmara Municipal de Vila Boa/GO?
 URL: https://araujo19con.github.io/questaodiaria/camara-vila-boa/data-da-prova/
-Atualizado em: 2026-12-08
+Atualizado em: 2026-12-10
 Data, banca e legislação da prova da Câmara de Vila Boa (17/01/2027, ITAME). Veja o conteúdo grátis e o resumo do material.
 
-Seções: Conteúdo grátis sobre a Câmara de Vila Boa | Perguntas frequentes
+Seções: Conteúdo grátis sobre a Câmara de Vila Boa | Perguntas frequentes | Situações de busca deste concurso
 P: Quando é a prova do concurso da Câmara Municipal de Vila Boa/GO?
 R: A prova do concurso da Câmara Municipal de Vila Boa/GO está marcada para 17/01/2027 (domingo), organizada pela banca ITAME, conforme os dados que conferimos. Confirme sempre no edital.
 P: Qual banca organiza o concurso da Câmara Municipal de Vila Boa/GO?
@@ -2396,12 +2396,53 @@ Estatuto dos Servidores de Vila Boa/GO (LC de 10/06/2002) para o ITAME: provimen
 
 Seções: 6.1 Conceitos e ingresso | 6.2 Estabilidade e jornada | 7. DIVERGÊNCIAS ENTRE AS NORMAS | 8. TOP 20 DISPOSITIVOS | 9. FONTES | Quer o resumo completo e as questões comentadas? | Mais conteúdo grátis de Câmara de Vila Boa
 
+## Quando sai o gabarito da Câmara de Vila Boa e como é o resultado?
+URL: https://araujo19con.github.io/questaodiaria/camara-vila-boa/gabarito-e-recurso/
+Atualizado em: 2026-12-10
+Datas previstas do gabarito preliminar, dos recursos e dos resultados do concurso da Câmara de Vila Boa/GO (ITAME), conforme o cronograma da banca.
+
+Seções: Cronograma depois da prova | Perguntas frequentes | Veja também
+P: Quando sai o gabarito da Câmara de Vila Boa e como é o resultado?
+R: O gabarito preliminar sai em 19/01/2027, dois dias depois da prova de 17/01. O julgamento dos recursos contra o gabarito sai em 04/02/2027, o resultado preliminar em 12/02/2027 e o resultado final em 23/02/2027, segundo o cronograma da ITAME.
+P: Quando sai o resultado final do concurso da Câmara de Vila Boa?
+R: Em 23/02/2027, com classificação dos aprovados pelo ponto de corte do edital. A lista final para homologação sai em 02/03/2027.
+P: Qual o prazo do recurso contra o gabarito?
+R: O cronograma não informa. O prazo vem no edital que divulgar o gabarito preliminar, previsto para 19/01/2027.
+
+## Qual o valor e o prazo da inscrição do concurso da Câmara de Vila Boa?
+URL: https://araujo19con.github.io/questaodiaria/camara-vila-boa/inscricao-e-taxa/
+Atualizado em: 2026-12-10
+Taxa de inscrição, prazos e vagas por cargo do concurso da Câmara de Vila Boa/GO (ITAME), com inscritos homologados, conforme o portal da banca.
+
+Seções: Prazos | Vagas | Inscritos homologados por cargo | Qual legislação cai em cada cargo? | Perguntas frequentes | Veja também
+P: Qual o valor e o prazo da inscrição do concurso da Câmara de Vila Boa?
+R: As taxas foram de R$ 80, R$ 100 e R$ 180, conforme o cargo, e a banca é a ITAME. As inscrições foram de 28/10 a 18/11/2026 e o último dia para pagar o boleto era 20/11/2026: já encerradas.
+P: Qual a banca do concurso da Câmara de Vila Boa?
+R: A ITAME (Instituto de Apoio Administrativo Municipal e Educacional), com informações em www.itame.com.br.
+P: As inscrições ainda estão abertas?
+R: Não: terminaram em 18/11/2026.
+P: Quantos candidatos se inscreveram no Auxiliar Administrativo?
+R: 155 inscrições homologadas, a maior concorrência entre os cinco cargos.
+
 ## Lei Orgânica de Vila Boa: o que cai na prova da Câmara
 URL: https://araujo19con.github.io/questaodiaria/camara-vila-boa/lei-organica-de-vila-boa/
 Atualizado em: 2026-12-09
 Lei Orgânica do Município de Vila Boa/GO (concurso da Câmara 2027, ITAME): quóruns, prazos de veto, urgência e contas do Prefeito, com o artigo e questões comentadas.
 
 Seções: Quóruns e prazos da Lei Orgânica | Onde a Lei Orgânica diverge do Regimento | Questões grátis da Lei Orgânica de Vila Boa | Material completo: Legislação Câmara de Vila Boa 2027 | Salve esta imagem no Pinterest
+
+## Quando saem o local e o horário da prova da Câmara de Vila Boa?
+URL: https://araujo19con.github.io/questaodiaria/camara-vila-boa/local-e-horario-da-prova/
+Atualizado em: 2026-12-10
+Quando saem o local e o horário da prova da Câmara de Vila Boa/GO (ITAME), datas de 16 e 17/01/2027 e regras de identidade do edital.
+
+Seções: Datas | Onde conferir | Documento de identidade | Perguntas frequentes | Veja também
+P: Quando saem o local e o horário da prova da Câmara de Vila Boa?
+R: Os locais e horários da prova objetiva são divulgados em 11/01/2027. A prova é em 17/01/2027 e, pelo número de inscritos, também pode acontecer em 16/01/2027 (sábado), conforme o item 9.1 do edital.
+P: A prova de Vila Boa é domingo ou sábado?
+R: A data prevista é domingo, 17/01/2027. Pelo item 9.1, em razão do número de inscritos a prova também pode ser aplicada no sábado, 16/01/2027.
+P: Posso levar a carteira de estudante como identidade?
+R: Não. O item 10.6 do edital lista a carteira de estudante entre os documentos que não são aceitos.
 
 ## Mesa Diretora da Câmara de Vila Boa: eleição, recondução e quando o Presidente vota
 URL: https://araujo19con.github.io/questaodiaria/camara-vila-boa/mesa-diretora-eleicao-reconducao-camara-vila-boa-regimento/
@@ -2433,14 +2474,14 @@ Seções: Prazos e quóruns do Regimento Interno | Alterações recentes | Quest
 
 ## Concursos de Câmara Municipal: legislação e questões
 URL: https://araujo19con.github.io/questaodiaria/camaras-municipais/
-Atualizado em: 2026-12-09
+Atualizado em: 2026-12-10
 Concursos de Câmara Municipal: Regimento Interno, Lei Orgânica e Estatuto em resumos e questões inéditas no estilo da banca. Veja por cidade, banca e data da prova.
 
 Seções: Escolha o concurso | Provas por data | Por estado | Por banca | Páginas de apoio (resumos e artigos grátis) | Outros temas
 
 ## Concursos de Câmara Municipal em Goiás: legislação e questões
 URL: https://araujo19con.github.io/questaodiaria/camaras-municipais/go/
-Atualizado em: 2026-12-08
+Atualizado em: 2026-12-10
 Concursos de Câmara Municipal em Goiás: Cristalina, Pires do Rio, Vila Boa, Santa Helena de Goiás, Campo Limpo de Goiás. Regimento Interno e Lei Orgânica em resumos e questões inéditas no estilo da banca.
 
 Seções: Escolha o concurso | Provas por data | Páginas de apoio (resumos e artigos grátis)

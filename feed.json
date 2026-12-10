@@ -186,6 +186,33 @@
    "image": "https://araujo19con.github.io/questaodiaria/img/pins-auto/gcm-angra-dos-reis-simulados-finais.jpg"
   },
   {
+   "id": "https://araujo19con.github.io/questaodiaria/camara-vila-boa/local-e-horario-da-prova/",
+   "url": "https://araujo19con.github.io/questaodiaria/camara-vila-boa/local-e-horario-da-prova/",
+   "title": "Prova da Câmara de Vila Boa: local, horário e datas",
+   "summary": "Quando saem o local e o horário da prova da Câmara de Vila Boa/GO (ITAME), datas de 16 e 17/01/2027 e regras de identidade do edital.",
+   "date_published": "2026-12-10T12:00:00Z",
+   "date_modified": "2026-12-10T12:00:00Z",
+   "image": "https://araujo19con.github.io/questaodiaria/img/pins-auto/camara-vila-boa-local-e-horario-da-prova.jpg"
+  },
+  {
+   "id": "https://araujo19con.github.io/questaodiaria/camara-vila-boa/inscricao-e-taxa/",
+   "url": "https://araujo19con.github.io/questaodiaria/camara-vila-boa/inscricao-e-taxa/",
+   "title": "Inscrição Câmara de Vila Boa: taxa, prazos e vagas",
+   "summary": "Taxa de inscrição, prazos e vagas por cargo do concurso da Câmara de Vila Boa/GO (ITAME), com inscritos homologados, conforme o portal da banca.",
+   "date_published": "2026-12-10T12:00:00Z",
+   "date_modified": "2026-12-10T12:00:00Z",
+   "image": "https://araujo19con.github.io/questaodiaria/img/pins-auto/camara-vila-boa-inscricao-e-taxa.jpg"
+  },
+  {
+   "id": "https://araujo19con.github.io/questaodiaria/camara-vila-boa/gabarito-e-recurso/",
+   "url": "https://araujo19con.github.io/questaodiaria/camara-vila-boa/gabarito-e-recurso/",
+   "title": "Gabarito e resultado da Câmara de Vila Boa: datas",
+   "summary": "Datas previstas do gabarito preliminar, dos recursos e dos resultados do concurso da Câmara de Vila Boa/GO (ITAME), conforme o cronograma da banca.",
+   "date_published": "2026-12-10T12:00:00Z",
+   "date_modified": "2026-12-10T12:00:00Z",
+   "image": "https://araujo19con.github.io/questaodiaria/img/pins-auto/camara-vila-boa-gabarito-e-recurso.jpg"
+  },
+  {
    "id": "https://araujo19con.github.io/questaodiaria/alepa/local-e-horario-da-prova/",
    "url": "https://araujo19con.github.io/questaodiaria/alepa/local-e-horario-da-prova/",
    "title": "Prova da ALEPA 13/12: horário, local e o que levar",
@@ -438,10 +465,55 @@
    "image": "https://araujo19con.github.io/questaodiaria/img/logo.png"
   },
   {
+   "id": "https://araujo19con.github.io/questaodiaria/camaras-municipais/go/",
+   "url": "https://araujo19con.github.io/questaodiaria/camaras-municipais/go/",
+   "title": "Concursos de Câmara Municipal em Goiás: legislação",
+   "summary": "Concursos de Câmara Municipal em Goiás: Cristalina, Pires do Rio, Vila Boa, Santa Helena de Goiás, Campo Limpo de Goiás. Regimento Interno e Lei Orgânica em resumos e questões inéditas no estilo da banca.",
+   "date_published": "2026-12-08T12:00:00Z",
+   "date_modified": "2026-12-10T12:00:00Z",
+   "image": "https://araujo19con.github.io/questaodiaria/img/logo.png"
+  },
+  {
+   "id": "https://araujo19con.github.io/questaodiaria/camaras-municipais/",
+   "url": "https://araujo19con.github.io/questaodiaria/camaras-municipais/",
+   "title": "Concursos de Câmara Municipal: legislação e questões",
+   "summary": "Concursos de Câmara Municipal: Regimento Interno, Lei Orgânica e Estatuto em resumos e questões inéditas no estilo da banca. Veja por cidade, banca e data da prova.",
+   "date_published": "2026-12-08T12:00:00Z",
+   "date_modified": "2026-12-10T12:00:00Z",
+   "image": "https://araujo19con.github.io/questaodiaria/img/logo.png"
+  },
+  {
+   "id": "https://araujo19con.github.io/questaodiaria/camara-vila-boa/data-da-prova/",
+   "url": "https://araujo19con.github.io/questaodiaria/camara-vila-boa/data-da-prova/",
+   "title": "Prova da Câmara de Vila Boa: 17/01/2027, banca ITAME",
+   "summary": "Data, banca e legislação da prova da Câmara de Vila Boa (17/01/2027, ITAME). Veja o conteúdo grátis e o resumo do material.",
+   "date_published": "2026-12-08T12:00:00Z",
+   "date_modified": "2026-12-10T12:00:00Z",
+   "image": "https://araujo19con.github.io/questaodiaria/img/logo.png"
+  },
+  {
+   "id": "https://araujo19con.github.io/questaodiaria/camara-vila-boa/",
+   "url": "https://araujo19con.github.io/questaodiaria/camara-vila-boa/",
+   "title": "Câmara de Vila Boa 2027 (ITAME): Regimento, Lei Orgânica e Estatuto em questões",
+   "summary": "Concurso da Câmara de Vila Boa/GO 2027 (ITAME): o que cai em Legislação, divergências entre Regimento, Lei Orgânica e Estatuto e 5 questões grátis comentadas.",
+   "date_published": "2026-12-08T12:00:00Z",
+   "date_modified": "2026-12-10T12:00:00Z",
+   "image": "https://araujo19con.github.io/questaodiaria/img/capa-camara-vila-boa.jpg"
+  },
+  {
    "id": "https://araujo19con.github.io/questaodiaria/bancas/selecon/",
    "url": "https://araujo19con.github.io/questaodiaria/bancas/selecon/",
    "title": "Provas da Selecon: legislação e questões por concurso",
    "summary": "Materiais de legislação para provas da Selecon (Câmara de Cuiabá, GCM São Gonçalo): resumos, questões inéditas no estilo da banca e a data de cada prova.",
+   "date_published": "2026-12-08T12:00:00Z",
+   "date_modified": "2026-12-10T12:00:00Z",
+   "image": "https://araujo19con.github.io/questaodiaria/img/logo.png"
+  },
+  {
+   "id": "https://araujo19con.github.io/questaodiaria/bancas/itame/",
+   "url": "https://araujo19con.github.io/questaodiaria/bancas/itame/",
+   "title": "Provas da ITAME: legislação e questões por concurso",
+   "summary": "Materiais de legislação para provas da ITAME (Câmara de Vila Boa, Câmara de Santa Helena de Goiás, Campo Limpo de Goiás): resumos, questões inéditas no estilo da banca e a data de cada prova.",
    "date_published": "2026-12-08T12:00:00Z",
    "date_modified": "2026-12-10T12:00:00Z",
    "image": "https://araujo19con.github.io/questaodiaria/img/logo.png"
@@ -472,78 +544,6 @@
    "date_published": "2026-12-08T12:00:00Z",
    "date_modified": "2026-12-10T12:00:00Z",
    "image": "https://araujo19con.github.io/questaodiaria/img/pins-auto/alepa-inscricao-e-taxa.jpg"
-  },
-  {
-   "id": "https://araujo19con.github.io/questaodiaria/alepa/gabarito-e-recurso/",
-   "url": "https://araujo19con.github.io/questaodiaria/alepa/gabarito-e-recurso/",
-   "title": "Gabarito e recurso ALEPA: datas",
-   "summary": "Gabarito preliminar, prazo de recurso e regras para recorrer no concurso da ALEPA (Fundação Cetap), conforme o cronograma do edital.",
-   "date_published": "2026-12-08T12:00:00Z",
-   "date_modified": "2026-12-10T12:00:00Z",
-   "image": "https://araujo19con.github.io/questaodiaria/img/pins-auto/alepa-gabarito-e-recurso.jpg"
-  },
-  {
-   "id": "https://araujo19con.github.io/questaodiaria/alepa/data-da-prova/",
-   "url": "https://araujo19con.github.io/questaodiaria/alepa/data-da-prova/",
-   "title": "Prova da ALEPA: 13/12/2026, banca Cetap",
-   "summary": "Data, banca e legislação da prova da ALEPA (13/12/2026, Cetap). Veja o conteúdo grátis e o resumo do material.",
-   "date_published": "2026-12-08T12:00:00Z",
-   "date_modified": "2026-12-10T12:00:00Z",
-   "image": "https://araujo19con.github.io/questaodiaria/img/pins-auto/alepa-data-da-prova.jpg"
-  },
-  {
-   "id": "https://araujo19con.github.io/questaodiaria/alepa/conteudo-programatico/",
-   "url": "https://araujo19con.github.io/questaodiaria/alepa/conteudo-programatico/",
-   "title": "O que cai na prova da ALEPA: conteúdo programático",
-   "summary": "Conteúdo programático do concurso da ALEPA (Fundação Cetap): estrutura da prova objetiva e normas de Legislação listadas no edital.",
-   "date_published": "2026-12-08T12:00:00Z",
-   "date_modified": "2026-12-10T12:00:00Z",
-   "image": "https://araujo19con.github.io/questaodiaria/img/pins-auto/alepa-conteudo-programatico.jpg"
-  },
-  {
-   "id": "https://araujo19con.github.io/questaodiaria/reciclagem-vigilante/",
-   "url": "https://araujo19con.github.io/questaodiaria/reciclagem-vigilante/",
-   "title": "Reciclagem de vigilante: o que a lei diz hoje",
-   "summary": "Reciclagem de vigilante na Lei 14.967/2024 e no Decreto 13.012/2026: curso de atualização, escola autorizada pela PF e certificado. Resumo e questões grátis.",
-   "date_published": "2026-12-08T12:00:00Z",
-   "date_modified": "2026-12-09T12:00:00Z",
-   "image": "https://araujo19con.github.io/questaodiaria/img/pins-auto/reciclagem-vigilante.jpg"
-  },
-  {
-   "id": "https://araujo19con.github.io/questaodiaria/prova-teorica-cnh/",
-   "url": "https://araujo19con.github.io/questaodiaria/prova-teorica-cnh/",
-   "title": "Prova teórica da CNH 2026: quantas questões e quantos acertos",
-   "summary": "Prova teórica da CNH 2026: 30 questões, 20 acertos, uma hora e tentativas sem limite pela Resolução Contran 1.020/2025. Questões grátis do CTB comentadas.",
-   "date_published": "2026-12-08T12:00:00Z",
-   "date_modified": "2026-12-09T12:00:00Z",
-   "image": "https://araujo19con.github.io/questaodiaria/img/capa-prova-teorica-cnh.png"
-  },
-  {
-   "id": "https://araujo19con.github.io/questaodiaria/prova-anac-drone/",
-   "url": "https://araujo19con.github.io/questaodiaria/prova-anac-drone/",
-   "title": "Prova da ANAC para piloto de drone 2027: regras e resumo",
-   "summary": "Prova teórica da ANAC para piloto de drone: obrigatória a partir de 01/01/2027 (RBAC 100), com consulta e nota mínima de 70%. Resumo, números e questões grátis.",
-   "date_published": "2026-12-08T12:00:00Z",
-   "date_modified": "2026-12-09T12:00:00Z",
-   "image": "https://araujo19con.github.io/questaodiaria/img/capa-prova-anac-drone.png"
-  },
-  {
-   "id": "https://araujo19con.github.io/questaodiaria/pmal-cbmal/simulados-finais/",
-   "url": "https://araujo19con.github.io/questaodiaria/pmal-cbmal/simulados-finais/",
-   "title": "Simulados Finais PMAL e CBMAL (Cebraspe): R$ 14,90",
-   "summary": "Simulado de legislação para a prova da PMAL e CBMAL (Cebraspe), com formato, preço de R$ 14,90 e como se compara ao material completo.",
-   "date_published": "2026-12-08T12:00:00Z",
-   "date_modified": "2026-12-09T12:00:00Z",
-   "image": "https://araujo19con.github.io/questaodiaria/img/logo.png"
-  },
-  {
-   "id": "https://araujo19con.github.io/questaodiaria/campo-limpo-goias/simulados-finais/",
-   "url": "https://araujo19con.github.io/questaodiaria/campo-limpo-goias/simulados-finais/",
-   "title": "Simulados Finais Campo Limpo de Goiás (ITAME): R$ 14,90",
-   "summary": "Simulado de legislação para a prova da Campo Limpo de Goiás (ITAME), com formato, preço de R$ 14,90 e como se compara ao material completo.",
-   "date_published": "2026-12-08T12:00:00Z",
-   "date_modified": "2026-12-09T12:00:00Z",
-   "image": "https://araujo19con.github.io/questaodiaria/img/pins-auto/campo-limpo-goias-simulados-finais.jpg"
   }
  ]
 }

@@ -65,7 +65,7 @@ Seções: 2.1 Poderes e Assembleia (CE, arts. 11, 86 a 91) | 2.2 Competência ex
 
 ## O que cai na prova do concurso da ALEPA?
 URL: https://araujo19con.github.io/questaodiaria/alepa/conteudo-programatico/
-Atualizado em: 2026-12-08
+Atualizado em: 2026-12-10
 Conteúdo programático do concurso da ALEPA (Fundação Cetap): estrutura da prova objetiva e normas de Legislação listadas no edital.
 
 Seções: Estrutura da prova | Legislação: o que o edital lista | Demais disciplinas | Perguntas frequentes | Veja também
@@ -107,7 +107,7 @@ Seções: Quer o resumo completo e as questões comentadas? | Mais conteúdo gr�
 
 ## Quando sai o gabarito do concurso da ALEPA e como recorrer?
 URL: https://araujo19con.github.io/questaodiaria/alepa/gabarito-e-recurso/
-Atualizado em: 2026-12-08
+Atualizado em: 2026-12-10
 Gabarito preliminar, prazo de recurso e regras para recorrer no concurso da ALEPA (Fundação Cetap), conforme o cronograma do edital.
 
 Seções: Datas do gabarito e dos recursos | Regras do recurso | Perguntas frequentes | Veja também
@@ -135,7 +135,7 @@ R: Até 14 anos (art. 12, I). Na lesão ao erário, até 12 anos (art. 12, II).
 
 ## Qual o valor e o prazo da inscrição do concurso da ALEPA?
 URL: https://araujo19con.github.io/questaodiaria/alepa/inscricao-e-taxa/
-Atualizado em: 2026-12-08
+Atualizado em: 2026-12-10
 Taxa de inscrição do concurso da ALEPA (Fundação Cetap): R$ 98,00. Prazos, pagamento e isenção, conforme o edital.
 
 Seções: Cargos e vagas | Pagamento, isenção e confirmação | Perguntas frequentes | Veja também
@@ -166,6 +166,21 @@ Atualizado em: 2026-11-26
 Resumo da LGPD para concursos: conceitos, bases legais, dados sensíveis, direitos do titular, agentes de tratamento, ANPD e sanções, com os artigos.
 
 Seções: Quer o resumo completo e as questões comentadas? | Mais conteúdo grátis de ALEPA
+
+## Qual o horário e o que levar para a prova da ALEPA em 13/12/2026?
+URL: https://araujo19con.github.io/questaodiaria/alepa/local-e-horario-da-prova/
+Atualizado em: 2026-12-10
+Horário de fechamento dos portões, documentos aceitos e material permitido na prova objetiva da ALEPA (Cetap), conforme o edital de homologação.
+
+Seções: Horário | O que levar | Documentos aceitos como identidade | Documentos que não são aceitos | Onde é a minha prova? | Depois da prova | Perguntas frequentes | Veja também
+P: Qual o horário e o que levar para a prova da ALEPA em 13/12/2026?
+R: Os portões fecham às 08h45 (horário de Brasília/PA), no turno da manhã, e o candidato deve chegar com pelo menos 60 minutos de antecedência, levando documento oficial de identidade original e caneta esferográfica de tinta preta em material transparente.
+P: A que horas fecham os portões da prova da ALEPA?
+R: Às 08h45, horário de Brasília/PA, no turno da manhã, impreterivelmente (item 3.1 do edital de homologação).
+P: Onde descubro o local da minha prova?
+R: Na Área do Candidato, em www.fundacaocetap.com.br. A ALEPA e a Cetap não enviam o local por telegrama, telefone ou e-mail (item 2 do edital de homologação).
+P: Posso entrar com a cópia do documento?
+R: Não. Cópia, mesmo autenticada, não é aceita: é preciso o documento oficial original e dentro da validade (itens 3.3 e 3.4).
 
 ## Mesa Diretora da ALEPA: composição, competências e Presidente (Regimento)
 URL: https://araujo19con.github.io/questaodiaria/alepa/mesa-diretora-composicao-competencias-alepa-regimento/
@@ -225,7 +240,7 @@ Seções: 1.0 A Resolução nº 02/2022 (5 artigos) | 1.1 Assembleia, legislatur
 
 ## Quando sai o resultado do concurso da ALEPA e como é a nomeação?
 URL: https://araujo19con.github.io/questaodiaria/alepa/resultado-e-posse/
-Atualizado em: 2026-12-08
+Atualizado em: 2026-12-10
 Datas de resultado do concurso da ALEPA (Fundação Cetap) e regras de nomeação e posse previstas no edital.
 
 Seções: Datas de resultado | Nomeação e posse | Perguntas frequentes | Veja também
@@ -386,7 +401,7 @@ R: Condutores de dispositivos flutuantes e de embarcações miúdas sem propuls�
 
 ## Concursos de Assembleia Legislativa: legislação e questões
 URL: https://araujo19con.github.io/questaodiaria/assembleias-legislativas/
-Atualizado em: 2026-12-08
+Atualizado em: 2026-12-10
 Concurso de Assembleia Legislativa: Regimento Interno, Constituição Estadual, ética no serviço público e LGPD em resumos e questões inéditas no estilo da banca.
 
 Seções: Escolha o concurso | Provas por data | Páginas de apoio (resumos e artigos grátis) | Outros temas

@@ -6,6 +6,15 @@
  "feed_url": "https://araujo19con.github.io/questaodiaria/feed.json",
  "items": [
   {
+   "id": "https://araujo19con.github.io/questaodiaria/alepa/local-e-horario-da-prova/",
+   "url": "https://araujo19con.github.io/questaodiaria/alepa/local-e-horario-da-prova/",
+   "title": "Prova da ALEPA 13/12: horário, local e o que levar",
+   "summary": "Horário de fechamento dos portões, documentos aceitos e material permitido na prova objetiva da ALEPA (Cetap), conforme o edital de homologação.",
+   "date_published": "2026-12-10T12:00:00Z",
+   "date_modified": "2026-12-10T12:00:00Z",
+   "image": "https://araujo19con.github.io/questaodiaria/img/pins-auto/alepa-local-e-horario-da-prova.jpg"
+  },
+  {
    "id": "https://araujo19con.github.io/questaodiaria/camara-osasco/regimento-interno-da-camara-municipal-de-osasco-sp/",
    "url": "https://araujo19con.github.io/questaodiaria/camara-osasco/regimento-interno-da-camara-municipal-de-osasco-sp/",
    "title": "Regimento Interno da Câmara Municipal de Osasco/SP",
@@ -175,6 +184,51 @@
    "date_published": "2026-12-09T12:00:00Z",
    "date_modified": "2026-12-09T12:00:00Z",
    "image": "https://araujo19con.github.io/questaodiaria/img/pins-auto/arrais-amador-simulado.jpg"
+  },
+  {
+   "id": "https://araujo19con.github.io/questaodiaria/assembleias-legislativas/",
+   "url": "https://araujo19con.github.io/questaodiaria/assembleias-legislativas/",
+   "title": "Concursos de Assembleia Legislativa: legislação e questões",
+   "summary": "Concurso de Assembleia Legislativa: Regimento Interno, Constituição Estadual, ética no serviço público e LGPD em resumos e questões inéditas no estilo da banca.",
+   "date_published": "2026-12-08T12:00:00Z",
+   "date_modified": "2026-12-10T12:00:00Z",
+   "image": "https://araujo19con.github.io/questaodiaria/img/logo.png"
+  },
+  {
+   "id": "https://araujo19con.github.io/questaodiaria/alepa/resultado-e-posse/",
+   "url": "https://araujo19con.github.io/questaodiaria/alepa/resultado-e-posse/",
+   "title": "Resultado ALEPA: datas, nomeação e posse",
+   "summary": "Datas de resultado do concurso da ALEPA (Fundação Cetap) e regras de nomeação e posse previstas no edital.",
+   "date_published": "2026-12-08T12:00:00Z",
+   "date_modified": "2026-12-10T12:00:00Z",
+   "image": "https://araujo19con.github.io/questaodiaria/img/pins-auto/alepa-resultado-e-posse.jpg"
+  },
+  {
+   "id": "https://araujo19con.github.io/questaodiaria/alepa/inscricao-e-taxa/",
+   "url": "https://araujo19con.github.io/questaodiaria/alepa/inscricao-e-taxa/",
+   "title": "Inscrição ALEPA: taxa e prazo",
+   "summary": "Taxa de inscrição do concurso da ALEPA (Fundação Cetap): R$ 98,00. Prazos, pagamento e isenção, conforme o edital.",
+   "date_published": "2026-12-08T12:00:00Z",
+   "date_modified": "2026-12-10T12:00:00Z",
+   "image": "https://araujo19con.github.io/questaodiaria/img/pins-auto/alepa-inscricao-e-taxa.jpg"
+  },
+  {
+   "id": "https://araujo19con.github.io/questaodiaria/alepa/gabarito-e-recurso/",
+   "url": "https://araujo19con.github.io/questaodiaria/alepa/gabarito-e-recurso/",
+   "title": "Gabarito e recurso ALEPA: datas",
+   "summary": "Gabarito preliminar, prazo de recurso e regras para recorrer no concurso da ALEPA (Fundação Cetap), conforme o cronograma do edital.",
+   "date_published": "2026-12-08T12:00:00Z",
+   "date_modified": "2026-12-10T12:00:00Z",
+   "image": "https://araujo19con.github.io/questaodiaria/img/pins-auto/alepa-gabarito-e-recurso.jpg"
+  },
+  {
+   "id": "https://araujo19con.github.io/questaodiaria/alepa/conteudo-programatico/",
+   "url": "https://araujo19con.github.io/questaodiaria/alepa/conteudo-programatico/",
+   "title": "O que cai na prova da ALEPA: conteúdo programático",
+   "summary": "Conteúdo programático do concurso da ALEPA (Fundação Cetap): estrutura da prova objetiva e normas de Legislação listadas no edital.",
+   "date_published": "2026-12-08T12:00:00Z",
+   "date_modified": "2026-12-10T12:00:00Z",
+   "image": "https://araujo19con.github.io/questaodiaria/img/pins-auto/alepa-conteudo-programatico.jpg"
   },
   {
    "id": "https://araujo19con.github.io/questaodiaria/reciclagem-vigilante/",
@@ -490,60 +544,6 @@
    "date_published": "2026-12-08T12:00:00Z",
    "date_modified": "2026-12-08T12:00:00Z",
    "image": "https://araujo19con.github.io/questaodiaria/img/logo.png"
-  },
-  {
-   "id": "https://araujo19con.github.io/questaodiaria/sobre/",
-   "url": "https://araujo19con.github.io/questaodiaria/sobre/",
-   "title": "Sobre o Questão Diária Concursos: como o material é feito e conferido",
-   "summary": "Quem faz o Questão Diária Concursos, como os resumos e as questões são produzidos, como cada artigo é conferido com o texto oficial e o que o material não promete.",
-   "date_published": "2026-12-08T12:00:00Z",
-   "date_modified": "2026-12-08T12:00:00Z",
-   "image": "https://araujo19con.github.io/questaodiaria/img/logo.png"
-  },
-  {
-   "id": "https://araujo19con.github.io/questaodiaria/renovacao-automatica-cnh/",
-   "url": "https://araujo19con.github.io/questaodiaria/renovacao-automatica-cnh/",
-   "title": "Renovação automática da CNH: quem tem direito e como funciona",
-   "summary": "Renovação automática da CNH pela Lei 15.428/2026: quem tem direito, prazos de validade (10, 5 e 3 anos), exceções e o que ainda não está regulamentado.",
-   "date_published": "2026-12-08T12:00:00Z",
-   "date_modified": "2026-12-08T12:00:00Z",
-   "image": "https://araujo19con.github.io/questaodiaria/img/logo.png"
-  },
-  {
-   "id": "https://araujo19con.github.io/questaodiaria/recurso-multa-transito/",
-   "url": "https://araujo19con.github.io/questaodiaria/recurso-multa-transito/",
-   "title": "Como recorrer de multa de trânsito: prazos e passo a passo",
-   "summary": "Entenda as etapas do processo de multa de trânsito, os prazos de notificação, quando o auto é arquivado e como recorrer sem pagar antes, com os artigos do CTB.",
-   "date_published": "2026-12-08T12:00:00Z",
-   "date_modified": "2026-12-08T12:00:00Z",
-   "image": "https://araujo19con.github.io/questaodiaria/img/logo.png"
-  },
-  {
-   "id": "https://araujo19con.github.io/questaodiaria/reciclagem-vigilante/requisitos-para-ser-vigilante/",
-   "url": "https://araujo19con.github.io/questaodiaria/reciclagem-vigilante/requisitos-para-ser-vigilante/",
-   "title": "Requisitos para ser vigilante: lei 14.967",
-   "summary": "Requisitos para ser vigilante pela Lei 14.967/2024: 21 anos, ensino fundamental, curso de formação, antecedentes e certidões exigidas pelo Decreto 13.012/2026.",
-   "date_published": "2026-12-08T12:00:00Z",
-   "date_modified": "2026-12-08T12:00:00Z",
-   "image": "https://araujo19con.github.io/questaodiaria/img/pins-auto/reciclagem-vigilante-requisitos-para-ser-vigilante.jpg"
-  },
-  {
-   "id": "https://araujo19con.github.io/questaodiaria/reciclagem-vigilante/prazo-setembro-2027/",
-   "url": "https://araujo19con.github.io/questaodiaria/reciclagem-vigilante/prazo-setembro-2027/",
-   "title": "Prazo de setembro de 2027 da Lei 14.967",
-   "summary": "O prazo de setembro de 2027 da Lei 14.967/2024 é de adequação das empresas e instituições (art. 60), não de reciclagem individual do vigilante.",
-   "date_published": "2026-12-08T12:00:00Z",
-   "date_modified": "2026-12-08T12:00:00Z",
-   "image": "https://araujo19con.github.io/questaodiaria/img/pins-auto/reciclagem-vigilante-prazo-setembro-2027.jpg"
-  },
-  {
-   "id": "https://araujo19con.github.io/questaodiaria/reciclagem-vigilante/lei-que-vale-hoje/",
-   "url": "https://araujo19con.github.io/questaodiaria/reciclagem-vigilante/lei-que-vale-hoje/",
-   "title": "Lei do vigilante: a 7.102 foi revogada?",
-   "summary": "A Lei 7.102/1983 foi revogada pela Lei 14.967/2024, regulamentada pelo Decreto 13.012/2026. Veja o que vale hoje para o vigilante e o que a lei mudou.",
-   "date_published": "2026-12-08T12:00:00Z",
-   "date_modified": "2026-12-08T12:00:00Z",
-   "image": "https://araujo19con.github.io/questaodiaria/img/pins-auto/reciclagem-vigilante-lei-que-vale-hoje.jpg"
   }
  ]
 }

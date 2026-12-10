@@ -6,6 +6,69 @@
  "feed_url": "https://araujo19con.github.io/questaodiaria/feed.json",
  "items": [
   {
+   "id": "https://araujo19con.github.io/questaodiaria/us/new-york-remote-online-notary/",
+   "url": "https://araujo19con.github.io/questaodiaria/us/new-york-remote-online-notary/",
+   "title": "New York Remote Online Notary: Requirements",
+   "summary": "Rules for electronic notarization in New York: register first ($60), be physically in the state, record the session and keep it for ten years.",
+   "date_published": "2026-12-10T12:00:00Z",
+   "date_modified": "2026-12-10T12:00:00Z",
+   "image": "https://araujo19con.github.io/questaodiaria/img/capa-new-york-notary-exam.png"
+  },
+  {
+   "id": "https://araujo19con.github.io/questaodiaria/us/new-york-notary-id-requirements/",
+   "url": "https://araujo19con.github.io/questaodiaria/us/new-york-notary-id-requirements/",
+   "title": "New York Notary ID Requirements for Signers",
+   "summary": "Five ways a New York notary may identify a signer in person under 19 NYCRR 182.5, and what changes for remote signers.",
+   "date_published": "2026-12-10T12:00:00Z",
+   "date_modified": "2026-12-10T12:00:00Z",
+   "image": "https://araujo19con.github.io/questaodiaria/img/capa-new-york-notary-exam.png"
+  },
+  {
+   "id": "https://araujo19con.github.io/questaodiaria/us/new-york-notary-fees/",
+   "url": "https://araujo19con.github.io/questaodiaria/us/new-york-notary-fees/",
+   "title": "How Much Can a Notary Charge in New York?",
+   "summary": "Maximum notary fees in New York: $2 per oath or acknowledgment and $2 per additional person, $25 per electronic notarial act.",
+   "date_published": "2026-12-10T12:00:00Z",
+   "date_modified": "2026-12-10T12:00:00Z",
+   "image": "https://araujo19con.github.io/questaodiaria/img/capa-new-york-notary-exam.png"
+  },
+  {
+   "id": "https://araujo19con.github.io/questaodiaria/us/new-york-notary-exam-what-to-bring/",
+   "url": "https://araujo19con.github.io/questaodiaria/us/new-york-notary-exam-what-to-bring/",
+   "title": "NY Notary Exam: What to Bring and Exam Rules",
+   "summary": "What to bring to the New York notary public exam: current photo ID with signature, the $15 fee (no cash) and two #2 pencils. Exam center rules.",
+   "date_published": "2026-12-10T12:00:00Z",
+   "date_modified": "2026-12-10T12:00:00Z",
+   "image": "https://araujo19con.github.io/questaodiaria/img/capa-new-york-notary-exam.png"
+  },
+  {
+   "id": "https://araujo19con.github.io/questaodiaria/us/new-york-notary-exam-practice-test/",
+   "url": "https://araujo19con.github.io/questaodiaria/us/new-york-notary-exam-practice-test/",
+   "title": "Free NY Notary Practice Test with Answers",
+   "summary": "Eight free practice questions for the New York notary public exam, with answers and the exact words of the law behind each one.",
+   "date_published": "2026-12-10T12:00:00Z",
+   "date_modified": "2026-12-10T12:00:00Z",
+   "image": "https://araujo19con.github.io/questaodiaria/img/capa-new-york-notary-exam.png"
+  },
+  {
+   "id": "https://araujo19con.github.io/questaodiaria/us/new-york-notary-exam-locations/",
+   "url": "https://araujo19con.github.io/questaodiaria/us/new-york-notary-exam-locations/",
+   "title": "New York Notary Exam Locations and Test Sites",
+   "summary": "Walk-in test sites for the New York notary public exam, from Albany and Buffalo to Long Island, Westchester and New York City.",
+   "date_published": "2026-12-10T12:00:00Z",
+   "date_modified": "2026-12-10T12:00:00Z",
+   "image": "https://araujo19con.github.io/questaodiaria/img/capa-new-york-notary-exam.png"
+  },
+  {
+   "id": "https://araujo19con.github.io/questaodiaria/us/how-to-become-a-notary-public-in-new-york/",
+   "url": "https://araujo19con.github.io/questaodiaria/us/how-to-become-a-notary-public-in-new-york/",
+   "title": "How to Become a Notary in New York: Steps and Fees",
+   "summary": "New York notary requirements from the Department of State: residence or office, the $15 written exam, the $60 application and the 4-year term.",
+   "date_published": "2026-12-10T12:00:00Z",
+   "date_modified": "2026-12-10T12:00:00Z",
+   "image": "https://araujo19con.github.io/questaodiaria/img/capa-new-york-notary-exam.png"
+  },
+  {
    "id": "https://araujo19con.github.io/questaodiaria/reciclagem-vigilante/validade-do-documento-do-vigilante/",
    "url": "https://araujo19con.github.io/questaodiaria/reciclagem-vigilante/validade-do-documento-do-vigilante/",
    "title": "Validade do documento do vigilante: 2 anos (Decreto 13.012)",
@@ -132,6 +195,42 @@
    "image": "https://araujo19con.github.io/questaodiaria/img/pins-auto/prova-anac-drone-quem-precisa-da-prova.jpg"
   },
   {
+   "id": "https://araujo19con.github.io/questaodiaria/prova-anac-drone/quem-ja-voa-precisa-da-prova/",
+   "url": "https://araujo19con.github.io/questaodiaria/prova-anac-drone/quem-ja-voa-precisa-da-prova/",
+   "title": "Já voo drone: preciso da prova da ANAC em 2027?",
+   "summary": "Quem já pilota drone há anos precisa do exame teórico da ANAC em 2027? O que diz o item 100.13(b), a dispensa até 31/12/2026 e quem fica fora.",
+   "date_published": "2026-12-10T12:00:00Z",
+   "date_modified": "2026-12-10T12:00:00Z",
+   "image": "https://araujo19con.github.io/questaodiaria/img/logo.png"
+  },
+  {
+   "id": "https://araujo19con.github.io/questaodiaria/prova-anac-drone/quanto-custa/",
+   "url": "https://araujo19con.github.io/questaodiaria/prova-anac-drone/quanto-custa/",
+   "title": "Prova da ANAC para drone: tem taxa ou custo?",
+   "summary": "A prova teórica da ANAC para piloto de drone tem taxa? O que a página oficial informa, o que o RBAC 100 exige e o que é opcional, como material de consulta.",
+   "date_published": "2026-12-10T12:00:00Z",
+   "date_modified": "2026-12-10T12:00:00Z",
+   "image": "https://araujo19con.github.io/questaodiaria/img/logo.png"
+  },
+  {
+   "id": "https://araujo19con.github.io/questaodiaria/prova-anac-drone/o-que-muda-em-2027/",
+   "url": "https://araujo19con.github.io/questaodiaria/prova-anac-drone/o-que-muda-em-2027/",
+   "title": "Drone em 2027: o que muda com a prova da ANAC",
+   "summary": "O que muda em 1º de janeiro de 2027 para quem voa drone: fim da dispensa do exame teórico da ANAC, prazos da Resolução 805/2026 e o que continua igual.",
+   "date_published": "2026-12-10T12:00:00Z",
+   "date_modified": "2026-12-10T12:00:00Z",
+   "image": "https://araujo19con.github.io/questaodiaria/img/logo.png"
+  },
+  {
+   "id": "https://araujo19con.github.io/questaodiaria/prova-anac-drone/o-que-acontece-sem-a-prova/",
+   "url": "https://araujo19con.github.io/questaodiaria/prova-anac-drone/o-que-acontece-sem-a-prova/",
+   "title": "Voar drone sem a prova da ANAC: o que acontece",
+   "summary": "O que a norma prevê para quem voa drone sem o exame teórico da ANAC a partir de 2027: o item 100.13(b), o 100.601 e o art. 33 da Lei das Contravenções.",
+   "date_published": "2026-12-10T12:00:00Z",
+   "date_modified": "2026-12-10T12:00:00Z",
+   "image": "https://araujo19con.github.io/questaodiaria/img/logo.png"
+  },
+  {
    "id": "https://araujo19con.github.io/questaodiaria/prova-anac-drone/nota-minima-e-consulta/",
    "url": "https://araujo19con.github.io/questaodiaria/prova-anac-drone/nota-minima-e-consulta/",
    "title": "Prova da ANAC para drone: pode consultar e nota mínima",
@@ -141,6 +240,42 @@
    "image": "https://araujo19con.github.io/questaodiaria/img/pins-auto/prova-anac-drone-nota-minima-e-consulta.jpg"
   },
   {
+   "id": "https://araujo19con.github.io/questaodiaria/prova-anac-drone/menor-de-18-anos/",
+   "url": "https://araujo19con.github.io/questaodiaria/prova-anac-drone/menor-de-18-anos/",
+   "title": "Menor de 18 anos pode pilotar drone? RBAC 100",
+   "summary": "Menor de 18 anos pode pilotar drone pelo RBAC 100? A regra do item 100.13(c): acompanhamento por piloto maior de 18 anos e o que vale para drone de até 250 g.",
+   "date_published": "2026-12-10T12:00:00Z",
+   "date_modified": "2026-12-10T12:00:00Z",
+   "image": "https://araujo19con.github.io/questaodiaria/img/logo.png"
+  },
+  {
+   "id": "https://araujo19con.github.io/questaodiaria/prova-anac-drone/material-de-consulta/",
+   "url": "https://araujo19con.github.io/questaodiaria/prova-anac-drone/material-de-consulta/",
+   "title": "Material para consultar na prova da ANAC de drone",
+   "summary": "Que material consultar durante a avaliação teórica da ANAC para piloto de drone: o que a ANAC permite, as normas-base e como um resumo de consulta ajuda.",
+   "date_published": "2026-12-10T12:00:00Z",
+   "date_modified": "2026-12-10T12:00:00Z",
+   "image": "https://araujo19con.github.io/questaodiaria/img/logo.png"
+  },
+  {
+   "id": "https://araujo19con.github.io/questaodiaria/prova-anac-drone/documentos-para-voar/",
+   "url": "https://araujo19con.github.io/questaodiaria/prova-anac-drone/documentos-para-voar/",
+   "title": "Documentos para voar drone em 2027 (ANAC)",
+   "summary": "Documentos que a ANAC recomenda ter ao operar drone: cadastro, avaliação de risco, seguro e comprovante da prova teórica, na categoria aberta e na específica.",
+   "date_published": "2026-12-10T12:00:00Z",
+   "date_modified": "2026-12-10T12:00:00Z",
+   "image": "https://araujo19con.github.io/questaodiaria/img/logo.png"
+  },
+  {
+   "id": "https://araujo19con.github.io/questaodiaria/prova-anac-drone/como-se-inscrever/",
+   "url": "https://araujo19con.github.io/questaodiaria/prova-anac-drone/como-se-inscrever/",
+   "title": "Como se inscrever na prova da ANAC para drone",
+   "summary": "Passo a passo para se inscrever na avaliação teórica da ANAC para piloto de drone no Portal de Capacitação: conta, nome e CPF corretos e nota mínima de 70%.",
+   "date_published": "2026-12-10T12:00:00Z",
+   "date_modified": "2026-12-10T12:00:00Z",
+   "image": "https://araujo19con.github.io/questaodiaria/img/logo.png"
+  },
+  {
    "id": "https://araujo19con.github.io/questaodiaria/prova-anac-drone/cadastro-da-aeronave/",
    "url": "https://araujo19con.github.io/questaodiaria/prova-anac-drone/cadastro-da-aeronave/",
    "title": "Cadastro do drone na ANAC: validade de 24 meses",
@@ -148,6 +283,15 @@
    "date_published": "2026-12-10T12:00:00Z",
    "date_modified": "2026-12-10T12:00:00Z",
    "image": "https://araujo19con.github.io/questaodiaria/img/pins-auto/prova-anac-drone-cadastro-da-aeronave.jpg"
+  },
+  {
+   "id": "https://araujo19con.github.io/questaodiaria/prova-anac-drone/ate-quando-sem-a-prova/",
+   "url": "https://araujo19con.github.io/questaodiaria/prova-anac-drone/ate-quando-sem-a-prova/",
+   "title": "Até quando voar drone sem a prova da ANAC",
+   "summary": "Prazo da dispensa da prova teórica da ANAC para piloto de drone: vale até 31/12/2026, o que diz a Resolução 805/2026 e quem continua fora do exame.",
+   "date_published": "2026-12-10T12:00:00Z",
+   "date_modified": "2026-12-10T12:00:00Z",
+   "image": "https://araujo19con.github.io/questaodiaria/img/pins-auto/prova-anac-drone-ate-quando-sem-a-prova.jpg"
   },
   {
    "id": "https://araujo19con.github.io/questaodiaria/prova-anac-drone/ate-250-gramas/",
@@ -166,6 +310,96 @@
    "date_published": "2026-12-10T12:00:00Z",
    "date_modified": "2026-12-10T12:00:00Z",
    "image": "https://araujo19con.github.io/questaodiaria/img/pins-auto/prova-anac-drone-altura-maxima-e-distancia.jpg"
+  },
+  {
+   "id": "https://araujo19con.github.io/questaodiaria/posts-para-advogados/duvidas/radio-tv-outdoor/",
+   "url": "https://araujo19con.github.io/questaodiaria/posts-para-advogados/duvidas/radio-tv-outdoor/",
+   "title": "Advogado pode anunciar em rádio, TV, cinema ou outdoor?",
+   "summary": "O art. 40 do Código de Ética e Disciplina veda anúncio de advogado em rádio, cinema, televisão e outdoor. Veja os incisos e a exceção da fachada.",
+   "date_published": "2026-12-10T12:00:00Z",
+   "date_modified": "2026-12-10T12:00:00Z",
+   "image": "https://araujo19con.github.io/questaodiaria/img/pins-auto/posts-para-advogados-duvidas-radio-tv-outdoor.jpg"
+  },
+  {
+   "id": "https://araujo19con.github.io/questaodiaria/posts-para-advogados/duvidas/placa-do-escritorio/",
+   "url": "https://araujo19con.github.io/questaodiaria/posts-para-advogados/duvidas/placa-do-escritorio/",
+   "title": "Advogado pode colocar placa luminosa no escritório?",
+   "summary": "O que o Código de Ética e o Anexo Único do Provimento 205/2021 dizem sobre placa de identificação, luminosa ou não, na fachada do escritório de advocacia.",
+   "date_published": "2026-12-10T12:00:00Z",
+   "date_modified": "2026-12-10T12:00:00Z",
+   "image": "https://araujo19con.github.io/questaodiaria/img/pins-auto/posts-para-advogados-duvidas-placa-do-escritorio.jpg"
+  },
+  {
+   "id": "https://araujo19con.github.io/questaodiaria/posts-para-advogados/duvidas/outra-atividade-e-coworking/",
+   "url": "https://araujo19con.github.io/questaodiaria/posts-para-advogados/duvidas/outra-atividade-e-coworking/",
+   "title": "Advogado pode divulgar a advocacia com outra atividade?",
+   "summary": "O art. 8º do Provimento 205/2021 e o art. 40, IV, do CED sobre divulgar serviços de advocacia com outras atividades e sobre atender em coworking.",
+   "date_published": "2026-12-10T12:00:00Z",
+   "date_modified": "2026-12-10T12:00:00Z",
+   "image": "https://araujo19con.github.io/questaodiaria/img/pins-auto/posts-para-advogados-duvidas-outra-atividade-e-coworking.jpg"
+  },
+  {
+   "id": "https://araujo19con.github.io/questaodiaria/posts-para-advogados/duvidas/o-melhor-advogado-autoengrandecimento/",
+   "url": "https://araujo19con.github.io/questaodiaria/posts-para-advogados/duvidas/o-melhor-advogado-autoengrandecimento/",
+   "title": "Advogado pode dizer que é “o melhor”? O que a OAB veda",
+   "summary": "O art. 3º, IV, do Provimento 205/2021 veda expressões de autoengrandecimento e comparação na publicidade do advogado. Veja o texto e o que ele pede.",
+   "date_published": "2026-12-10T12:00:00Z",
+   "date_modified": "2026-12-10T12:00:00Z",
+   "image": "https://araujo19con.github.io/questaodiaria/img/pins-auto/posts-para-advogados-duvidas-o-melhor-advogado-autoengrandecimento.jpg"
+  },
+  {
+   "id": "https://araujo19con.github.io/questaodiaria/posts-para-advogados/duvidas/mala-direta-panfleto-email/",
+   "url": "https://araujo19con.github.io/questaodiaria/posts-para-advogados/duvidas/mala-direta-panfleto-email/",
+   "title": "Advogado pode enviar mala direta, panfleto ou e-mail?",
+   "summary": "O art. 40, VI, do CED e o Anexo Único do Provimento 205/2021 sobre mala direta, panfletos e comunicados a clientes e a quem pediu para receber.",
+   "date_published": "2026-12-10T12:00:00Z",
+   "date_modified": "2026-12-10T12:00:00Z",
+   "image": "https://araujo19con.github.io/questaodiaria/img/pins-auto/posts-para-advogados-duvidas-mala-direta-panfleto-email.jpg"
+  },
+  {
+   "id": "https://araujo19con.github.io/questaodiaria/posts-para-advogados/duvidas/lives-e-videos/",
+   "url": "https://araujo19con.github.io/questaodiaria/posts-para-advogados/duvidas/lives-e-videos/",
+   "title": "Advogado pode fazer lives e vídeos nas redes sociais?",
+   "summary": "O que o Provimento 205/2021 e o Código de Ética permitem em lives, vídeos no YouTube e debates virtuais, e o que segue vedado ao advogado.",
+   "date_published": "2026-12-10T12:00:00Z",
+   "date_modified": "2026-12-10T12:00:00Z",
+   "image": "https://araujo19con.github.io/questaodiaria/img/pins-auto/posts-para-advogados-duvidas-lives-e-videos.jpg"
+  },
+  {
+   "id": "https://araujo19con.github.io/questaodiaria/posts-para-advogados/duvidas/grupos-de-whatsapp/",
+   "url": "https://araujo19con.github.io/questaodiaria/posts-para-advogados/duvidas/grupos-de-whatsapp/",
+   "title": "Advogado pode divulgar conteúdo em grupos de WhatsApp?",
+   "summary": "Quando o Anexo Único do Provimento 205/2021 admite grupos de WhatsApp para divulgar o escritório e por que mensagem em massa a desconhecidos é vedada.",
+   "date_published": "2026-12-10T12:00:00Z",
+   "date_modified": "2026-12-10T12:00:00Z",
+   "image": "https://araujo19con.github.io/questaodiaria/img/pins-auto/posts-para-advogados-duvidas-grupos-de-whatsapp.jpg"
+  },
+  {
+   "id": "https://araujo19con.github.io/questaodiaria/posts-para-advogados/duvidas/entrevistas-e-reportagens/",
+   "url": "https://araujo19con.github.io/questaodiaria/posts-para-advogados/duvidas/entrevistas-e-reportagens/",
+   "title": "Advogado pode dar entrevistas e participar de debates?",
+   "summary": "Os arts. 42 e 43 do Código de Ética e o art. 5º, § 3º, do Provimento 205/2021 sobre entrevistas, reportagens, programas e debates virtuais do advogado.",
+   "date_published": "2026-12-10T12:00:00Z",
+   "date_modified": "2026-12-10T12:00:00Z",
+   "image": "https://araujo19con.github.io/questaodiaria/img/pins-auto/posts-para-advogados-duvidas-entrevistas-e-reportagens.jpg"
+  },
+  {
+   "id": "https://araujo19con.github.io/questaodiaria/posts-para-advogados/duvidas/curso-livro-evento-para-advogados/",
+   "url": "https://araujo19con.github.io/questaodiaria/posts-para-advogados/duvidas/curso-livro-evento-para-advogados/",
+   "title": "Advogado pode anunciar curso ou livro para advogados?",
+   "summary": "O art. 4º, § 4º, do Provimento 205/2021 admite publicidade ativa na venda de livros, cursos e eventos voltados a advogados, estagiários e estudantes.",
+   "date_published": "2026-12-10T12:00:00Z",
+   "date_modified": "2026-12-10T12:00:00Z",
+   "image": "https://araujo19con.github.io/questaodiaria/img/pins-auto/posts-para-advogados-duvidas-curso-livro-evento-para-advogados.jpg"
+  },
+  {
+   "id": "https://araujo19con.github.io/questaodiaria/posts-para-advogados/duvidas/brindes-e-cartoes-de-visita/",
+   "url": "https://araujo19con.github.io/questaodiaria/posts-para-advogados/duvidas/brindes-e-cartoes-de-visita/",
+   "title": "Advogado pode distribuir brindes e cartões na rua?",
+   "summary": "O art. 3º, V, do Provimento 205/2021 veda a distribuição indiscriminada de brindes, cartões e material em locais públicos, salvo em eventos jurídicos.",
+   "date_published": "2026-12-10T12:00:00Z",
+   "date_modified": "2026-12-10T12:00:00Z",
+   "image": "https://araujo19con.github.io/questaodiaria/img/pins-auto/posts-para-advogados-duvidas-brindes-e-cartoes-de-visita.jpg"
   },
   {
    "id": "https://araujo19con.github.io/questaodiaria/pmal-cbmal/local-e-horario-da-prova/",
@@ -310,240 +544,6 @@
    "date_published": "2026-12-10T12:00:00Z",
    "date_modified": "2026-12-10T12:00:00Z",
    "image": "https://araujo19con.github.io/questaodiaria/img/pins-auto/legislacao-federal-concursos-municipais-constituicao-federal-art-37-administracao-publica.jpg"
-  },
-  {
-   "id": "https://araujo19con.github.io/questaodiaria/legislacao-federal-concursos-municipais/acumulacao-de-cargos-professor-ec-138-2025/",
-   "url": "https://araujo19con.github.io/questaodiaria/legislacao-federal-concursos-municipais/acumulacao-de-cargos-professor-ec-138-2025/",
-   "title": "Professor pode acumular com outro cargo? EC 138/2025",
-   "summary": "Acumulação de cargos públicos depois da EC 138/2025: dois cargos de professor, professor com outro de qualquer natureza e dois de saúde, com o art. 37, XVI.",
-   "date_published": "2026-12-10T12:00:00Z",
-   "date_modified": "2026-12-10T12:00:00Z",
-   "image": "https://araujo19con.github.io/questaodiaria/img/pins-auto/legislacao-federal-concursos-municipais-acumulacao-de-cargos-professor-ec-138-2025.jpg"
-  },
-  {
-   "id": "https://araujo19con.github.io/questaodiaria/gcm-sao-goncalo/simulados-finais/",
-   "url": "https://araujo19con.github.io/questaodiaria/gcm-sao-goncalo/simulados-finais/",
-   "title": "Simulados Finais GCM São Gonçalo (Selecon): R$ 14,90",
-   "summary": "Simulado de legislação para a prova da GCM São Gonçalo (Selecon), com formato, preço de R$ 14,90 e como se compara ao material completo.",
-   "date_published": "2026-12-10T12:00:00Z",
-   "date_modified": "2026-12-10T12:00:00Z",
-   "image": "https://araujo19con.github.io/questaodiaria/img/pins-auto/gcm-sao-goncalo-simulados-finais.jpg"
-  },
-  {
-   "id": "https://araujo19con.github.io/questaodiaria/gcm-santana-ap/simulados-finais/",
-   "url": "https://araujo19con.github.io/questaodiaria/gcm-santana-ap/simulados-finais/",
-   "title": "Simulados Finais GCM Santana/AP (IDCAP): R$ 14,90",
-   "summary": "Simulado de legislação para a prova da GCM Santana/AP (IDCAP), com formato, preço de R$ 14,90 e como se compara ao material completo.",
-   "date_published": "2026-12-10T12:00:00Z",
-   "date_modified": "2026-12-10T12:00:00Z",
-   "image": "https://araujo19con.github.io/questaodiaria/img/pins-auto/gcm-santana-ap-simulados-finais.jpg"
-  },
-  {
-   "id": "https://araujo19con.github.io/questaodiaria/gcm-angra-dos-reis/simulados-finais/",
-   "url": "https://araujo19con.github.io/questaodiaria/gcm-angra-dos-reis/simulados-finais/",
-   "title": "Simulados Finais GCM Angra dos Reis (IDIB): R$ 14,90",
-   "summary": "Simulado de legislação para a prova da GCM Angra dos Reis (IDIB), com formato, preço de R$ 14,90 e como se compara ao material completo.",
-   "date_published": "2026-12-10T12:00:00Z",
-   "date_modified": "2026-12-10T12:00:00Z",
-   "image": "https://araujo19con.github.io/questaodiaria/img/pins-auto/gcm-angra-dos-reis-simulados-finais.jpg"
-  },
-  {
-   "id": "https://araujo19con.github.io/questaodiaria/camara-vila-boa/local-e-horario-da-prova/",
-   "url": "https://araujo19con.github.io/questaodiaria/camara-vila-boa/local-e-horario-da-prova/",
-   "title": "Prova da Câmara de Vila Boa: local, horário e datas",
-   "summary": "Quando saem o local e o horário da prova da Câmara de Vila Boa/GO (ITAME), datas de 16 e 17/01/2027 e regras de identidade do edital.",
-   "date_published": "2026-12-10T12:00:00Z",
-   "date_modified": "2026-12-10T12:00:00Z",
-   "image": "https://araujo19con.github.io/questaodiaria/img/pins-auto/camara-vila-boa-local-e-horario-da-prova.jpg"
-  },
-  {
-   "id": "https://araujo19con.github.io/questaodiaria/camara-vila-boa/inscricao-e-taxa/",
-   "url": "https://araujo19con.github.io/questaodiaria/camara-vila-boa/inscricao-e-taxa/",
-   "title": "Inscrição Câmara de Vila Boa: taxa, prazos e vagas",
-   "summary": "Taxa de inscrição, prazos e vagas por cargo do concurso da Câmara de Vila Boa/GO (ITAME), com inscritos homologados, conforme o portal da banca.",
-   "date_published": "2026-12-10T12:00:00Z",
-   "date_modified": "2026-12-10T12:00:00Z",
-   "image": "https://araujo19con.github.io/questaodiaria/img/pins-auto/camara-vila-boa-inscricao-e-taxa.jpg"
-  },
-  {
-   "id": "https://araujo19con.github.io/questaodiaria/camara-vila-boa/gabarito-e-recurso/",
-   "url": "https://araujo19con.github.io/questaodiaria/camara-vila-boa/gabarito-e-recurso/",
-   "title": "Gabarito e resultado da Câmara de Vila Boa: datas",
-   "summary": "Datas previstas do gabarito preliminar, dos recursos e dos resultados do concurso da Câmara de Vila Boa/GO (ITAME), conforme o cronograma da banca.",
-   "date_published": "2026-12-10T12:00:00Z",
-   "date_modified": "2026-12-10T12:00:00Z",
-   "image": "https://araujo19con.github.io/questaodiaria/img/pins-auto/camara-vila-boa-gabarito-e-recurso.jpg"
-  },
-  {
-   "id": "https://araujo19con.github.io/questaodiaria/camara-caxambu/regimento-interno-camara-municipal-de-caxambu/",
-   "url": "https://araujo19con.github.io/questaodiaria/camara-caxambu/regimento-interno-camara-municipal-de-caxambu/",
-   "title": "Regimento Interno da Câmara de Caxambu: pontos da prova",
-   "summary": "Regimento Interno da Câmara Municipal de Caxambu/MG: Mesa, comissões, sessões, quórum, recesso e prazos, com o artigo de cada regra.",
-   "date_published": "2026-12-10T12:00:00Z",
-   "date_modified": "2026-12-10T12:00:00Z",
-   "image": "https://araujo19con.github.io/questaodiaria/img/pins-auto/camara-caxambu-regimento-interno-camara-municipal-de-caxambu.jpg"
-  },
-  {
-   "id": "https://araujo19con.github.io/questaodiaria/camara-caxambu/lei-organica-do-municipio-de-caxambu/",
-   "url": "https://araujo19con.github.io/questaodiaria/camara-caxambu/lei-organica-do-municipio-de-caxambu/",
-   "title": "Lei Orgânica do Município de Caxambu: pontos para a prova",
-   "summary": "Lei Orgânica do Município de Caxambu/MG: vereadores, emenda, veto, contas e a Emenda nº 28/2024, com o artigo de cada regra.",
-   "date_published": "2026-12-10T12:00:00Z",
-   "date_modified": "2026-12-10T12:00:00Z",
-   "image": "https://araujo19con.github.io/questaodiaria/img/pins-auto/camara-caxambu-lei-organica-do-municipio-de-caxambu.jpg"
-  },
-  {
-   "id": "https://araujo19con.github.io/questaodiaria/camara-caxambu/lc-48-2011-plano-de-cargos-camara-de-caxambu/",
-   "url": "https://araujo19con.github.io/questaodiaria/camara-caxambu/lc-48-2011-plano-de-cargos-camara-de-caxambu/",
-   "title": "LC 48/2011: plano de cargos da Câmara de Caxambu",
-   "summary": "LC 48/2011 de Caxambu/MG com as alterações das LC 107/2022, 131/2024 e 153/2026: progressões, comissões e níveis de vencimento.",
-   "date_published": "2026-12-10T12:00:00Z",
-   "date_modified": "2026-12-10T12:00:00Z",
-   "image": "https://araujo19con.github.io/questaodiaria/img/pins-auto/camara-caxambu-lc-48-2011-plano-de-cargos-camara-de-caxambu.jpg"
-  },
-  {
-   "id": "https://araujo19con.github.io/questaodiaria/camara-caxambu/lc-152-2026-reestruturacao-administrativa-camara-de-caxambu/",
-   "url": "https://araujo19con.github.io/questaodiaria/camara-caxambu/lc-152-2026-reestruturacao-administrativa-camara-de-caxambu/",
-   "title": "LC 152/2026: reestruturação da Câmara de Caxambu",
-   "summary": "LC 152/2026 de Caxambu/MG: Direção Superior, setores, tipos de cargo e leis revogadas, com o artigo de cada ponto.",
-   "date_published": "2026-12-10T12:00:00Z",
-   "date_modified": "2026-12-10T12:00:00Z",
-   "image": "https://araujo19con.github.io/questaodiaria/img/pins-auto/camara-caxambu-lc-152-2026-reestruturacao-administrativa-camara-de-caxambu.jpg"
-  },
-  {
-   "id": "https://araujo19con.github.io/questaodiaria/camara-caxambu/estatuto-dos-servidores-de-caxambu-lc-84-2019/",
-   "url": "https://araujo19con.github.io/questaodiaria/camara-caxambu/estatuto-dos-servidores-de-caxambu-lc-84-2019/",
-   "title": "Estatuto dos Servidores de Caxambu (LC 84/2019)",
-   "summary": "Estatuto dos Servidores Públicos de Caxambu/MG, LC 84/2019: posse, estágio, férias, penalidades e as mudanças de 2022 e 2025.",
-   "date_published": "2026-12-10T12:00:00Z",
-   "date_modified": "2026-12-10T12:00:00Z",
-   "image": "https://araujo19con.github.io/questaodiaria/img/pins-auto/camara-caxambu-estatuto-dos-servidores-de-caxambu-lc-84-2019.jpg"
-  },
-  {
-   "id": "https://araujo19con.github.io/questaodiaria/camara-caxambu/",
-   "url": "https://araujo19con.github.io/questaodiaria/camara-caxambu/",
-   "title": "Concurso Câmara de Caxambu 2027: datas e legislação",
-   "summary": "Concurso da Câmara Municipal de Caxambu/MG: inscrições, data da prova, banca Consulplan, cinco normas de legislação específica e questões grátis.",
-   "date_published": "2026-12-10T12:00:00Z",
-   "date_modified": "2026-12-10T12:00:00Z",
-   "image": "https://araujo19con.github.io/questaodiaria/img/pins-auto/camara-caxambu.jpg"
-  },
-  {
-   "id": "https://araujo19con.github.io/questaodiaria/arrais-amador/prova-numero-de-questoes-e-nota/",
-   "url": "https://araujo19con.github.io/questaodiaria/arrais-amador/prova-numero-de-questoes-e-nota/",
-   "title": "Prova de Arrais-Amador: 40 questões e nota mínima 5,0",
-   "summary": "Prova de Arrais-Amador pela NORMAM-211: 40 questões, duas horas, nota mínima 5,0 de 10,0, documentos do dia e o que fazer se reprovar.",
-   "date_published": "2026-12-10T12:00:00Z",
-   "date_modified": "2026-12-10T12:00:00Z",
-   "image": "https://araujo19con.github.io/questaodiaria/img/pins-auto/arrais-amador-prova-numero-de-questoes-e-nota.jpg"
-  },
-  {
-   "id": "https://araujo19con.github.io/questaodiaria/arrais-amador/idade-e-documentos/",
-   "url": "https://araujo19con.github.io/questaodiaria/arrais-amador/idade-e-documentos/",
-   "title": "Arrais-Amador: idade mínima, documentos e passo a passo",
-   "summary": "Documentos e requisitos da inscrição para Arrais-Amador pela NORMAM-211: idade de 18 anos, atestado médico, GRU, treinamento náutico e etapas.",
-   "date_published": "2026-12-10T12:00:00Z",
-   "date_modified": "2026-12-10T12:00:00Z",
-   "image": "https://araujo19con.github.io/questaodiaria/img/pins-auto/arrais-amador-idade-e-documentos.jpg"
-  },
-  {
-   "id": "https://araujo19con.github.io/questaodiaria/arrais-amador/colete-salva-vidas-obrigatorio/",
-   "url": "https://araujo19con.github.io/questaodiaria/arrais-amador/colete-salva-vidas-obrigatorio/",
-   "title": "Colete salva-vidas na navegação interior: qual classe",
-   "summary": "Coletes salva-vidas exigidos pela NORMAM-211: classe por tipo de navegação e porte da embarcação, quantidade por pessoa a bordo e boias salva-vidas.",
-   "date_published": "2026-12-10T12:00:00Z",
-   "date_modified": "2026-12-10T12:00:00Z",
-   "image": "https://araujo19con.github.io/questaodiaria/img/pins-auto/arrais-amador-colete-salva-vidas-obrigatorio.jpg"
-  },
-  {
-   "id": "https://araujo19con.github.io/questaodiaria/arrais-amador/arrais-mestre-capitao-motonauta/",
-   "url": "https://araujo19con.github.io/questaodiaria/arrais-amador/arrais-mestre-capitao-motonauta/",
-   "title": "Arrais, Mestre e Capitão-Amador, Motonauta: diferenças",
-   "summary": "Categorias de amador da NORMAM-211: o que cada habilitação permite conduzir, a escada de inscrição e a regra da moto aquática para CPA, MSA e ARA.",
-   "date_published": "2026-12-10T12:00:00Z",
-   "date_modified": "2026-12-10T12:00:00Z",
-   "image": "https://araujo19con.github.io/questaodiaria/img/pins-auto/arrais-amador-arrais-mestre-capitao-motonauta.jpg"
-  },
-  {
-   "id": "https://araujo19con.github.io/questaodiaria/alepa/local-e-horario-da-prova/",
-   "url": "https://araujo19con.github.io/questaodiaria/alepa/local-e-horario-da-prova/",
-   "title": "Prova da ALEPA 13/12: horário, local e o que levar",
-   "summary": "Horário de fechamento dos portões, documentos aceitos e material permitido na prova objetiva da ALEPA (Cetap), conforme o edital de homologação.",
-   "date_published": "2026-12-10T12:00:00Z",
-   "date_modified": "2026-12-10T12:00:00Z",
-   "image": "https://araujo19con.github.io/questaodiaria/img/pins-auto/alepa-local-e-horario-da-prova.jpg"
-  },
-  {
-   "id": "https://araujo19con.github.io/questaodiaria/camara-osasco/regimento-interno-da-camara-municipal-de-osasco-sp/",
-   "url": "https://araujo19con.github.io/questaodiaria/camara-osasco/regimento-interno-da-camara-municipal-de-osasco-sp/",
-   "title": "Regimento Interno da Câmara Municipal de Osasco/SP",
-   "summary": "Regimento Interno da Câmara Municipal de Osasco/SP, edição 2023 até a Resolução 5/2023: Mesa, comissões, sessões e faltas, com o artigo de cada regra.",
-   "date_published": "2026-12-09T12:00:00Z",
-   "date_modified": "2026-12-10T12:00:00Z",
-   "image": "https://araujo19con.github.io/questaodiaria/img/pins-auto/camara-osasco-regimento-interno-da-camara-municipal-de-osasco-sp.jpg"
-  },
-  {
-   "id": "https://araujo19con.github.io/questaodiaria/camara-osasco/lei-organica-do-municipio-de-osasco-sp-e-suas-emendas/",
-   "url": "https://araujo19con.github.io/questaodiaria/camara-osasco/lei-organica-do-municipio-de-osasco-sp-e-suas-emendas/",
-   "title": "Lei Orgânica do Município de Osasco/SP e suas emendas",
-   "summary": "Lei Orgânica do Município de Osasco/SP, texto consolidado até a Emenda 39/2024: 21 Vereadores, Mesa, quóruns, veto e prazos, com o artigo de cada regra.",
-   "date_published": "2026-12-09T12:00:00Z",
-   "date_modified": "2026-12-10T12:00:00Z",
-   "image": "https://araujo19con.github.io/questaodiaria/img/pins-auto/camara-osasco-lei-organica-do-municipio-de-osasco-sp-e-suas-emendas.jpg"
-  },
-  {
-   "id": "https://araujo19con.github.io/questaodiaria/camara-osasco/inscricao-e-taxa-concurso-camara-de-osasco/",
-   "url": "https://araujo19con.github.io/questaodiaria/camara-osasco/inscricao-e-taxa-concurso-camara-de-osasco/",
-   "title": "Inscrição e taxa do concurso da Câmara de Osasco 2027",
-   "summary": "Concurso da Câmara de Osasco/SP 2027: período de inscrição, taxa de R$ 67 ou R$ 95, prazo do boleto e os 5 cargos do Edital 01/2026 (AVANÇASP).",
-   "date_published": "2026-12-09T12:00:00Z",
-   "date_modified": "2026-12-10T12:00:00Z",
-   "image": "https://araujo19con.github.io/questaodiaria/img/pins-auto/camara-osasco-inscricao-e-taxa-concurso-camara-de-osasco.jpg"
-  },
-  {
-   "id": "https://araujo19con.github.io/questaodiaria/camara-osasco/estatuto-dos-funcionarios-publicos-do-municipio-de-osasco-lei-836-1969/",
-   "url": "https://araujo19con.github.io/questaodiaria/camara-osasco/estatuto-dos-funcionarios-publicos-do-municipio-de-osasco-lei-836-1969/",
-   "title": "Estatuto dos Funcionários de Osasco (Lei nº 836/1969)",
-   "summary": "Estatuto dos Funcionários Públicos do Município de Osasco (Lei nº 836/1969): posse, férias, estabilidade, prazos e o que a consolidação marca como revogado.",
-   "date_published": "2026-12-09T12:00:00Z",
-   "date_modified": "2026-12-10T12:00:00Z",
-   "image": "https://araujo19con.github.io/questaodiaria/img/pins-auto/camara-osasco-estatuto-dos-funcionarios-publicos-do-municipio-de-osasco-lei-836-1969.jpg"
-  },
-  {
-   "id": "https://araujo19con.github.io/questaodiaria/camara-osasco/estabilidade-servidor-osasco-estatuto-x-lei-organica/",
-   "url": "https://araujo19con.github.io/questaodiaria/camara-osasco/estabilidade-servidor-osasco-estatuto-x-lei-organica/",
-   "title": "Estabilidade em Osasco: 2 ou 3 anos? Estatuto x Lei Orgânica",
-   "summary": "Estabilidade do servidor de Osasco: o Estatuto de 1969 diz 2 anos e a Lei Orgânica diz 3. Veja também limite de idade, validade do concurso e acumulação.",
-   "date_published": "2026-12-09T12:00:00Z",
-   "date_modified": "2026-12-10T12:00:00Z",
-   "image": "https://araujo19con.github.io/questaodiaria/img/pins-auto/camara-osasco-estabilidade-servidor-osasco-estatuto-x-lei-organica.jpg"
-  },
-  {
-   "id": "https://araujo19con.github.io/questaodiaria/camara-osasco/",
-   "url": "https://araujo19con.github.io/questaodiaria/camara-osasco/",
-   "title": "Concurso Câmara de Osasco 2027: prova, banca e legislação",
-   "summary": "Concurso da Câmara de Osasco/SP 2027 (AVANÇASP): prova em 14/02/2027, cargos que cobram Lei Orgânica, Regimento e Estatuto, e 5 questões grátis comentadas.",
-   "date_published": "2026-12-09T12:00:00Z",
-   "date_modified": "2026-12-10T12:00:00Z",
-   "image": "https://araujo19con.github.io/questaodiaria/img/pins-auto/camara-osasco.jpg"
-  },
-  {
-   "id": "https://araujo19con.github.io/questaodiaria/reciclagem-vigilante/simulado/",
-   "url": "https://araujo19con.github.io/questaodiaria/reciclagem-vigilante/simulado/",
-   "title": "Simulado de reciclagem de vigilante: 8 questões grátis",
-   "summary": "Simulado de legislação para o vigilante com gabarito comentado: 8 questões da Lei 14.967/2024 e do Decreto 13.012/2026, com o artigo de cada resposta.",
-   "date_published": "2026-12-09T12:00:00Z",
-   "date_modified": "2026-12-09T12:00:00Z",
-   "image": "https://araujo19con.github.io/questaodiaria/img/capa-estatuto-seguranca-privada-vigilante.png"
-  },
-  {
-   "id": "https://araujo19con.github.io/questaodiaria/reciclagem-vigilante/reciclagem-online-ead/",
-   "url": "https://araujo19con.github.io/questaodiaria/reciclagem-vigilante/reciclagem-online-ead/",
-   "title": "Reciclagem de vigilante online (EAD): pode?",
-   "summary": "A reciclagem do vigilante é presencial pelo Decreto 13.012/2026; aulas a distância só em casos excepcionais autorizados pela PF. Veja certificado e carga.",
-   "date_published": "2026-12-09T12:00:00Z",
-   "date_modified": "2026-12-09T12:00:00Z",
-   "image": "https://araujo19con.github.io/questaodiaria/img/pins-auto/reciclagem-vigilante-reciclagem-online-ead.jpg"
   }
  ]
 }

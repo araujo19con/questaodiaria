@@ -167,6 +167,7 @@ Cada página traz o concurso, a banca e a data da prova; os artigos citados são
   - [Vereador de Vila Boa: perda, extinção e cassação do mandato, e licenças](https://araujo19con.github.io/questaodiaria/camara-vila-boa/perda-extincao-cassacao-mandato-vereador-vila-boa/): Perda, extinção e cassação do mandato do Vereador de Vila Boa/GO para o ITAME: quem declara cada uma, o limite de faltas, as licenças e a convocação do suplente.
   - [Proposições em Vila Boa: quóruns, urgência, veto e contas](https://araujo19con.github.io/questaodiaria/camara-vila-boa/proposicoes-quoruns-urgencia-camara-vila-boa-regimento/): Processo legislativo na Câmara de Vila Boa/GO (ITAME): quórum de cada espécie normativa, os dois prazos de urgência, o veto em 15 dias úteis e o julgamento das contas.
   - [Regimento Interno da Câmara de Vila Boa: prazos, quóruns e questões](https://araujo19con.github.io/questaodiaria/camara-vila-boa/regimento-interno-camara-de-vila-boa/): Regimento Interno da Câmara Municipal de Vila Boa/GO (concurso 2027, ITAME): prazos, quóruns e artigos que mais caem, com as alterações das Resoluções de 2025 e 2026 e…
+  - [Simulados Finais Câmara de Vila Boa (ITAME): R$ 14,90](https://araujo19con.github.io/questaodiaria/camara-vila-boa/simulados-finais/): Simulado de legislação para a prova da Câmara de Vila Boa (ITAME), com formato, preço de R$ 14,90 e como se compara ao material completo.
 - [Legislação Câmara de Petrolina 2026 (IDECAN)](https://araujo19con.github.io/questaodiaria/camara-petrolina/): Câmara Municipal de Petrolina/PE, banca IDECAN, prova 17/01/2027
   - [Cassação de mandato de vereador em Petrolina (Regimento Interno): resumo](https://araujo19con.github.io/questaodiaria/camara-petrolina/cassacao-mandato-vereador-camara-petrolina-regimento-resumo/): Resumo do processo de cassação de mandato de vereador no Regimento Interno da Câmara de Petrolina/PE: comissão processante e quórum de 2/3, com os artigos.
   - [Prova da Câmara de Petrolina: 17/01/2027, banca IDECAN](https://araujo19con.github.io/questaodiaria/camara-petrolina/data-da-prova/): Data, banca e legislação da prova da Câmara de Petrolina (17/01/2027, IDECAN). Veja o conteúdo grátis e o resumo do material.
@@ -405,13 +406,23 @@ Cada página traz o concurso, a banca e a data da prova; os artigos citados são
 ## Posts para advogados (publicidade informativa, Provimento 205/2021)
 ### Dúvidas de marketing jurídico
 - [Advogado pode pagar anúncio e impulsionar posts?](https://araujo19con.github.io/questaodiaria/posts-para-advogados/duvidas/anuncio-pago-e-impulsionamento/)
+- [Advogado pode distribuir brindes e cartões na rua?](https://araujo19con.github.io/questaodiaria/posts-para-advogados/duvidas/brindes-e-cartoes-de-visita/)
 - [Advogado pode colocar telefone e endereço em artigos e entrevistas?](https://araujo19con.github.io/questaodiaria/posts-para-advogados/duvidas/contato-em-artigos-e-entrevistas/)
+- [Advogado pode anunciar curso ou livro para advogados?](https://araujo19con.github.io/questaodiaria/posts-para-advogados/duvidas/curso-livro-evento-para-advogados/)
+- [Advogado pode dar entrevistas e participar de debates?](https://araujo19con.github.io/questaodiaria/posts-para-advogados/duvidas/entrevistas-e-reportagens/)
 - [Advogado pode anunciar especialidade?](https://araujo19con.github.io/questaodiaria/posts-para-advogados/duvidas/especialidade/)
+- [Advogado pode divulgar conteúdo em grupos de WhatsApp?](https://araujo19con.github.io/questaodiaria/posts-para-advogados/duvidas/grupos-de-whatsapp/)
 - [Advogado pode divulgar preço, desconto ou consulta grátis?](https://araujo19con.github.io/questaodiaria/posts-para-advogados/duvidas/honorarios-e-descontos/)
 - [Advogado pode divulgar lista de clientes ou causas?](https://araujo19con.github.io/questaodiaria/posts-para-advogados/duvidas/lista-de-clientes/)
+- [Advogado pode fazer lives e vídeos nas redes sociais?](https://araujo19con.github.io/questaodiaria/posts-para-advogados/duvidas/lives-e-videos/)
 - [Advogado pode usar a logo da OAB nas redes sociais?](https://araujo19con.github.io/questaodiaria/posts-para-advogados/duvidas/logo-da-oab/)
+- [Advogado pode enviar mala direta, panfleto ou e-mail?](https://araujo19con.github.io/questaodiaria/posts-para-advogados/duvidas/mala-direta-panfleto-email/)
 - [Advogado pode enviar newsletter ou boletim jurídico?](https://araujo19con.github.io/questaodiaria/posts-para-advogados/duvidas/newsletter-e-boletim/)
+- [Advogado pode dizer que é “o melhor”? O que a OAB veda](https://araujo19con.github.io/questaodiaria/posts-para-advogados/duvidas/o-melhor-advogado-autoengrandecimento/)
 - [Advogado pode mostrar carro, viagens e bens nas redes?](https://araujo19con.github.io/questaodiaria/posts-para-advogados/duvidas/ostentacao/)
+- [Advogado pode divulgar a advocacia com outra atividade?](https://araujo19con.github.io/questaodiaria/posts-para-advogados/duvidas/outra-atividade-e-coworking/)
+- [Advogado pode colocar placa luminosa no escritório?](https://araujo19con.github.io/questaodiaria/posts-para-advogados/duvidas/placa-do-escritorio/)
+- [Advogado pode anunciar em rádio, TV, cinema ou outdoor?](https://araujo19con.github.io/questaodiaria/posts-para-advogados/duvidas/radio-tv-outdoor/)
 - [Advogado pode pagar para aparecer em rankings e prêmios?](https://araujo19con.github.io/questaodiaria/posts-para-advogados/duvidas/rankings-e-premios/)
 - [Advogado pode responder dúvidas jurídicas nas redes sociais?](https://araujo19con.github.io/questaodiaria/posts-para-advogados/duvidas/responder-duvidas-nas-redes/)
 - [Advogado pode divulgar resultados e casos no Instagram?](https://araujo19con.github.io/questaodiaria/posts-para-advogados/duvidas/resultados-e-casos/)

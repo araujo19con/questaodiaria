@@ -6,6 +6,60 @@
  "feed_url": "https://araujo19con.github.io/questaodiaria/feed.json",
  "items": [
   {
+   "id": "https://araujo19con.github.io/questaodiaria/camara-osasco/regimento-interno-da-camara-municipal-de-osasco-sp/",
+   "url": "https://araujo19con.github.io/questaodiaria/camara-osasco/regimento-interno-da-camara-municipal-de-osasco-sp/",
+   "title": "Regimento Interno da Câmara Municipal de Osasco/SP",
+   "summary": "Regimento Interno da Câmara Municipal de Osasco/SP, edição 2023 até a Resolução 5/2023: Mesa, comissões, sessões e faltas, com o artigo de cada regra.",
+   "date_published": "2026-12-09T12:00:00Z",
+   "date_modified": "2026-12-10T12:00:00Z",
+   "image": "https://araujo19con.github.io/questaodiaria/img/pins-auto/camara-osasco-regimento-interno-da-camara-municipal-de-osasco-sp.jpg"
+  },
+  {
+   "id": "https://araujo19con.github.io/questaodiaria/camara-osasco/lei-organica-do-municipio-de-osasco-sp-e-suas-emendas/",
+   "url": "https://araujo19con.github.io/questaodiaria/camara-osasco/lei-organica-do-municipio-de-osasco-sp-e-suas-emendas/",
+   "title": "Lei Orgânica do Município de Osasco/SP e suas emendas",
+   "summary": "Lei Orgânica do Município de Osasco/SP, texto consolidado até a Emenda 39/2024: 21 Vereadores, Mesa, quóruns, veto e prazos, com o artigo de cada regra.",
+   "date_published": "2026-12-09T12:00:00Z",
+   "date_modified": "2026-12-10T12:00:00Z",
+   "image": "https://araujo19con.github.io/questaodiaria/img/pins-auto/camara-osasco-lei-organica-do-municipio-de-osasco-sp-e-suas-emendas.jpg"
+  },
+  {
+   "id": "https://araujo19con.github.io/questaodiaria/camara-osasco/inscricao-e-taxa-concurso-camara-de-osasco/",
+   "url": "https://araujo19con.github.io/questaodiaria/camara-osasco/inscricao-e-taxa-concurso-camara-de-osasco/",
+   "title": "Inscrição e taxa do concurso da Câmara de Osasco 2027",
+   "summary": "Concurso da Câmara de Osasco/SP 2027: período de inscrição, taxa de R$ 67 ou R$ 95, prazo do boleto e os 5 cargos do Edital 01/2026 (AVANÇASP).",
+   "date_published": "2026-12-09T12:00:00Z",
+   "date_modified": "2026-12-10T12:00:00Z",
+   "image": "https://araujo19con.github.io/questaodiaria/img/pins-auto/camara-osasco-inscricao-e-taxa-concurso-camara-de-osasco.jpg"
+  },
+  {
+   "id": "https://araujo19con.github.io/questaodiaria/camara-osasco/estatuto-dos-funcionarios-publicos-do-municipio-de-osasco-lei-836-1969/",
+   "url": "https://araujo19con.github.io/questaodiaria/camara-osasco/estatuto-dos-funcionarios-publicos-do-municipio-de-osasco-lei-836-1969/",
+   "title": "Estatuto dos Funcionários de Osasco (Lei nº 836/1969)",
+   "summary": "Estatuto dos Funcionários Públicos do Município de Osasco (Lei nº 836/1969): posse, férias, estabilidade, prazos e o que a consolidação marca como revogado.",
+   "date_published": "2026-12-09T12:00:00Z",
+   "date_modified": "2026-12-10T12:00:00Z",
+   "image": "https://araujo19con.github.io/questaodiaria/img/pins-auto/camara-osasco-estatuto-dos-funcionarios-publicos-do-municipio-de-osasco-lei-836-1969.jpg"
+  },
+  {
+   "id": "https://araujo19con.github.io/questaodiaria/camara-osasco/estabilidade-servidor-osasco-estatuto-x-lei-organica/",
+   "url": "https://araujo19con.github.io/questaodiaria/camara-osasco/estabilidade-servidor-osasco-estatuto-x-lei-organica/",
+   "title": "Estabilidade em Osasco: 2 ou 3 anos? Estatuto x Lei Orgânica",
+   "summary": "Estabilidade do servidor de Osasco: o Estatuto de 1969 diz 2 anos e a Lei Orgânica diz 3. Veja também limite de idade, validade do concurso e acumulação.",
+   "date_published": "2026-12-09T12:00:00Z",
+   "date_modified": "2026-12-10T12:00:00Z",
+   "image": "https://araujo19con.github.io/questaodiaria/img/pins-auto/camara-osasco-estabilidade-servidor-osasco-estatuto-x-lei-organica.jpg"
+  },
+  {
+   "id": "https://araujo19con.github.io/questaodiaria/camara-osasco/",
+   "url": "https://araujo19con.github.io/questaodiaria/camara-osasco/",
+   "title": "Concurso Câmara de Osasco 2027: prova, banca e legislação",
+   "summary": "Concurso da Câmara de Osasco/SP 2027 (AVANÇASP): prova em 14/02/2027, cargos que cobram Lei Orgânica, Regimento e Estatuto, e 5 questões grátis comentadas.",
+   "date_published": "2026-12-09T12:00:00Z",
+   "date_modified": "2026-12-10T12:00:00Z",
+   "image": "https://araujo19con.github.io/questaodiaria/img/pins-auto/camara-osasco.jpg"
+  },
+  {
    "id": "https://araujo19con.github.io/questaodiaria/reciclagem-vigilante/simulado/",
    "url": "https://araujo19con.github.io/questaodiaria/reciclagem-vigilante/simulado/",
    "title": "Simulado de reciclagem de vigilante: 8 questões grátis",
@@ -490,60 +544,6 @@
    "date_published": "2026-12-08T12:00:00Z",
    "date_modified": "2026-12-08T12:00:00Z",
    "image": "https://araujo19con.github.io/questaodiaria/img/pins-auto/reciclagem-vigilante-lei-que-vale-hoje.jpg"
-  },
-  {
-   "id": "https://araujo19con.github.io/questaodiaria/questoes-banca-selecon/",
-   "url": "https://araujo19con.github.io/questaodiaria/questoes-banca-selecon/",
-   "title": "Questões no estilo Selecon grátis: legislação específica comentada",
-   "summary": "20 questões grátis comentadas no estilo Selecon para 2 concursos com prova prevista, com gabarito, trecho da lei e amostra em PDF.",
-   "date_published": "2026-12-08T12:00:00Z",
-   "date_modified": "2026-12-08T12:00:00Z",
-   "image": "https://araujo19con.github.io/questaodiaria/img/logo.png"
-  },
-  {
-   "id": "https://araujo19con.github.io/questaodiaria/questoes-banca-itame/",
-   "url": "https://araujo19con.github.io/questaodiaria/questoes-banca-itame/",
-   "title": "Questões no estilo ITAME grátis: legislação específica comentada",
-   "summary": "25 questões grátis comentadas no estilo ITAME para 3 concursos com prova prevista, com gabarito, trecho da lei e amostra em PDF.",
-   "date_published": "2026-12-08T12:00:00Z",
-   "date_modified": "2026-12-08T12:00:00Z",
-   "image": "https://araujo19con.github.io/questaodiaria/img/logo.png"
-  },
-  {
-   "id": "https://araujo19con.github.io/questaodiaria/questoes-banca-fgv/",
-   "url": "https://araujo19con.github.io/questaodiaria/questoes-banca-fgv/",
-   "title": "Questões no estilo FGV grátis: legislação específica comentada",
-   "summary": "20 questões grátis comentadas no estilo FGV para 2 concursos com prova prevista, com gabarito, trecho da lei e amostra em PDF.",
-   "date_published": "2026-12-08T12:00:00Z",
-   "date_modified": "2026-12-08T12:00:00Z",
-   "image": "https://araujo19con.github.io/questaodiaria/img/logo.png"
-  },
-  {
-   "id": "https://araujo19con.github.io/questaodiaria/questoes-banca-fcc/",
-   "url": "https://araujo19con.github.io/questaodiaria/questoes-banca-fcc/",
-   "title": "Questões no estilo FCC grátis: legislação específica comentada",
-   "summary": "20 questões grátis comentadas no estilo FCC para 2 concursos com prova prevista, com gabarito, trecho da lei e amostra em PDF.",
-   "date_published": "2026-12-08T12:00:00Z",
-   "date_modified": "2026-12-08T12:00:00Z",
-   "image": "https://araujo19con.github.io/questaodiaria/img/logo.png"
-  },
-  {
-   "id": "https://araujo19con.github.io/questaodiaria/questoes-banca-consulplan/",
-   "url": "https://araujo19con.github.io/questaodiaria/questoes-banca-consulplan/",
-   "title": "Questões no estilo Consulplan grátis: legislação específica comentada",
-   "summary": "15 questões grátis comentadas no estilo Consulplan para 2 concursos com prova prevista, com gabarito, trecho da lei e amostra em PDF.",
-   "date_published": "2026-12-08T12:00:00Z",
-   "date_modified": "2026-12-08T12:00:00Z",
-   "image": "https://araujo19con.github.io/questaodiaria/img/logo.png"
-  },
-  {
-   "id": "https://araujo19con.github.io/questaodiaria/pt/prova-de-conhecimentos-camara-municipal/",
-   "url": "https://araujo19con.github.io/questaodiaria/pt/prova-de-conhecimentos-camara-municipal/",
-   "title": "Prova de conhecimentos de câmara municipal: que legislação cai",
-   "summary": "Cada aviso da Bolsa de Emprego Público fixa a sua própria bibliografia, mas repetem-se a Lei n.º 35/2014 (LTFP), o Código do Procedimento Administrativo e a Lei n.º 75/2013.",
-   "date_published": "2026-12-08T12:00:00Z",
-   "date_modified": "2026-12-08T12:00:00Z",
-   "image": "https://araujo19con.github.io/questaodiaria/img/logo.png"
   }
  ]
 }

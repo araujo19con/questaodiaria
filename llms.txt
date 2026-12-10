@@ -400,6 +400,7 @@ Cada página traz o concurso, a banca e a data da prova; os artigos citados são
 - [Revisor de Posts Jurídicos (agente de IA)](https://araujo19con.github.io/questaodiaria/posts-para-advogados/revisor-ia/): 
 
 ## Por banca
+- [Provas da Cebraspe: legislação e questões por concurso](https://araujo19con.github.io/questaodiaria/bancas/cebraspe/)
 - [Provas da Comperve: legislação e questões por concurso](https://araujo19con.github.io/questaodiaria/bancas/comperve/)
 - [Provas da Consulplan: legislação e questões por concurso](https://araujo19con.github.io/questaodiaria/bancas/consulplan/)
 - [Provas da FCC: legislação e questões por concurso](https://araujo19con.github.io/questaodiaria/bancas/fcc/)

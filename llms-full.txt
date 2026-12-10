@@ -462,6 +462,13 @@ Concurso de Assembleia Legislativa: Regimento Interno, Constituição Estadual, 
 
 Seções: Escolha o concurso | Provas por data | Páginas de apoio (resumos e artigos grátis) | Outros temas
 
+## Provas da Cebraspe: legislação e questões por concurso
+URL: https://araujo19con.github.io/questaodiaria/bancas/cebraspe/
+Atualizado em: 2026-12-10
+Materiais de legislação para provas da Cebraspe (PMAL e CBMAL, PC-PE): resumos, questões inéditas no estilo da banca e a data de cada prova.
+
+Seções: Escolha o concurso | Provas por data | Páginas de apoio (resumos e artigos grátis) | Outros temas
+
 ## Provas da Comperve: legislação e questões por concurso
 URL: https://araujo19con.github.io/questaodiaria/bancas/comperve/
 Atualizado em: 2026-12-09
@@ -4601,7 +4608,7 @@ URL: https://araujo19con.github.io/questaodiaria/policia-militar/
 Atualizado em: 2026-12-10
 Concurso de Polícia Militar e Corpo de Bombeiros: Estatuto, regulamento disciplinar, Lei 14.751/2023 e legislação penal especial em resumos e itens Certo/Errado.
 
-Seções: Escolha o concurso | Provas por data | Páginas de apoio (resumos e artigos grátis) | Outros temas
+Seções: Escolha o concurso | Provas por data | Por banca | Páginas de apoio (resumos e artigos grátis) | Outros temas
 
 ## Com quantos pontos a CNH é suspensa e por quanto tempo?
 URL: https://araujo19con.github.io/questaodiaria/pontos-cnh-suspensao/

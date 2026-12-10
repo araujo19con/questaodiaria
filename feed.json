@@ -6,6 +6,168 @@
  "feed_url": "https://araujo19con.github.io/questaodiaria/feed.json",
  "items": [
   {
+   "id": "https://araujo19con.github.io/questaodiaria/reciclagem-vigilante/validade-do-documento-do-vigilante/",
+   "url": "https://araujo19con.github.io/questaodiaria/reciclagem-vigilante/validade-do-documento-do-vigilante/",
+   "title": "Validade do documento do vigilante: 2 anos (Decreto 13.012)",
+   "summary": "Validade do documento de identificação profissional do vigilante: dois anos, expedição eletrônica pela Polícia Federal e curso válido como condição.",
+   "date_published": "2026-12-10T12:00:00Z",
+   "date_modified": "2026-12-10T12:00:00Z",
+   "image": "https://araujo19con.github.io/questaodiaria/img/logo.png"
+  },
+  {
+   "id": "https://araujo19con.github.io/questaodiaria/reciclagem-vigilante/lei-14967-2024-estatuto/",
+   "url": "https://araujo19con.github.io/questaodiaria/reciclagem-vigilante/lei-14967-2024-estatuto/",
+   "title": "Lei 14.967/2024: Estatuto da Segurança Privada",
+   "summary": "A Lei 14.967/2024 é o Estatuto da Segurança Privada: nome oficial, o que revogou (Leis 7.102 e 8.863) e como o Decreto 13.012/2026 a regulamenta.",
+   "date_published": "2026-12-10T12:00:00Z",
+   "date_modified": "2026-12-10T12:00:00Z",
+   "image": "https://araujo19con.github.io/questaodiaria/img/logo.png"
+  },
+  {
+   "id": "https://araujo19con.github.io/questaodiaria/reciclagem-vigilante/jornada-12x36/",
+   "url": "https://araujo19con.github.io/questaodiaria/reciclagem-vigilante/jornada-12x36/",
+   "title": "Jornada 12x36 do vigilante: o que diz a Lei 14.967/2024",
+   "summary": "A jornada 12x36 do vigilante na Lei 14.967/2024: exige convenção ou acordo coletivo, prevalece sobre a lei e trata dos intervalos de repouso.",
+   "date_published": "2026-12-10T12:00:00Z",
+   "date_modified": "2026-12-10T12:00:00Z",
+   "image": "https://araujo19con.github.io/questaodiaria/img/logo.png"
+  },
+  {
+   "id": "https://araujo19con.github.io/questaodiaria/prova-teorica-cnh/validade-da-cnh/",
+   "url": "https://araujo19con.github.io/questaodiaria/prova-teorica-cnh/validade-da-cnh/",
+   "title": "Qual a validade da CNH: 10, 5 ou 3 anos por idade",
+   "summary": "Validade da CNH pelo Código de Trânsito: 10 anos até 49 anos, 5 anos de 50 a 69 e 3 anos a partir de 70, com a regra da avaliação psicológica.",
+   "date_published": "2026-12-10T12:00:00Z",
+   "date_modified": "2026-12-10T12:00:00Z",
+   "image": "https://araujo19con.github.io/questaodiaria/img/logo.png"
+  },
+  {
+   "id": "https://araujo19con.github.io/questaodiaria/prova-teorica-cnh/tempo-para-categoria-c-d-e/",
+   "url": "https://araujo19con.github.io/questaodiaria/prova-teorica-cnh/tempo-para-categoria-c-d-e/",
+   "title": "Quanto tempo de CNH para tirar a categoria C, D ou E",
+   "summary": "Requisitos do CTB para mudar para as categorias C, D e E: anos de habilitação, idade mínima de 21 anos, infrações gravíssimas e cursos exigidos.",
+   "date_published": "2026-12-10T12:00:00Z",
+   "date_modified": "2026-12-10T12:00:00Z",
+   "image": "https://araujo19con.github.io/questaodiaria/img/logo.png"
+  },
+  {
+   "id": "https://araujo19con.github.io/questaodiaria/prova-teorica-cnh/resolucao-contran-1020-2025/",
+   "url": "https://araujo19con.github.io/questaodiaria/prova-teorica-cnh/resolucao-contran-1020-2025/",
+   "title": "Resolução Contran 1.020/2025 e a prova teórica da CNH",
+   "summary": "Resolução Contran nº 1.020/2025: nome oficial, o que normatiza e o que ela diz sobre a prova teórica, a Licença de Aprendizagem e o exame de direção.",
+   "date_published": "2026-12-10T12:00:00Z",
+   "date_modified": "2026-12-10T12:00:00Z",
+   "image": "https://araujo19con.github.io/questaodiaria/img/logo.png"
+  },
+  {
+   "id": "https://araujo19con.github.io/questaodiaria/prova-teorica-cnh/requisitos-para-tirar-a-cnh/",
+   "url": "https://araujo19con.github.io/questaodiaria/prova-teorica-cnh/requisitos-para-tirar-a-cnh/",
+   "title": "Requisitos para tirar a primeira CNH: idade e exames",
+   "summary": "Requisitos legais da primeira habilitação: idade, saber ler e escrever, identidade e a lista de exames do Código de Trânsito, com os artigos.",
+   "date_published": "2026-12-10T12:00:00Z",
+   "date_modified": "2026-12-10T12:00:00Z",
+   "image": "https://araujo19con.github.io/questaodiaria/img/logo.png"
+  },
+  {
+   "id": "https://araujo19con.github.io/questaodiaria/prova-teorica-cnh/quantos-erros-pode-ter/",
+   "url": "https://araujo19con.github.io/questaodiaria/prova-teorica-cnh/quantos-erros-pode-ter/",
+   "title": "Quantas questões pode errar na prova teórica da CNH",
+   "summary": "Prova teórica da CNH: 30 questões, mínimo de 20 acertos, até 10 erros, 1 hora de duração mínima e sem limite de tentativas. Com a fonte oficial.",
+   "date_published": "2026-12-10T12:00:00Z",
+   "date_modified": "2026-12-10T12:00:00Z",
+   "image": "https://araujo19con.github.io/questaodiaria/img/logo.png"
+  },
+  {
+   "id": "https://araujo19con.github.io/questaodiaria/prova-teorica-cnh/permissao-para-dirigir/",
+   "url": "https://araujo19con.github.io/questaodiaria/prova-teorica-cnh/permissao-para-dirigir/",
+   "title": "Permissão para Dirigir (PPD): validade de 1 ano e regras",
+   "summary": "Permissão para Dirigir da primeira habilitação: validade de um ano, quando vira CNH e o que acontece com infração grave, gravíssima ou média reincidente.",
+   "date_published": "2026-12-10T12:00:00Z",
+   "date_modified": "2026-12-10T12:00:00Z",
+   "image": "https://araujo19con.github.io/questaodiaria/img/logo.png"
+  },
+  {
+   "id": "https://araujo19con.github.io/questaodiaria/prova-teorica-cnh/depois-da-prova-teorica/",
+   "url": "https://araujo19con.github.io/questaodiaria/prova-teorica-cnh/depois-da-prova-teorica/",
+   "title": "Depois da prova teórica da CNH: Licença de Aprendizagem",
+   "summary": "Passou na teórica da CNH? Veja a Licença de Aprendizagem digital, o mínimo de 2 horas de aulas práticas e quando liberar o exame de direção veicular.",
+   "date_published": "2026-12-10T12:00:00Z",
+   "date_modified": "2026-12-10T12:00:00Z",
+   "image": "https://araujo19con.github.io/questaodiaria/img/logo.png"
+  },
+  {
+   "id": "https://araujo19con.github.io/questaodiaria/prova-teorica-cnh/categorias-da-cnh/",
+   "url": "https://araujo19con.github.io/questaodiaria/prova-teorica-cnh/categorias-da-cnh/",
+   "title": "Categorias da CNH (A a E): o que cada uma permite",
+   "summary": "Categorias A, B, C, D e E da CNH segundo o art. 143 do CTB: peso, lotação e tipo de veículo de cada uma, com reboque e a regra dos elétricos de 2026.",
+   "date_published": "2026-12-10T12:00:00Z",
+   "date_modified": "2026-12-10T12:00:00Z",
+   "image": "https://araujo19con.github.io/questaodiaria/img/pins-auto/prova-teorica-cnh-categorias-da-cnh.jpg"
+  },
+  {
+   "id": "https://araujo19con.github.io/questaodiaria/prova-teorica-cnh/banco-nacional-de-questoes/",
+   "url": "https://araujo19con.github.io/questaodiaria/prova-teorica-cnh/banco-nacional-de-questoes/",
+   "title": "Banco Nacional de Questões da prova teórica da CNH",
+   "summary": "O que é o Banco Nacional de Questões da CNH, quem o mantém, como entra na prova de 30 questões e onde a norma manda que ele seja público.",
+   "date_published": "2026-12-10T12:00:00Z",
+   "date_modified": "2026-12-10T12:00:00Z",
+   "image": "https://araujo19con.github.io/questaodiaria/img/pins-auto/prova-teorica-cnh-banco-nacional-de-questoes.jpg"
+  },
+  {
+   "id": "https://araujo19con.github.io/questaodiaria/prova-anac-drone/seguro-obrigatorio/",
+   "url": "https://araujo19con.github.io/questaodiaria/prova-anac-drone/seguro-obrigatorio/",
+   "title": "Drone precisa de seguro? Regra do RBAC 100 e da Res. 806",
+   "summary": "Seguro de drone: quando o RBAC 100 exige cobertura de danos a terceiros, as exceções previstas e a dispensa para drones de até 250 g e aeromodelos.",
+   "date_published": "2026-12-10T12:00:00Z",
+   "date_modified": "2026-12-10T12:00:00Z",
+   "image": "https://araujo19con.github.io/questaodiaria/img/pins-auto/prova-anac-drone-seguro-obrigatorio.jpg"
+  },
+  {
+   "id": "https://araujo19con.github.io/questaodiaria/prova-anac-drone/quem-precisa-da-prova/",
+   "url": "https://araujo19con.github.io/questaodiaria/prova-anac-drone/quem-precisa-da-prova/",
+   "title": "Prova da ANAC para drone: quem precisa e a partir de quando",
+   "summary": "Quem precisa passar no exame teórico da ANAC para pilotar drone, a data a partir da qual vale, quem está dispensado e como a prova é feita.",
+   "date_published": "2026-12-10T12:00:00Z",
+   "date_modified": "2026-12-10T12:00:00Z",
+   "image": "https://araujo19con.github.io/questaodiaria/img/pins-auto/prova-anac-drone-quem-precisa-da-prova.jpg"
+  },
+  {
+   "id": "https://araujo19con.github.io/questaodiaria/prova-anac-drone/nota-minima-e-consulta/",
+   "url": "https://araujo19con.github.io/questaodiaria/prova-anac-drone/nota-minima-e-consulta/",
+   "title": "Prova da ANAC para drone: pode consultar e nota mínima",
+   "summary": "Como é a prova teórica da ANAC para piloto de drone: questões objetivas, consulta permitida, nota mínima de 70% e cuidado com nome e CPF.",
+   "date_published": "2026-12-10T12:00:00Z",
+   "date_modified": "2026-12-10T12:00:00Z",
+   "image": "https://araujo19con.github.io/questaodiaria/img/pins-auto/prova-anac-drone-nota-minima-e-consulta.jpg"
+  },
+  {
+   "id": "https://araujo19con.github.io/questaodiaria/prova-anac-drone/cadastro-da-aeronave/",
+   "url": "https://araujo19con.github.io/questaodiaria/prova-anac-drone/cadastro-da-aeronave/",
+   "title": "Cadastro do drone na ANAC: validade de 24 meses",
+   "summary": "Cadastro do drone na ANAC (SISANT): quem precisa, validade de 24 meses, prazo de 6 meses para revalidar e como fica o drone de até 250 g.",
+   "date_published": "2026-12-10T12:00:00Z",
+   "date_modified": "2026-12-10T12:00:00Z",
+   "image": "https://araujo19con.github.io/questaodiaria/img/pins-auto/prova-anac-drone-cadastro-da-aeronave.jpg"
+  },
+  {
+   "id": "https://araujo19con.github.io/questaodiaria/prova-anac-drone/ate-250-gramas/",
+   "url": "https://araujo19con.github.io/questaodiaria/prova-anac-drone/ate-250-gramas/",
+   "title": "Drone de até 250 g: precisa de prova, cadastro ou seguro?",
+   "summary": "O que a ANAC exige de drone de até 250 g: sem prova teórica do RBAC 100, sem seguro, limite de 120 m e regras da Resolução 806/2026.",
+   "date_published": "2026-12-10T12:00:00Z",
+   "date_modified": "2026-12-10T12:00:00Z",
+   "image": "https://araujo19con.github.io/questaodiaria/img/pins-auto/prova-anac-drone-ate-250-gramas.jpg"
+  },
+  {
+   "id": "https://araujo19con.github.io/questaodiaria/prova-anac-drone/altura-maxima-e-distancia/",
+   "url": "https://araujo19con.github.io/questaodiaria/prova-anac-drone/altura-maxima-e-distancia/",
+   "title": "Altura máxima do drone e distância mínima de pessoas",
+   "summary": "Limites do drone pela ANAC: 120 m de altura, 30 m horizontais de pessoas não envolvidas, categoria aberta até 25 kg e avaliação de risco.",
+   "date_published": "2026-12-10T12:00:00Z",
+   "date_modified": "2026-12-10T12:00:00Z",
+   "image": "https://araujo19con.github.io/questaodiaria/img/pins-auto/prova-anac-drone-altura-maxima-e-distancia.jpg"
+  },
+  {
    "id": "https://araujo19con.github.io/questaodiaria/pmal-cbmal/local-e-horario-da-prova/",
    "url": "https://araujo19con.github.io/questaodiaria/pmal-cbmal/local-e-horario-da-prova/",
    "title": "Local e horário da prova da PMAL e do CBMAL",
@@ -213,6 +375,42 @@
    "image": "https://araujo19con.github.io/questaodiaria/img/pins-auto/camara-vila-boa-gabarito-e-recurso.jpg"
   },
   {
+   "id": "https://araujo19con.github.io/questaodiaria/arrais-amador/prova-numero-de-questoes-e-nota/",
+   "url": "https://araujo19con.github.io/questaodiaria/arrais-amador/prova-numero-de-questoes-e-nota/",
+   "title": "Prova de Arrais-Amador: 40 questões e nota mínima 5,0",
+   "summary": "Prova de Arrais-Amador pela NORMAM-211: 40 questões, duas horas, nota mínima 5,0 de 10,0, documentos do dia e o que fazer se reprovar.",
+   "date_published": "2026-12-10T12:00:00Z",
+   "date_modified": "2026-12-10T12:00:00Z",
+   "image": "https://araujo19con.github.io/questaodiaria/img/pins-auto/arrais-amador-prova-numero-de-questoes-e-nota.jpg"
+  },
+  {
+   "id": "https://araujo19con.github.io/questaodiaria/arrais-amador/idade-e-documentos/",
+   "url": "https://araujo19con.github.io/questaodiaria/arrais-amador/idade-e-documentos/",
+   "title": "Arrais-Amador: idade mínima, documentos e passo a passo",
+   "summary": "Documentos e requisitos da inscrição para Arrais-Amador pela NORMAM-211: idade de 18 anos, atestado médico, GRU, treinamento náutico e etapas.",
+   "date_published": "2026-12-10T12:00:00Z",
+   "date_modified": "2026-12-10T12:00:00Z",
+   "image": "https://araujo19con.github.io/questaodiaria/img/pins-auto/arrais-amador-idade-e-documentos.jpg"
+  },
+  {
+   "id": "https://araujo19con.github.io/questaodiaria/arrais-amador/colete-salva-vidas-obrigatorio/",
+   "url": "https://araujo19con.github.io/questaodiaria/arrais-amador/colete-salva-vidas-obrigatorio/",
+   "title": "Colete salva-vidas na navegação interior: qual classe",
+   "summary": "Coletes salva-vidas exigidos pela NORMAM-211: classe por tipo de navegação e porte da embarcação, quantidade por pessoa a bordo e boias salva-vidas.",
+   "date_published": "2026-12-10T12:00:00Z",
+   "date_modified": "2026-12-10T12:00:00Z",
+   "image": "https://araujo19con.github.io/questaodiaria/img/pins-auto/arrais-amador-colete-salva-vidas-obrigatorio.jpg"
+  },
+  {
+   "id": "https://araujo19con.github.io/questaodiaria/arrais-amador/arrais-mestre-capitao-motonauta/",
+   "url": "https://araujo19con.github.io/questaodiaria/arrais-amador/arrais-mestre-capitao-motonauta/",
+   "title": "Arrais, Mestre e Capitão-Amador, Motonauta: diferenças",
+   "summary": "Categorias de amador da NORMAM-211: o que cada habilitação permite conduzir, a escada de inscrição e a regra da moto aquática para CPA, MSA e ARA.",
+   "date_published": "2026-12-10T12:00:00Z",
+   "date_modified": "2026-12-10T12:00:00Z",
+   "image": "https://araujo19con.github.io/questaodiaria/img/pins-auto/arrais-amador-arrais-mestre-capitao-motonauta.jpg"
+  },
+  {
    "id": "https://araujo19con.github.io/questaodiaria/alepa/local-e-horario-da-prova/",
    "url": "https://araujo19con.github.io/questaodiaria/alepa/local-e-horario-da-prova/",
    "title": "Prova da ALEPA 13/12: horário, local e o que levar",
@@ -346,204 +544,6 @@
    "date_published": "2026-12-09T12:00:00Z",
    "date_modified": "2026-12-09T12:00:00Z",
    "image": "https://araujo19con.github.io/questaodiaria/img/pins-auto/camara-mossoro-gabarito-e-recurso.jpg"
-  },
-  {
-   "id": "https://araujo19con.github.io/questaodiaria/camara-cuiaba/regimento-interno-da-camara-municipal-de-cuiaba-resolucao-08-2016/",
-   "url": "https://araujo19con.github.io/questaodiaria/camara-cuiaba/regimento-interno-da-camara-municipal-de-cuiaba-resolucao-08-2016/",
-   "title": "Regimento Interno da Câmara de Cuiabá (Res. 08/2016)",
-   "summary": "Regimento Interno da Câmara Municipal de Cuiabá (Resolução nº 08/2016) com as alterações até 2026: sessões, Mesa, comissões, veto e urgência, com artigos.",
-   "date_published": "2026-12-09T12:00:00Z",
-   "date_modified": "2026-12-09T12:00:00Z",
-   "image": "https://araujo19con.github.io/questaodiaria/img/pins-auto/camara-cuiaba-regimento-interno-da-camara-municipal-de-cuiaba-resolucao-08-2016.jpg"
-  },
-  {
-   "id": "https://araujo19con.github.io/questaodiaria/camara-cuiaba/lei-complementar-93-2003-estatuto-dos-servidores-de-cuiaba/",
-   "url": "https://araujo19con.github.io/questaodiaria/camara-cuiaba/lei-complementar-93-2003-estatuto-dos-servidores-de-cuiaba/",
-   "title": "LC nº 93/2003: Estatuto dos Servidores de Cuiabá",
-   "summary": "Lei Complementar nº 93, de 23 de junho de 2003, Estatuto dos Servidores de Cuiabá: posse, exercício, estágio, férias, penalidades e prescrição com os artigos.",
-   "date_published": "2026-12-09T12:00:00Z",
-   "date_modified": "2026-12-09T12:00:00Z",
-   "image": "https://araujo19con.github.io/questaodiaria/img/pins-auto/camara-cuiaba-lei-complementar-93-2003-estatuto-dos-servidores-de-cuiaba.jpg"
-  },
-  {
-   "id": "https://araujo19con.github.io/questaodiaria/camara-cuiaba/lei-complementar-235-2011-plano-de-cargos-camara-de-cuiaba/",
-   "url": "https://araujo19con.github.io/questaodiaria/camara-cuiaba/lei-complementar-235-2011-plano-de-cargos-camara-de-cuiaba/",
-   "title": "LC 235/2011 e LC 609/2026: plano de cargos da Câmara de Cuiabá",
-   "summary": "Lei Complementar nº 235/2011 (plano de cargos, carreiras e vencimentos da Câmara de Cuiabá) e a LC 609/2026: classes, referências, evolução e cargos.",
-   "date_published": "2026-12-09T12:00:00Z",
-   "date_modified": "2026-12-09T12:00:00Z",
-   "image": "https://araujo19con.github.io/questaodiaria/img/pins-auto/camara-cuiaba-lei-complementar-235-2011-plano-de-cargos-camara-de-cuiaba.jpg"
-  },
-  {
-   "id": "https://araujo19con.github.io/questaodiaria/arrais-amador/validade-da-cha/",
-   "url": "https://araujo19con.github.io/questaodiaria/arrais-amador/validade-da-cha/",
-   "title": "Validade da CHA de Arrais-Amador e como renovar",
-   "summary": "A CHA de Arrais-Amador vale 10 anos (5 anos a partir dos 65). Veja a renovação, o protocolo de 30 dias e a dispensa, segundo a NORMAM-211/DPC.",
-   "date_published": "2026-12-09T12:00:00Z",
-   "date_modified": "2026-12-09T12:00:00Z",
-   "image": "https://araujo19con.github.io/questaodiaria/img/pins-auto/arrais-amador-validade-da-cha.jpg"
-  },
-  {
-   "id": "https://araujo19con.github.io/questaodiaria/arrais-amador/simulado/",
-   "url": "https://araujo19con.github.io/questaodiaria/arrais-amador/simulado/",
-   "title": "Simulado de Arrais-Amador: 8 questões grátis",
-   "summary": "Simulado de Arrais-Amador com gabarito comentado: 8 questões do RIPEAM e da NORMAM-211. A prova real tem 40 questões, duas horas e nota mínima 5,0.",
-   "date_published": "2026-12-09T12:00:00Z",
-   "date_modified": "2026-12-09T12:00:00Z",
-   "image": "https://araujo19con.github.io/questaodiaria/img/pins-auto/arrais-amador-simulado.jpg"
-  },
-  {
-   "id": "https://araujo19con.github.io/questaodiaria/policia-militar/",
-   "url": "https://araujo19con.github.io/questaodiaria/policia-militar/",
-   "title": "Concursos de Polícia Militar e Bombeiros: legislação e itens",
-   "summary": "Concurso de Polícia Militar e Corpo de Bombeiros: Estatuto, regulamento disciplinar, Lei 14.751/2023 e legislação penal especial em resumos e itens Certo/Errado.",
-   "date_published": "2026-12-08T12:00:00Z",
-   "date_modified": "2026-12-10T12:00:00Z",
-   "image": "https://araujo19con.github.io/questaodiaria/img/logo.png"
-  },
-  {
-   "id": "https://araujo19con.github.io/questaodiaria/pmal-cbmal/data-da-prova/",
-   "url": "https://araujo19con.github.io/questaodiaria/pmal-cbmal/data-da-prova/",
-   "title": "Prova da PMAL e CBMAL: 17/01/2027, banca Cebraspe",
-   "summary": "Data, banca e legislação da prova da PMAL e CBMAL (17/01/2027, Cebraspe). Veja o conteúdo grátis e o resumo do material.",
-   "date_published": "2026-12-08T12:00:00Z",
-   "date_modified": "2026-12-10T12:00:00Z",
-   "image": "https://araujo19con.github.io/questaodiaria/img/logo.png"
-  },
-  {
-   "id": "https://araujo19con.github.io/questaodiaria/militares-pe/data-da-prova/",
-   "url": "https://araujo19con.github.io/questaodiaria/militares-pe/data-da-prova/",
-   "title": "Prova da Militares de PE: 21/02/2027, banca Instituto AOCP",
-   "summary": "Data, banca e legislação da prova da Militares de PE (21/02/2027, Instituto AOCP). Veja o conteúdo grátis e o resumo do material.",
-   "date_published": "2026-12-08T12:00:00Z",
-   "date_modified": "2026-12-10T12:00:00Z",
-   "image": "https://araujo19con.github.io/questaodiaria/img/logo.png"
-  },
-  {
-   "id": "https://araujo19con.github.io/questaodiaria/legislacao-federal-concursos-municipais/",
-   "url": "https://araujo19con.github.io/questaodiaria/legislacao-federal-concursos-municipais/",
-   "title": "Legislação federal para concursos municipais: o que cai e o que mudou",
-   "summary": "As 8 leis federais que mais aparecem em concursos de câmaras e prefeituras, 3 questões grátis e as redações revogadas que o material antigo repete.",
-   "date_published": "2026-12-08T12:00:00Z",
-   "date_modified": "2026-12-10T12:00:00Z",
-   "image": "https://araujo19con.github.io/questaodiaria/img/pins-auto/legislacao-federal-concursos-municipais.jpg"
-  },
-  {
-   "id": "https://araujo19con.github.io/questaodiaria/guardas-municipais/",
-   "url": "https://araujo19con.github.io/questaodiaria/guardas-municipais/",
-   "title": "Concursos de Guarda Civil Municipal: legislação e questões",
-   "summary": "Concurso de Guarda Civil Municipal: Estatuto Geral das Guardas (Lei 13.022/2014), plano de carreira e regime disciplinar em resumos e questões no estilo da banca.",
-   "date_published": "2026-12-08T12:00:00Z",
-   "date_modified": "2026-12-10T12:00:00Z",
-   "image": "https://araujo19con.github.io/questaodiaria/img/logo.png"
-  },
-  {
-   "id": "https://araujo19con.github.io/questaodiaria/gcm-sao-goncalo/data-da-prova/",
-   "url": "https://araujo19con.github.io/questaodiaria/gcm-sao-goncalo/data-da-prova/",
-   "title": "Prova da GCM São Gonçalo: 24/01/2027, banca Selecon",
-   "summary": "Data, banca e legislação da prova da GCM São Gonçalo (24/01/2027, Selecon). Veja o conteúdo grátis e o resumo do material.",
-   "date_published": "2026-12-08T12:00:00Z",
-   "date_modified": "2026-12-10T12:00:00Z",
-   "image": "https://araujo19con.github.io/questaodiaria/img/logo.png"
-  },
-  {
-   "id": "https://araujo19con.github.io/questaodiaria/gcm-santana-ap/data-da-prova/",
-   "url": "https://araujo19con.github.io/questaodiaria/gcm-santana-ap/data-da-prova/",
-   "title": "Prova da GCM Santana/AP: 17/01/2027, banca IDCAP",
-   "summary": "Data, banca e legislação da prova da GCM Santana/AP (17/01/2027, IDCAP). Veja o conteúdo grátis e o resumo do material.",
-   "date_published": "2026-12-08T12:00:00Z",
-   "date_modified": "2026-12-10T12:00:00Z",
-   "image": "https://araujo19con.github.io/questaodiaria/img/logo.png"
-  },
-  {
-   "id": "https://araujo19con.github.io/questaodiaria/gcm-angra-dos-reis/data-da-prova/",
-   "url": "https://araujo19con.github.io/questaodiaria/gcm-angra-dos-reis/data-da-prova/",
-   "title": "Prova da GCM Angra dos Reis: 24/01/2027, banca IDIB",
-   "summary": "Data, banca e legislação da prova da GCM Angra dos Reis (24/01/2027, IDIB). Veja o conteúdo grátis e o resumo do material.",
-   "date_published": "2026-12-08T12:00:00Z",
-   "date_modified": "2026-12-10T12:00:00Z",
-   "image": "https://araujo19con.github.io/questaodiaria/img/logo.png"
-  },
-  {
-   "id": "https://araujo19con.github.io/questaodiaria/camaras-municipais/go/",
-   "url": "https://araujo19con.github.io/questaodiaria/camaras-municipais/go/",
-   "title": "Concursos de Câmara Municipal em Goiás: legislação",
-   "summary": "Concursos de Câmara Municipal em Goiás: Cristalina, Pires do Rio, Vila Boa, Santa Helena de Goiás, Campo Limpo de Goiás. Regimento Interno e Lei Orgânica em resumos e questões inéditas no estilo da banca.",
-   "date_published": "2026-12-08T12:00:00Z",
-   "date_modified": "2026-12-10T12:00:00Z",
-   "image": "https://araujo19con.github.io/questaodiaria/img/logo.png"
-  },
-  {
-   "id": "https://araujo19con.github.io/questaodiaria/camaras-municipais/",
-   "url": "https://araujo19con.github.io/questaodiaria/camaras-municipais/",
-   "title": "Concursos de Câmara Municipal: legislação e questões",
-   "summary": "Concursos de Câmara Municipal: Regimento Interno, Lei Orgânica e Estatuto em resumos e questões inéditas no estilo da banca. Veja por cidade, banca e data da prova.",
-   "date_published": "2026-12-08T12:00:00Z",
-   "date_modified": "2026-12-10T12:00:00Z",
-   "image": "https://araujo19con.github.io/questaodiaria/img/logo.png"
-  },
-  {
-   "id": "https://araujo19con.github.io/questaodiaria/camara-vila-boa/data-da-prova/",
-   "url": "https://araujo19con.github.io/questaodiaria/camara-vila-boa/data-da-prova/",
-   "title": "Prova da Câmara de Vila Boa: 17/01/2027, banca ITAME",
-   "summary": "Data, banca e legislação da prova da Câmara de Vila Boa (17/01/2027, ITAME). Veja o conteúdo grátis e o resumo do material.",
-   "date_published": "2026-12-08T12:00:00Z",
-   "date_modified": "2026-12-10T12:00:00Z",
-   "image": "https://araujo19con.github.io/questaodiaria/img/logo.png"
-  },
-  {
-   "id": "https://araujo19con.github.io/questaodiaria/camara-vila-boa/",
-   "url": "https://araujo19con.github.io/questaodiaria/camara-vila-boa/",
-   "title": "Câmara de Vila Boa 2027 (ITAME): Regimento, Lei Orgânica e Estatuto em questões",
-   "summary": "Concurso da Câmara de Vila Boa/GO 2027 (ITAME): o que cai em Legislação, divergências entre Regimento, Lei Orgânica e Estatuto e 5 questões grátis comentadas.",
-   "date_published": "2026-12-08T12:00:00Z",
-   "date_modified": "2026-12-10T12:00:00Z",
-   "image": "https://araujo19con.github.io/questaodiaria/img/capa-camara-vila-boa.jpg"
-  },
-  {
-   "id": "https://araujo19con.github.io/questaodiaria/bancas/selecon/",
-   "url": "https://araujo19con.github.io/questaodiaria/bancas/selecon/",
-   "title": "Provas da Selecon: legislação e questões por concurso",
-   "summary": "Materiais de legislação para provas da Selecon (Câmara de Cuiabá, GCM São Gonçalo): resumos, questões inéditas no estilo da banca e a data de cada prova.",
-   "date_published": "2026-12-08T12:00:00Z",
-   "date_modified": "2026-12-10T12:00:00Z",
-   "image": "https://araujo19con.github.io/questaodiaria/img/logo.png"
-  },
-  {
-   "id": "https://araujo19con.github.io/questaodiaria/bancas/itame/",
-   "url": "https://araujo19con.github.io/questaodiaria/bancas/itame/",
-   "title": "Provas da ITAME: legislação e questões por concurso",
-   "summary": "Materiais de legislação para provas da ITAME (Câmara de Vila Boa, Câmara de Santa Helena de Goiás, Campo Limpo de Goiás): resumos, questões inéditas no estilo da banca e a data de cada prova.",
-   "date_published": "2026-12-08T12:00:00Z",
-   "date_modified": "2026-12-10T12:00:00Z",
-   "image": "https://araujo19con.github.io/questaodiaria/img/logo.png"
-  },
-  {
-   "id": "https://araujo19con.github.io/questaodiaria/assembleias-legislativas/",
-   "url": "https://araujo19con.github.io/questaodiaria/assembleias-legislativas/",
-   "title": "Concursos de Assembleia Legislativa: legislação e questões",
-   "summary": "Concurso de Assembleia Legislativa: Regimento Interno, Constituição Estadual, ética no serviço público e LGPD em resumos e questões inéditas no estilo da banca.",
-   "date_published": "2026-12-08T12:00:00Z",
-   "date_modified": "2026-12-10T12:00:00Z",
-   "image": "https://araujo19con.github.io/questaodiaria/img/logo.png"
-  },
-  {
-   "id": "https://araujo19con.github.io/questaodiaria/alepa/resultado-e-posse/",
-   "url": "https://araujo19con.github.io/questaodiaria/alepa/resultado-e-posse/",
-   "title": "Resultado ALEPA: datas, nomeação e posse",
-   "summary": "Datas de resultado do concurso da ALEPA (Fundação Cetap) e regras de nomeação e posse previstas no edital.",
-   "date_published": "2026-12-08T12:00:00Z",
-   "date_modified": "2026-12-10T12:00:00Z",
-   "image": "https://araujo19con.github.io/questaodiaria/img/pins-auto/alepa-resultado-e-posse.jpg"
-  },
-  {
-   "id": "https://araujo19con.github.io/questaodiaria/alepa/inscricao-e-taxa/",
-   "url": "https://araujo19con.github.io/questaodiaria/alepa/inscricao-e-taxa/",
-   "title": "Inscrição ALEPA: taxa e prazo",
-   "summary": "Taxa de inscrição do concurso da ALEPA (Fundação Cetap): R$ 98,00. Prazos, pagamento e isenção, conforme o edital.",
-   "date_published": "2026-12-08T12:00:00Z",
-   "date_modified": "2026-12-10T12:00:00Z",
-   "image": "https://araujo19con.github.io/questaodiaria/img/pins-auto/alepa-inscricao-e-taxa.jpg"
   }
  ]
 }

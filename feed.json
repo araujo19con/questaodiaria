@@ -69,6 +69,69 @@
    "image": "https://araujo19con.github.io/questaodiaria/img/capa-new-york-notary-exam.png"
   },
   {
+   "id": "https://araujo19con.github.io/questaodiaria/trt8/local-e-horario-da-prova/",
+   "url": "https://araujo19con.github.io/questaodiaria/trt8/local-e-horario-da-prova/",
+   "title": "Local e horário da prova do TRT-8 (17/01/2027)",
+   "summary": "Data, turnos, cidades e edital de convocação do concurso do TRT-8 (FCC), com prova em 17/01/2027 em Belém, Marabá, Santarém e Macapá.",
+   "date_published": "2026-12-10T12:00:00Z",
+   "date_modified": "2026-12-10T12:00:00Z",
+   "image": "https://araujo19con.github.io/questaodiaria/img/logo.png"
+  },
+  {
+   "id": "https://araujo19con.github.io/questaodiaria/trt8/inscricao-e-taxa/",
+   "url": "https://araujo19con.github.io/questaodiaria/trt8/inscricao-e-taxa/",
+   "title": "Inscrição TRT-8: taxa de R$ 110 e R$ 90 e prazos",
+   "summary": "Taxas de R$ 110 (Analista) e R$ 90 (Técnico), prazos de inscrição e editais já publicados do concurso do TRT da 8ª Região, banca FCC.",
+   "date_published": "2026-12-10T12:00:00Z",
+   "date_modified": "2026-12-10T12:00:00Z",
+   "image": "https://araujo19con.github.io/questaodiaria/img/logo.png"
+  },
+  {
+   "id": "https://araujo19con.github.io/questaodiaria/trt8/gabarito-e-resultado/",
+   "url": "https://araujo19con.github.io/questaodiaria/trt8/gabarito-e-resultado/",
+   "title": "Gabarito e resultado do TRT-8: datas previstas",
+   "summary": "Datas previstas do gabarito preliminar (18/01/2027) e dos resultados do concurso do TRT-8, banca FCC. Cronograma sujeito a alteração.",
+   "date_published": "2026-12-10T12:00:00Z",
+   "date_modified": "2026-12-10T12:00:00Z",
+   "image": "https://araujo19con.github.io/questaodiaria/img/logo.png"
+  },
+  {
+   "id": "https://araujo19con.github.io/questaodiaria/trt8/estrutura-da-prova/",
+   "url": "https://araujo19con.github.io/questaodiaria/trt8/estrutura-da-prova/",
+   "title": "Prova do TRT-8: 60 questões, pesos e discursiva",
+   "summary": "Estrutura da prova do TRT-8 (FCC): 60 questões objetivas com pesos 1 e 2, nota mínima 6,00 e prova discursiva para Analista e Técnico.",
+   "date_published": "2026-12-10T12:00:00Z",
+   "date_modified": "2026-12-10T12:00:00Z",
+   "image": "https://araujo19con.github.io/questaodiaria/img/logo.png"
+  },
+  {
+   "id": "https://araujo19con.github.io/questaodiaria/tce-go/local-e-horario-da-prova/",
+   "url": "https://araujo19con.github.io/questaodiaria/tce-go/local-e-horario-da-prova/",
+   "title": "Local e horário da prova do TCE-GO (17/01/2027)",
+   "summary": "Data, cidade e quando sai o edital de convocação com o local da prova do concurso do TCE-GO (FCC), marcada para 17/01/2027 em Goiânia.",
+   "date_published": "2026-12-10T12:00:00Z",
+   "date_modified": "2026-12-10T12:00:00Z",
+   "image": "https://araujo19con.github.io/questaodiaria/img/logo.png"
+  },
+  {
+   "id": "https://araujo19con.github.io/questaodiaria/tce-go/inscricao-e-taxa/",
+   "url": "https://araujo19con.github.io/questaodiaria/tce-go/inscricao-e-taxa/",
+   "title": "Inscrição TCE-GO: taxa de R$ 100 e prazos",
+   "summary": "Taxa de R$ 100, prazos de inscrição e editais publicados do concurso do TCE-GO para Técnico de Controle Externo, banca FCC.",
+   "date_published": "2026-12-10T12:00:00Z",
+   "date_modified": "2026-12-10T12:00:00Z",
+   "image": "https://araujo19con.github.io/questaodiaria/img/logo.png"
+  },
+  {
+   "id": "https://araujo19con.github.io/questaodiaria/tce-go/estrutura-da-prova/",
+   "url": "https://araujo19con.github.io/questaodiaria/tce-go/estrutura-da-prova/",
+   "title": "Prova do TCE-GO: questões e legislação do tribunal",
+   "summary": "Estrutura da prova do TCE-GO (FCC), com 70 questões objetivas, e as normas citadas em Legislação Institucional: Lei 16.168/2007 e outras.",
+   "date_published": "2026-12-10T12:00:00Z",
+   "date_modified": "2026-12-10T12:00:00Z",
+   "image": "https://araujo19con.github.io/questaodiaria/img/logo.png"
+  },
+  {
    "id": "https://araujo19con.github.io/questaodiaria/reciclagem-vigilante/validade-do-documento-do-vigilante/",
    "url": "https://araujo19con.github.io/questaodiaria/reciclagem-vigilante/validade-do-documento-do-vigilante/",
    "title": "Validade do documento do vigilante: 2 anos (Decreto 13.012)",
@@ -481,69 +544,6 @@
    "date_published": "2026-12-10T12:00:00Z",
    "date_modified": "2026-12-10T12:00:00Z",
    "image": "https://araujo19con.github.io/questaodiaria/img/logo.png"
-  },
-  {
-   "id": "https://araujo19con.github.io/questaodiaria/pcpe-2027/inscricao-e-taxa-da-policia-civil-de-pernambuco/",
-   "url": "https://araujo19con.github.io/questaodiaria/pcpe-2027/inscricao-e-taxa-da-policia-civil-de-pernambuco/",
-   "title": "Inscrição e taxa da Polícia Civil de Pernambuco",
-   "summary": "Período de inscrição, valor da taxa e prazo de pagamento do concurso da Polícia Civil de Pernambuco para Agente, Escrivão e Delegado, conforme o edital.",
-   "date_published": "2026-12-10T12:00:00Z",
-   "date_modified": "2026-12-10T12:00:00Z",
-   "image": "https://araujo19con.github.io/questaodiaria/img/logo.png"
-  },
-  {
-   "id": "https://araujo19con.github.io/questaodiaria/pcpe-2027/gabarito-e-recurso-da-policia-civil-de-pernambuco/",
-   "url": "https://araujo19con.github.io/questaodiaria/pcpe-2027/gabarito-e-recurso-da-policia-civil-de-pernambuco/",
-   "title": "Gabarito e recurso da Polícia Civil de Pernambuco",
-   "summary": "Datas previstas de divulgação do gabarito preliminar, prazo de recurso e resultado final das provas objetivas da Polícia Civil de Pernambuco, por cargo.",
-   "date_published": "2026-12-10T12:00:00Z",
-   "date_modified": "2026-12-10T12:00:00Z",
-   "image": "https://araujo19con.github.io/questaodiaria/img/logo.png"
-  },
-  {
-   "id": "https://araujo19con.github.io/questaodiaria/pcpe-2027/conteudo-programatico-agente-e-escrivao-policia-civil-pe/",
-   "url": "https://araujo19con.github.io/questaodiaria/pcpe-2027/conteudo-programatico-agente-e-escrivao-policia-civil-pe/",
-   "title": "Conteúdo da prova de Agente e Escrivão da PC-PE",
-   "summary": "Matérias e leis estaduais cobradas na prova de Agente e Escrivão da Polícia Civil de Pernambuco, com o número de questões de cada bloco, segundo o edital.",
-   "date_published": "2026-12-10T12:00:00Z",
-   "date_modified": "2026-12-10T12:00:00Z",
-   "image": "https://araujo19con.github.io/questaodiaria/img/logo.png"
-  },
-  {
-   "id": "https://araujo19con.github.io/questaodiaria/pcpe-2027/",
-   "url": "https://araujo19con.github.io/questaodiaria/pcpe-2027/",
-   "title": "Concurso Polícia Civil de Pernambuco 2027: guia",
-   "summary": "Guia do concurso da Polícia Civil de Pernambuco 2027: vagas, taxa, datas da prova, requisitos, conteúdo e a Lei 6.425/1972, com fonte no edital.",
-   "date_published": "2026-12-10T12:00:00Z",
-   "date_modified": "2026-12-10T12:00:00Z",
-   "image": "https://araujo19con.github.io/questaodiaria/img/logo.png"
-  },
-  {
-   "id": "https://araujo19con.github.io/questaodiaria/militares-pe/simulados-finais/",
-   "url": "https://araujo19con.github.io/questaodiaria/militares-pe/simulados-finais/",
-   "title": "Simulados Finais Militares de PE (Instituto AOCP): R$ 14,90",
-   "summary": "Simulado de legislação para a prova da Militares de PE (Instituto AOCP), com formato, preço de R$ 14,90 e como se compara ao material completo.",
-   "date_published": "2026-12-10T12:00:00Z",
-   "date_modified": "2026-12-10T12:00:00Z",
-   "image": "https://araujo19con.github.io/questaodiaria/img/logo.png"
-  },
-  {
-   "id": "https://araujo19con.github.io/questaodiaria/legislacao-federal-concursos-municipais/simulados-finais/",
-   "url": "https://araujo19con.github.io/questaodiaria/legislacao-federal-concursos-municipais/simulados-finais/",
-   "title": "Simulado de legislação federal para concursos: R$ 14,90",
-   "summary": "Simulados Finais Legislação Federal Base: 50 itens Certo/Errado sobre Lei 14.133, 4.320, LRF, LAI, LGPD, 13.460 e 8.159, por R$ 14,90.",
-   "date_published": "2026-12-10T12:00:00Z",
-   "date_modified": "2026-12-10T12:00:00Z",
-   "image": "https://araujo19con.github.io/questaodiaria/img/pins-auto/legislacao-federal-concursos-municipais-simulados-finais.jpg"
-  },
-  {
-   "id": "https://araujo19con.github.io/questaodiaria/legislacao-federal-concursos-municipais/redacao-desatualizada-em-material-de-legislacao/",
-   "url": "https://araujo19con.github.io/questaodiaria/legislacao-federal-concursos-municipais/redacao-desatualizada-em-material-de-legislacao/",
-   "title": "Redação revogada que material de legislação ainda repete",
-   "summary": "Três trechos de legislação federal que material desatualizado ainda cobra errado: art. 37, XVI, b da CF, art. 25 da Lei 13.460/2017 e art. 22 da Lei 8.159/1991.",
-   "date_published": "2026-12-10T12:00:00Z",
-   "date_modified": "2026-12-10T12:00:00Z",
-   "image": "https://araujo19con.github.io/questaodiaria/img/capa-legislacao-federal-base.jpg"
   }
  ]
 }

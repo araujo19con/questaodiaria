@@ -478,14 +478,14 @@ Seções: Escolha o concurso | Provas por data | Páginas de apoio (resumos e ar
 
 ## Provas da Consulplan: legislação e questões por concurso
 URL: https://araujo19con.github.io/questaodiaria/bancas/consulplan/
-Atualizado em: 2026-12-08
+Atualizado em: 2026-12-10
 Materiais de legislação para provas da Consulplan (Câmara de Cristalina, Câmara de Unaí): resumos, questões inéditas no estilo da banca e a data de cada prova.
 
 Seções: Escolha o concurso | Provas por data | Páginas de apoio (resumos e artigos grátis) | Outros temas
 
 ## Provas da FCC: legislação e questões por concurso
 URL: https://araujo19con.github.io/questaodiaria/bancas/fcc/
-Atualizado em: 2026-12-08
+Atualizado em: 2026-12-10
 Materiais de legislação para provas da FCC (TCE-GO, TRT-8): resumos, questões inéditas no estilo da banca e a data de cada prova.
 
 Seções: Escolha o concurso | Provas por data | Páginas de apoio (resumos e artigos grátis) | Outros temas
@@ -1896,10 +1896,10 @@ R: Não. É um material independente, sem vínculo com o órgão ou com a banca,
 
 ## Legislação Câmara de Pires do Rio 2026: Regimento Interno e Lei Orgânica
 URL: https://araujo19con.github.io/questaodiaria/camara-pires-do-rio/
-Atualizado em: 2026-12-08
+Atualizado em: 2026-12-10
 Legislação da Câmara de Pires do Rio/GO 2026 (Instituto Verbena): Regimento Interno e Lei Orgânica. 5 questões grátis comentadas e amostra em PDF.
 
-Seções: Concurso Câmara de Pires do Rio: o que você precisa saber da legislação | O que o material cobre | O que diz o edital | Material: Legislação Câmara de Pires do Rio 2026 (Instituto Verbena) | 5 questões grátis do Regimento Interno e da Lei Orgânica de Pires do Rio | Amostra grátis em PDF | Quer treinar com simulados? | Perguntas frequentes | Outros materiais de legislação | Salve esta imagem no Pinterest
+Seções: Concurso Câmara de Pires do Rio: o que você precisa saber da legislação | O que o material cobre | O que diz o edital | Material: Legislação Câmara de Pires do Rio 2026 (Instituto Verbena) | 5 questões grátis do Regimento Interno e da Lei Orgânica de Pires do Rio | Amostra grátis em PDF | Quer treinar com simulados? | Perguntas frequentes | Outros materiais de legislação | Salve esta imagem no Pinterest | Situações de busca deste concurso
 P: Serve para o meu cargo?
 R: Serve para os cargos que têm a Lei Orgânica e o Regimento Interno no conteúdo: os de nível médio/técnico e superior. Confira no edital os itens do seu cargo.
 P: As questões são de provas anteriores?
@@ -1937,6 +1937,49 @@ R: Regimento Interno (Res. 5/2024) e Lei Orgânica: resumos e questões inédita
 P: Este material é oficial?
 R: Não. É um material independente, sem vínculo com o órgão ou com a banca, e não garante aprovação.
 
+## Como é a prova da Câmara de Pires do Rio: quantas questões e qual a nota mínima?
+URL: https://araujo19con.github.io/questaodiaria/camara-pires-do-rio/estrutura-da-prova/
+Atualizado em: 2026-12-10
+Estrutura da prova da Câmara de Pires do Rio (Verbena/UFG): questões e pesos por cargo, nota mínima de 50 pontos, discursiva e títulos.
+
+Seções: Por nível de escolaridade | Outras fases dos Analistas | Perguntas frequentes | Veja também
+P: Como é a prova da Câmara de Pires do Rio: quantas questões e qual a nota mínima?
+R: A prova objetiva vale 100 pontos, tem 4 alternativas por questão e exige 50 pontos. Assistente Administrativo e de Controle Interno têm 40 questões, com 25 de Conhecimentos Específicos. Analistas têm 50 questões, com 30 Específicas, mais discursiva e títulos.
+P: Qual a nota mínima da prova objetiva?
+R: 50 pontos, em um total de 100.
+P: Quem faz prova discursiva?
+R: Só os Analistas, com uma questão de 100 pontos.
+P: Quantas alternativas tem cada questão?
+R: Quatro, com uma correta.
+
+## Quando sai o gabarito da Câmara de Pires do Rio e como recorrer?
+URL: https://araujo19con.github.io/questaodiaria/camara-pires-do-rio/gabarito-e-recurso/
+Atualizado em: 2026-12-10
+Gabarito preliminar em 18/01/2027, final em 01/02/2027 e regras de recurso do concurso da Câmara de Pires do Rio (Verbena/UFG).
+
+Seções: Datas previstas | Regras do recurso | Perguntas frequentes | Veja também
+P: Quando sai o gabarito da Câmara de Pires do Rio e como recorrer?
+R: O gabarito preliminar da prova objetiva está previsto para 18/01/2027 e o final para 01/02/2027. O recurso é feito pelo formulário no Portal do Candidato, em 48 horas (72 horas contra o edital), sem contar dias não úteis.
+P: Quando sai o gabarito preliminar?
+R: Previsto para 18/01/2027, um dia depois da prova.
+P: Qual o prazo do recurso?
+R: 48 horas, sem contar dias não úteis; 72 horas para recurso contra o edital.
+
+## Quanto custa e até quando foi a inscrição do concurso da Câmara de Pires do Rio?
+URL: https://araujo19con.github.io/questaodiaria/camara-pires-do-rio/inscricao-e-taxa/
+Atualizado em: 2026-12-10
+Taxas de R$ 115, R$ 130 e R$ 145, prazos de inscrição e cargos do concurso da Câmara de Pires do Rio/GO, banca Instituto Verbena/UFG.
+
+Seções: Dados da inscrição | Perguntas frequentes | Veja também
+P: Quanto custa e até quando foi a inscrição do concurso da Câmara de Pires do Rio?
+R: A taxa é de R$ 115,00 (fundamental), R$ 130,00 (médio ou técnico) e R$ 145,00 (superior). As inscrições foram de 19/10/2026 a 18/11/2026, até as 17h, com boleto pago até 18/11/2026. A banca é o Instituto Verbena/UFG.
+P: Qual a banca do concurso da Câmara de Pires do Rio?
+R: O Instituto Verbena/UFG.
+P: As inscrições ainda estão abertas?
+R: Não. Terminaram em 18/11/2026.
+P: Quais os cargos do edital?
+R: Auxiliar de Serviços Gerais, Assistente Administrativo, Assistente de Controle Interno, Analista Legislativo, Analista de Comunicação Social e Analista de Sistemas.
+
 ## Lei Orgânica de Pires do Rio/GO: pontos que mais caem e divergências com o Regimento Interno
 URL: https://araujo19con.github.io/questaodiaria/camara-pires-do-rio/lei-organica-camara-pires-do-rio-pontos-e-divergencias/
 Atualizado em: 2026-11-13
@@ -1949,6 +1992,21 @@ P: Qual o quórum para abrir a sessão pela Lei Orgânica de Pires do Rio?
 R: Um terço dos membros (Lei Orgânica, art. 74). O Regimento exige a maioria absoluta (art. 88).
 P: Como se emenda a Lei Orgânica de Pires do Rio?
 R: Por proposta de um terço dos Vereadores, de 1% dos eleitores ou do Prefeito, em dois turnos com intervalo mínimo de dez dias e dois terços em ambos (art. 90).
+
+## Onde e a que horas é a prova da Câmara de Pires do Rio e quando sai o local?
+URL: https://araujo19con.github.io/questaodiaria/camara-pires-do-rio/local-e-horario-da-prova/
+Atualizado em: 2026-12-10
+Data, turnos por cargo e quando sai o local da prova da Câmara de Pires do Rio (Instituto Verbena/UFG), marcada para 17/01/2027.
+
+Seções: Dia, turnos e cidade | Perguntas frequentes | Veja também
+P: Onde e a que horas é a prova da Câmara de Pires do Rio e quando sai o local?
+R: A prova é em 17/01/2027, em Pires do Rio/GO, de manhã para Auxiliar de Serviços Gerais e Analistas e à tarde para Assistente Administrativo e de Controle Interno. O comunicado com local e horário sai em 12/01/2027, na página do concurso.
+P: Em que dia é a prova de Pires do Rio?
+R: Em 17/01/2027.
+P: Assistente Administrativo faz prova de manhã ou à tarde?
+R: À tarde.
+P: Quando saem o local e o horário?
+R: No comunicado de 12/01/2027, na página do concurso.
 
 ## Mesa Diretora da Câmara de Pires do Rio/GO no Regimento Interno: composição, eleição e destituição
 URL: https://araujo19con.github.io/questaodiaria/camara-pires-do-rio/mesa-diretora-camara-pires-do-rio/
@@ -2468,10 +2526,10 @@ Seções: Sanção e prazo do Prefeito (art. 256) | Veto (arts. 257 e 258, na re
 
 ## Legislação Câmara de Unaí 2026: Regimento Interno e Lei Orgânica
 URL: https://araujo19con.github.io/questaodiaria/camara-unai/
-Atualizado em: 2026-12-08
+Atualizado em: 2026-12-10
 Legislação da Câmara de Unaí/MG 2026 (Consulplan): Regimento Interno e Lei Orgânica. 5 questões grátis comentadas e amostra em PDF.
 
-Seções: Concurso Câmara de Unaí: o que você precisa saber da legislação | O que o material cobre | O que diz o edital | Material: Legislação Câmara de Unaí 2026 (Consulplan) | 5 questões grátis do Regimento Interno e da Lei Orgânica de Unaí | Amostra grátis em PDF | Quer treinar com simulados? | Perguntas frequentes | Outros materiais de legislação | Salve esta imagem no Pinterest
+Seções: Concurso Câmara de Unaí: o que você precisa saber da legislação | O que o material cobre | O que diz o edital | Material: Legislação Câmara de Unaí 2026 (Consulplan) | 5 questões grátis do Regimento Interno e da Lei Orgânica de Unaí | Amostra grátis em PDF | Quer treinar com simulados? | Perguntas frequentes | Outros materiais de legislação | Salve esta imagem no Pinterest | Situações de busca deste concurso
 P: Serve para o meu cargo?
 R: Serve para os três cargos do Edital nº 1/2026, que têm Legislação Municipal na prova objetiva. O material cobre a Lei Orgânica e o Regimento Interno; o Estatuto (LC nº 3-A/1991) não está incluído.
 P: As questões são de provas anteriores?
@@ -2502,6 +2560,64 @@ Atualizado em: 2026-10-27
 Quando e como a Mesa é eleita no Regimento Interno da Câmara de Unaí/MG: reunião, inscrição de chapas, quórum, abstenção, critérios de desempate, vacância e as mudanças que revogaram o voto secreto.
 
 Seções: Quando a Mesa é eleita (art. 8º) | Como se vota (art. 9º) | Desempate no segundo escrutínio (art. 9º, XI e § 1º) | Vaga na Mesa (art. 11) | Material completo: Legislação Câmara de Unaí 2026 | Mais conteúdo grátis da Câmara de Unaí
+
+## Como é a prova da Câmara de Unaí: quantas questões e quantas de legislação municipal?
+URL: https://araujo19con.github.io/questaodiaria/camara-unai/estrutura-da-prova/
+Atualizado em: 2026-12-10
+Estrutura da prova da Câmara de Unaí (Consulplan): 60 questões objetivas, 5 ou 6 de Legislação Municipal, e discursiva de 30 pontos.
+
+Seções: Prova objetiva (60 questões) | O resto da prova, por cargo | Prova discursiva | Perguntas frequentes | Veja também
+P: Como é a prova da Câmara de Unaí: quantas questões e quantas de legislação municipal?
+R: A prova objetiva tem 60 questões de múltipla escolha (A a E), vale 100 pontos e exige 50% para aprovação. Legislação Municipal tem 5 questões para Analista de Sistemas e Contador e 6 para Consultor Jurídico. Há ainda uma discursiva de 30 pontos.
+P: A prova de Unaí tem discursiva?
+R: Sim, uma questão de 10 a 30 linhas, valendo 30 pontos.
+P: Qual a nota mínima da objetiva?
+R: 50% dos 100 pontos.
+P: Qual a lei municipal citada no edital?
+R: A Lei Municipal nº 3.923/2026, na parte de conhecimentos histórico-geográficos municipais.
+
+## Quando sai o gabarito da Câmara de Unaí e qual o prazo do recurso?
+URL: https://araujo19con.github.io/questaodiaria/camara-unai/gabarito-e-recurso/
+Atualizado em: 2026-12-10
+Gabarito preliminar em 11/01/2027 e recurso de 3 dias úteis do concurso da Câmara de Unaí (Consulplan), conforme a regra do edital.
+
+Seções: Datas | Perguntas frequentes | Veja também
+P: Quando sai o gabarito da Câmara de Unaí e qual o prazo do recurso?
+R: O edital marca o gabarito preliminar da prova objetiva para as 16h da segunda-feira seguinte à prova, 11/01/2027. O recurso contra o gabarito tem 3 dias úteis, a contar do dia seguinte à divulgação, ou seja, de 12 a 14/01/2027.
+P: Quantos dias tem o recurso contra o gabarito?
+R: 3 dias úteis, a partir do dia seguinte à divulgação do gabarito.
+P: Quando sai o gabarito definitivo?
+R: O edital lido não informa.
+
+## Quanto custa e até quando é a inscrição do concurso da Câmara de Unaí?
+URL: https://araujo19con.github.io/questaodiaria/camara-unai/inscricao-e-taxa/
+Atualizado em: 2026-12-10
+Taxa de R$ 80, prazos de inscrição e cargos do concurso da Câmara Municipal de Unaí/MG, banca Consulplan, conforme o Edital nº 1/2026.
+
+Seções: Dados da inscrição | Perguntas frequentes | Veja também
+P: Quanto custa e até quando é a inscrição do concurso da Câmara de Unaí?
+R: A taxa é de R$ 80,00 para todos os cargos (item 3.1.1). As inscrições foram das 16h de 30/10/2026 às 16h de 01/12/2026, pela banca Consulplan. Os cargos são Analista de Atividades da Secretaria: Sistemas, Consultor Jurídico e Contador.
+P: Qual a banca do concurso da Câmara de Unaí?
+R: O Instituto Consulplan.
+P: As inscrições ainda estão abertas?
+R: Não. Terminaram às 16h de 01/12/2026.
+P: Quais são os cargos?
+R: Analista de Atividades da Secretaria nas áreas de Analista de Sistemas, Consultor Jurídico e Contador.
+
+## Quando sai o local da prova da Câmara de Unaí e como imprimir o cartão de confirmação?
+URL: https://araujo19con.github.io/questaodiaria/camara-unai/local-e-horario-da-prova/
+Atualizado em: 2026-12-10
+Data, turno, fechamento dos portões e quando sai o local e o cartão de confirmação da prova da Câmara de Unaí (Consulplan), em 10/01/2027.
+
+Seções: Prova e cartão | Como funciona | Perguntas frequentes | Veja também
+P: Quando sai o local da prova da Câmara de Unaí e como imprimir o cartão de confirmação?
+R: O local de prova e o cartão de confirmação (CCI) ficam disponíveis a partir de 04/01/2027 no site do Consulplan. A prova é em 10/01/2027, à tarde, em Unaí/MG, com portões fechando às 13h, e o cartão não é enviado pelo correio.
+P: A que horas fecham os portões da prova de Unaí?
+R: Às 13h do dia 10/01/2027, segundo o edital.
+P: O cartão de confirmação chega pelo correio?
+R: Não. O candidato imprime o CCI no site do Consulplan.
+P: Em que dia é a prova?
+R: Em 10/01/2027, domingo, à tarde.
 
 ## Quórum, votação e veto no Regimento Interno da Câmara de Unaí/MG (Consulplan)
 URL: https://araujo19con.github.io/questaodiaria/camara-unai/quorum-votacao-veto-camara-unai/
@@ -3410,10 +3526,10 @@ R: Não. É material independente, sem vínculo com o Detran ou a Senatran.
 
 ## GCM Angra dos Reis 2027: o que cai, questões grátis e material
 URL: https://araujo19con.github.io/questaodiaria/gcm-angra-dos-reis/
-Atualizado em: 2026-12-01
+Atualizado em: 2026-12-10
 Concurso da Guarda Civil Municipal de Angra dos Reis (IDIB, prova em 24/01/2027): disciplinas e pesos, as leis municipais 2.872/2012 e 412/1995 e 5 questões grátis comentadas.
 
-Seções: O que a prova cobra | As duas leis de Angra que caem | 5 questões grátis no estilo IDIB | Perguntas frequentes | Material completo: Legislação GCM Angra dos Reis 2027 | Mais conteúdo grátis da GCM Angra dos Reis
+Seções: O que a prova cobra | As duas leis de Angra que caem | 5 questões grátis no estilo IDIB | Perguntas frequentes | Material completo: Legislação GCM Angra dos Reis 2027 | Mais conteúdo grátis da GCM Angra dos Reis | O que mudou na segurança pública (EC 142/2026)
 P: Quando é a prova da Guarda Municipal de Angra dos Reis?
 R: A prova objetiva e a redação estão marcadas para 24/01/2027, à tarde, segundo o cronograma do Edital nº 01/2026 do IDIB. Os locais de prova saem em 15/01/2027.
 P: Quais leis municipais caem no concurso da GCM de Angra dos Reis?
@@ -3485,10 +3601,10 @@ R: Não. É um material independente, sem vínculo com o órgão ou com a banca,
 
 ## Legislação GCM Marabá 2027: leis municipais da Guarda e Estatuto Geral das Guardas
 URL: https://araujo19con.github.io/questaodiaria/gcm-maraba/
-Atualizado em: 2026-12-08
+Atualizado em: 2026-12-10
 Legislação Extravagante da Guarda Municipal de Marabá/PA (Fadesp, prova 24/01/2027): Lei 17.361/2009, Estatuto da Guarda (Lei 17.431/2010), Ouvidoria e Corregedoria (Lei 17.811/2017), Lei 18.165/2022 e Lei 13.022/2014. 10 questões grátis e amostra.
 
-Seções: O que vem no material | Concurso Guarda Municipal de Marabá: o peso da legislação | Leis da Guarda Municipal de Marabá e o Estatuto Geral das Guardas | Material: Legislação GCM Marabá 2027 (Fadesp) | Como funciona a compra | 10 questões grátis de legislação da GCM Marabá, comentadas | Amostra grátis em PDF | Quer treinar com simulados? | Conteúdo grátis de GCM Marabá | E o Português da prova? | Perguntas frequentes | Outros materiais de legislação | Salve esta imagem no Pinterest
+Seções: O que vem no material | Concurso Guarda Municipal de Marabá: o peso da legislação | Leis da Guarda Municipal de Marabá e o Estatuto Geral das Guardas | Material: Legislação GCM Marabá 2027 (Fadesp) | Como funciona a compra | 10 questões grátis de legislação da GCM Marabá, comentadas | Amostra grátis em PDF | Quer treinar com simulados? | Conteúdo grátis de GCM Marabá | E o Português da prova? | Perguntas frequentes | Outros materiais de legislação | Salve esta imagem no Pinterest | O que mudou na segurança pública (EC 142/2026)
 P: O material cobre as leis penais do edital?
 R: Não. Ele cobre as leis municipais da Guarda (17.361, 17.384, 17.431, 17.811, 18.163 e 18.165) e a Lei 13.022/2014. Lei de Drogas, ECA, Estatuto do Desarmamento, Maria da Penha, Abuso de Autoridade e Lei 13.675/2018 não estão incluídos.
 P: As questões são de provas anteriores?
@@ -3637,10 +3753,10 @@ R: Não. É um material independente, sem vínculo com o órgão ou com a banca,
 
 ## Legislação específica GCM Salvador 2027: questões comentadas (FGV)
 URL: https://araujo19con.github.io/questaodiaria/gcm-salvador/
-Atualizado em: 2026-12-08
+Atualizado em: 2026-12-10
 Legislação específica GCM Salvador 2027 (FGV): 10 questões grátis comentadas da Lei 9.640/2022, LC 1/1991, Regime Disciplinar e Regimento da GCM. Amostra grátis em PDF.
 
-Seções: O que vem no material | Concurso GCM Salvador 2027: a legislação específica na prova | Lei 9.640 Salvador e as outras normas que caem | O que diz o edital | Revisão em vídeo | Material: Legislação GCM Salvador 2027 (FGV) | Como funciona a compra | 10 questões grátis de legislação específica da GCM Salvador, comentadas | Amostra grátis em PDF | Plano de estudos até a prova | Quer treinar com simulados? | Conteúdo grátis de GCM Salvador | E o Português da prova? | Perguntas frequentes | Outros materiais de legislação | Salve esta imagem no Pinterest
+Seções: O que vem no material | Concurso GCM Salvador 2027: a legislação específica na prova | Lei 9.640 Salvador e as outras normas que caem | O que diz o edital | Revisão em vídeo | Material: Legislação GCM Salvador 2027 (FGV) | Como funciona a compra | 10 questões grátis de legislação específica da GCM Salvador, comentadas | Amostra grátis em PDF | Plano de estudos até a prova | Quer treinar com simulados? | Conteúdo grátis de GCM Salvador | E o Português da prova? | Perguntas frequentes | Outros materiais de legislação | Salve esta imagem no Pinterest | O que mudou na segurança pública (EC 142/202
 P: Cobre a Legislação Geral (leis federais)?
 R: Não. Cobre só o bloco municipal e específico do edital.
 P: As questões são de provas anteriores?
@@ -3690,6 +3806,51 @@ Resumo da Lei 13.022/2014 para concursos de Guarda Municipal: princípios, compe
 
 Seções: 1.1 Natureza e princípios (EG, arts. 1º a 3º) | 1.2 Competências (EG, arts. 4º e 5º) | 1.3 Criação, efetivo e carreira (EG, arts. 6º a 9º) | 1.4 Investidura e capacitação (EG, arts. 10 a 12) | 1.5 Controle (EG, arts. 13 e 14) | 1.6 Prerrogativas, vedações e disposições finais (EG, arts. 15 a 22) | Revisão em vídeo | Quer o resumo completo e as questões comentadas? | Mais conteúdo grátis de GCM Salvador
 
+## Como é a prova da GCM de Salvador: quantas questões e quais disciplinas?
+URL: https://araujo19con.github.io/questaodiaria/gcm-salvador/estrutura-da-prova/
+Atualizado em: 2026-12-10
+Estrutura da prova objetiva da Guarda Civil Municipal de Salvador (FGV): 70 questões, 28 básicas e 42 específicas, com 10 de Legislação.
+
+Seções: Distribuição das 70 questões (itens 9.2 e 9.4) | Perguntas frequentes | Veja também
+P: Como é a prova da GCM de Salvador: quantas questões e quais disciplinas?
+R: A prova objetiva da FGV tem 70 questões de múltipla escolha, com 5 alternativas: 28 de Conhecimentos Básicos e 42 de Conhecimentos Específicos, entre elas 10 de Legislação e 10 de Conhecimentos na Área de Atuação.
+P: A prova da GCM de Salvador é Certo ou Errado?
+R: Não. São 70 questões de múltipla escolha, com cinco alternativas e uma correta.
+P: Quantas questões de Legislação tem a prova?
+R: 10 questões, no Módulo II de Conhecimentos Específicos.
+P: O conteúdo de Legislação está nesta página?
+R: Não. Ele consta no Anexo I do edital da FGV, que ainda não foi lido aqui.
+
+## Como pedir recurso do gabarito da GCM de Salvador e em quanto tempo?
+URL: https://araujo19con.github.io/questaodiaria/gcm-salvador/gabarito-e-recurso/
+Atualizado em: 2026-12-10
+Prazo de 2 dias úteis e regras do recurso contra o gabarito da Guarda Civil Municipal de Salvador, banca FGV, conforme o item 15 do edital.
+
+Seções: Regras do recurso (item 15 do edital) | Perguntas frequentes | Veja também
+P: Como pedir recurso do gabarito da GCM de Salvador e em quanto tempo?
+R: O candidato tem 2 dias úteis, contados do dia seguinte à divulgação do gabarito preliminar, para recorrer pelos formulários da FGV em conhecimento.fgv.br/concursos/pmsguarda2026. A data do gabarito não consta no edital.
+P: Posso recorrer do gabarito definitivo?
+R: Não. O item 15.5 do edital diz que não cabe recurso contra o gabarito oficial definitivo.
+P: Posso mandar o recurso por e-mail?
+R: Não. Só vale o formulário da banca; e-mail, fax e Correios não são aceitos (item 15.3.8).
+P: Quando sai o gabarito da GCM de Salvador?
+R: O edital não informa a data. Ele sai em conhecimento.fgv.br/concursos/pmsguarda2026.
+
+## Quanto custa e até quando foi a inscrição do concurso da GCM de Salvador?
+URL: https://araujo19con.github.io/questaodiaria/gcm-salvador/inscricao-e-taxa/
+Atualizado em: 2026-12-10
+Taxa de R$ 98, prazos de inscrição e de pagamento do concurso da Guarda Civil Municipal de Salvador, banca FGV, conforme o Edital nº 02/2026.
+
+Seções: Dados da inscrição | Perguntas frequentes | Veja também
+P: Quanto custa e até quando foi a inscrição do concurso da GCM de Salvador?
+R: A taxa foi de R$ 98,00 para Guarda Civil Municipal 3ª Classe. As inscrições foram de 21/09/2026 a 30/10/2026, até as 16h, e o boleto podia ser pago até 06/11/2026. A banca é a FGV.
+P: Qual a banca do concurso da GCM de Salvador?
+R: A FGV. A página do concurso é conhecimento.fgv.br/concursos/pmsguarda2026.
+P: As inscrições ainda estão abertas?
+R: Não. Terminaram em 30/10/2026, e o prazo de pagamento do boleto foi até 06/11/2026.
+P: Qual o cargo do edital?
+R: Guarda Civil Municipal, GCM 3ª Classe, no Edital nº 02, de 17 de setembro de 2026.
+
 ## Lei nº 9.273/2017 de Salvador: Regime Disciplinar da GCM resumido (FGV 2027)
 URL: https://araujo19con.github.io/questaodiaria/gcm-salvador/lei-9273-2017-regime-disciplinar-gcm-salvador/
 Atualizado em: 2026-11-08
@@ -3718,6 +3879,21 @@ P: Qual a licença-prêmio do servidor de Salvador?
 R: Três meses a cada quinquênio de efetivo exercício (art. 133).
 P: Quantos dias de abono por casamento na LC 1/1991?
 R: Até 7 dias consecutivos (art. 135, II).
+
+## Onde e a que horas é a prova da GCM de Salvador?
+URL: https://araujo19con.github.io/questaodiaria/gcm-salvador/local-e-horario-da-prova/
+Atualizado em: 2026-12-10
+Data, horário, fechamento dos portões e onde consultar o local da prova da Guarda Civil Municipal de Salvador, banca FGV, segundo o edital.
+
+Seções: Dia e horário | Como saber o local | Perguntas frequentes | Veja também
+P: Onde e a que horas é a prova da GCM de Salvador?
+R: A prova objetiva é em 17/01/2027, das 8h às 12h30, em Salvador/BA, e os portões fecham às 7h30. Os locais são divulgados em conhecimento.fgv.br/concursos/pmsguarda2026; a data dessa divulgação não consta no edital.
+P: Em que dia é a prova da GCM de Salvador?
+R: Em 17/01/2027, de manhã, das 8h às 12h30.
+P: A que horas fecham os portões?
+R: Às 7h30, segundo o item 12.1.1 do edital.
+P: Onde vejo o local da minha prova?
+R: Na página do concurso no site da FGV, conhecimento.fgv.br/concursos/pmsguarda2026, quando a banca divulgar os locais.
 
 ## Pegadinhas FGV de legislação da GCM Salvador
 URL: https://araujo19con.github.io/questaodiaria/gcm-salvador/pegadinhas-fgv-gcm-salvador/
@@ -3793,10 +3969,10 @@ Seções: Quer o resumo completo e as questões comentadas? | Mais conteúdo gr�
 
 ## GCM Santana/AP 2027: o que cai, prova em 17/01 e material de legislação
 URL: https://araujo19con.github.io/questaodiaria/gcm-santana-ap/
-Atualizado em: 2026-12-08
+Atualizado em: 2026-12-10
 Concurso da Guarda Civil Municipal de Santana/AP (IDCAP, prova em 17/01/2027): vagas, as 10 questões de Legislação da GCM e o material com o Estatuto LC 81/2026.
 
-Seções: O que se sabe do concurso | O que entra em Legislação da GCM | Perguntas frequentes | Material completo: Legislação GCM Santana/AP 2027
+Seções: O que se sabe do concurso | O que entra em Legislação da GCM | Perguntas frequentes | Material completo: Legislação GCM Santana/AP 2027 | O que mudou na segurança pública (EC 142/2026)
 P: Quando é a prova da Guarda Civil Municipal de Santana/AP?
 R: A prova objetiva está marcada para 17/01/2027, à tarde, em Santana, segundo o cronograma noticiado do Edital nº 001/2026 do IDCAP. O local sai na convocação prevista para 06/01/2027. Confira sempre o edital oficial.
 P: Quantas vagas tem o concurso da GCM de Santana?
@@ -3840,10 +4016,10 @@ R: Não. É um material independente, sem vínculo com o órgão ou com a banca,
 
 ## Legislação GCM São Gonçalo: Estatuto da Guarda (Lei 1.625/2026) e questões estilo Selecon
 URL: https://araujo19con.github.io/questaodiaria/gcm-sao-goncalo/
-Atualizado em: 2026-12-08
+Atualizado em: 2026-12-10
 Legislação específica da GCM de São Gonçalo/RJ (Selecon): Estatuto da Guarda Municipal (Lei 1.625/2026), Lei 1.416/2022, Lei 13.022/2014 e Lei 13.675/2018. 10 questões grátis comentadas e amostra em PDF.
 
-Seções: O que vem no material | Concurso GCM São Gonçalo: a legislação específica na prova | Lei 1.625/2026 de São Gonçalo e as outras normas que caem | Material: Legislação GCM São Gonçalo 2026 (Selecon) | Como funciona a compra | 10 questões grátis de legislação específica da GCM de São Gonçalo, comentadas | Amostra grátis em PDF | Conteúdo grátis de GCM São Gonçalo | E o Português da prova? | Perguntas frequentes | Outros materiais de legislação | Salve esta imagem no Pinterest
+Seções: O que vem no material | Concurso GCM São Gonçalo: a legislação específica na prova | Lei 1.625/2026 de São Gonçalo e as outras normas que caem | Material: Legislação GCM São Gonçalo 2026 (Selecon) | Como funciona a compra | 10 questões grátis de legislação específica da GCM de São Gonçalo, comentadas | Amostra grátis em PDF | Conteúdo grátis de GCM São Gonçalo | E o Português da prova? | Perguntas frequentes | Outros materiais de legislação | Salve esta imagem no Pinterest | O que mudou na segurança pública (EC 142/2026)
 P: As questões são de provas anteriores?
 R: Não. São inéditas, no estilo da Selecon, e comentadas.
 P: O material usa o Estatuto novo da Guarda?
@@ -3937,12 +4113,157 @@ Resumo da Lei 13.675/2018 para a prova da GCM de São Gonçalo/RJ: princípios d
 
 Seções: 4.1 Disposições gerais e princípios (L75, arts. 1º a 6º) | 4.2 Composição do Susp (L75, art. 9º) | 5. TOP 20 DISPOSITIVOS | 6. FONTES | Quer o resumo completo e as questões comentadas? | Mais conteúdo grátis de GCM São Gonçalo
 
+## Guarda municipal e polícia municipal: o que cai depois da EC 142/2026?
+URL: https://araujo19con.github.io/questaodiaria/guarda-municipal/
+Atualizado em: 2026-12-10
+Resumo da Lei 13.022/2014 e da EC 142/2026 (polícia municipal), com 70 questões comentadas e 3 grátis. Material independente, redação conferida no Planalto.
+
+Seções: Os 4 módulos do material | O que mudou e o material antigo ainda não traz | 3 questões grátis comentadas | Perguntas frequentes | Material completo: Guarda Municipal e Polícia Municipal | Dúvidas sobre a guarda e a polícia municipal
+P: O que é o Estatuto Geral das Guardas Municipais?
+R: É a Lei nº 13.022, de 8 de agosto de 2014, com 23 artigos em 11 capítulos. Ela institui normas gerais para as guardas municipais e disciplina o § 8º do art. 144 da Constituição Federal.
+P: A EC 142/2026 acabou com a guarda municipal?
+R: Não. A guarda municipal continua prevista no § 8º do art. 144 e a Lei nº 13.022/2014 segue em vigor. A emenda incluiu as polícias municipais no inciso VII e nos §§ 8º-A e 8º-B.
+P: Este material tem data de validade ligada a uma prova?
+R: Não. É um módulo base, sem data de prova, que serve a qualquer concurso de guarda municipal cujo edital cobre a Lei 13.022/2014 e o art. 144.
+P: O que o material traz de diferente?
+R: Está escrito na redação do art. 144 depois da EC 142/2026, com os dispositivos conferidos no texto oficial do Planalto em 10/12/2026, e anota a ADI 5538 sobre o porte de arma (Lei 10.826/2003, art. 6º).
+
+## Qual é o efetivo máximo de uma guarda municipal?
+URL: https://araujo19con.github.io/questaodiaria/guarda-municipal/efetivo-maximo-da-guarda-municipal/
+Atualizado em: 2026-12-10
+Os tetos de efetivo do art. 7º da Lei nº 13.022/2014, por faixa de população do Município, e o que acontece quando a população do Município diminui.
+
+Seções: Se a população do Município diminuir | Guarda compartilhada | Perguntas frequentes | Veja também
+P: O teto do art. 7º é por cargo ou por pessoa?
+R: O texto fala em efetivo da guarda municipal, apurado em percentual da população do Município.
+P: Qual órgão dá a população de referência?
+R: O parágrafo único do art. 7º menciona censo ou estimativa oficial da Fundação Instituto Brasileiro de Geografia e Estatística (IBGE).
+P: Dois Municípios podem dividir uma guarda?
+R: Sim, se forem limítrofes e firmarem consórcio público, nos termos do art. 8º.
+
+## Guarda municipal pode andar armada?
+URL: https://araujo19con.github.io/questaodiaria/guarda-municipal/guarda-municipal-pode-andar-armada/
+Atualizado em: 2026-12-10
+O que dizem o art. 16 da Lei nº 13.022/2014 e o art. 6º do Estatuto do Desarmamento sobre o porte de arma da guarda municipal, e o efeito da ADI 5538.
+
+Seções: O critério de população que muitos materiais ainda repetem | O que continua sendo condição | Perguntas frequentes | Veja também
+P: Quando o porte do guarda municipal é suspenso?
+R: Pelo parágrafo único do art. 16 da Lei nº 13.022/2014: por restrição médica, por decisão judicial ou por justificativa da adoção da medida pelo respectivo dirigente.
+P: Guarda municipal armada precisa de corregedoria?
+R: Sim. O art. 13, I, da Lei nº 13.022/2014 exige corregedoria em todas as guardas que utilizam arma de fogo, além daquelas com efetivo superior a 50 servidores.
+P: Quem supervisiona as condições do porte?
+R: O § 3º do art. 6º da Lei nº 10.826/2003, na redação da Lei nº 10.884/2004, menciona a supervisão do Ministério da Justiça.
+
+## Guarda municipal pode prender em flagrante?
+URL: https://araujo19con.github.io/questaodiaria/guarda-municipal/guarda-municipal-pode-prender-em-flagrante/
+Atualizado em: 2026-12-10
+O que o art. 5º da Lei nº 13.022/2014 atribui à guarda municipal diante de flagrante delito e de ocorrência emergencial, e o que fica fora da competência.
+
+Seções: Flagrante delito (inciso XIV) | Ocorrência emergencial (inciso XIII) | Quando a polícia chega | E o trânsito? | Perguntas frequentes | Veja também
+P: Guarda municipal pode lavrar auto de prisão em flagrante?
+R: Não. O art. 5º, XIV, da Lei nº 13.022/2014 prevê o encaminhamento do autor ao delegado de polícia e a preservação do local do crime.
+P: Guarda municipal pode multar no trânsito?
+R: Só exerce as competências de trânsito que lhe forem conferidas nos termos do Código de Trânsito Brasileiro, ou de forma concorrente mediante convênio, conforme o art. 5º, VI.
+P: A guarda precisa sair do local quando a polícia chega?
+R: Não. O parágrafo único do art. 5º determina que ela preste todo o apoio à continuidade do atendimento.
+
+## Guarda municipal virou polícia municipal com a EC 142/2026?
+URL: https://araujo19con.github.io/questaodiaria/guarda-municipal/guarda-municipal-virou-policia-municipal/
+Atualizado em: 2026-12-10
+O que a Emenda Constitucional nº 142, de 3 de dezembro de 2026, mudou: a polícia municipal entrou no art. 144 e a guarda municipal continua no § 8º.
+
+Seções: Guarda municipal e polícia municipal não são a mesma coisa | Os quatro requisitos do § 8º-A, II | Quem entra na polícia municipal | Perguntas frequentes | Veja também
+P: A guarda municipal foi extinta pela EC 142/2026?
+R: Não. O § 8º do art. 144, que autoriza os Municípios a constituir guardas municipais, continua com a redação original e a Lei nº 13.022/2014 segue em vigor.
+P: Todo guarda municipal vira policial municipal?
+R: Não automaticamente. O art. 2º da EC nº 142/2026 prevê transformação dos cargos das carreiras das guardas municipais que já tiverem atendido ao § 8º-A, além do concurso público.
+P: Qual a data da Emenda Constitucional nº 142?
+R: É de 3 de dezembro de 2026.
+
+## O que é a Lei nº 13.022/2014, o Estatuto Geral das Guardas Municipais?
+URL: https://araujo19con.github.io/questaodiaria/guarda-municipal/lei-13022-2014-estatuto-geral-das-guardas-municipais/
+Atualizado em: 2026-12-10
+O que é a Lei nº 13.022/2014, o Estatuto Geral das Guardas Municipais: nome oficial, data, quantos artigos tem e o que cada capítulo trata.
+
+Seções: Os 11 capítulos | O que mudou em dezembro de 2026 | Perguntas frequentes | Veja também
+P: A Lei 13.022/2014 tem quantos artigos?
+R: Tem 23 artigos, do art. 1º ao art. 23, distribuídos em 11 capítulos.
+P: A Lei 13.022/2014 ainda está em vigor?
+R: Sim. Ela entrou em vigor na data da publicação, 11 de agosto de 2014, e não foi revogada pela Emenda Constitucional nº 142/2026.
+P: Qual prazo a lei deu às guardas já existentes?
+R: O art. 22 deu prazo de 2 anos para que as guardas existentes na data da publicação se adaptassem às disposições da lei.
+
+## Quais são os requisitos para ser guarda municipal?
+URL: https://araujo19con.github.io/questaodiaria/guarda-municipal/requisitos-para-ser-guarda-municipal/
+Atualizado em: 2026-12-10
+Os sete requisitos de investidura do art. 10 da Lei nº 13.022/2014: escolaridade, idade mínima, aptidão, idoneidade e o que cabe à lei municipal.
+
+Seções: O que a lei federal não exige | Depois da aprovação | Perguntas frequentes | Veja também
+P: Precisa ter 21 anos para ser guarda municipal?
+R: A lei federal exige idade mínima de 18 anos. Uma idade diferente só pode vir de lei municipal, com base no parágrafo único do art. 10.
+P: Guarda municipal precisa de ensino superior?
+R: Não pela Lei nº 13.022/2014, que exige nível médio completo no art. 10, IV.
+P: O que é a investigação social?
+R: É o meio pelo qual o art. 10, VII, manda comprovar a idoneidade moral, ao lado das certidões expedidas perante o Poder Judiciário estadual, federal e distrital.
+
 ## Concursos de Guarda Civil Municipal: legislação e questões
 URL: https://araujo19con.github.io/questaodiaria/guardas-municipais/
 Atualizado em: 2026-12-10
 Concurso de Guarda Civil Municipal: Estatuto Geral das Guardas (Lei 13.022/2014), plano de carreira e regime disciplinar em resumos e questões no estilo da banca.
 
 Seções: Escolha o concurso | Provas por data | Por banca | Páginas de apoio (resumos e artigos grátis) | Outros temas
+
+## A EC 142/2026 cai na prova de quem já tinha edital publicado?
+URL: https://araujo19con.github.io/questaodiaria/guardas-municipais/ec-142-cai-na-prova-edital-publicado/
+Atualizado em: 2026-12-10
+Editais da GCM de Salvador, São Gonçalo e Marabá e da PM de Alagoas e a regra sobre leis posteriores. Veja item por item antes de estudar.
+
+Seções: O que diz cada edital | Como estudar sem se confundir | Antes e depois em uma linha | Perguntas frequentes | Veja também
+P: A EC 142 vai cair na prova da Guarda de São Gonçalo?
+R: Pelo item 18.11 do edital, alterações posteriores à publicação do edital não são avaliadas, salvo retificação.
+P: E em concurso novo?
+R: Edital publicado depois de 3 de dezembro de 2026 já alcança a redação da emenda, salvo regra própria do edital.
+P: Onde confirmo?
+R: No item do edital que trata de legislação posterior e nos avisos de retificação da banca.
+
+## O que mudou na segurança pública com a EC 142/2026?
+URL: https://araujo19con.github.io/questaodiaria/guardas-municipais/o-que-mudou-na-seguranca-publica-ec-142/
+Atualizado em: 2026-12-10
+Quadro do antes e depois da EC 142/2026: art. 144, polícias municipais, PRF, SUSP na Constituição, competências e questões comentadas.
+
+Seções: Art. 144, ponto a ponto | Outros artigos alterados | Questões comentadas | Perguntas frequentes | Veja também
+P: Quando a EC 142 entrou em vigor?
+R: Na data da publicação, 3 de dezembro de 2026.
+P: A EC 142 mudou o art. 37 da Constituição?
+R: Não. A emenda não alterou o art. 37.
+P: A guarda municipal virou polícia municipal automaticamente?
+R: Não. A polícia municipal depende dos requisitos do § 8º-A, e a guarda municipal continua prevista no § 8º.
+
+## Quais são os órgãos de segurança pública do art. 144 da Constituição?
+URL: https://araujo19con.github.io/questaodiaria/guardas-municipais/orgaos-de-seguranca-publica-art-144/
+Atualizado em: 2026-12-10
+O rol do art. 144 depois da EC 142/2026: polícia ferroviária federal saiu e as polícias municipais entraram. Veja a lista e o antes e depois.
+
+Seções: O rol em vigor | E a guarda municipal? | A pegadinha do antes e depois | Perguntas frequentes | Veja também
+P: A polícia ferroviária federal ainda é órgão de segurança pública?
+R: Não. A EC 142/2026 revogou o inciso III do caput e o § 3º do art. 144.
+P: A guarda municipal entrou no rol do art. 144?
+R: Não no caput. O que entrou no inciso VII foi a polícia municipal. A guarda municipal continua no § 8º.
+P: As polícias penais fazem parte do art. 144?
+R: Sim, no inciso VI, desde a EC 104/2019.
+
+## A polícia ferroviária federal ainda existe?
+URL: https://araujo19con.github.io/questaodiaria/guardas-municipais/policia-ferroviaria-federal-ainda-existe/
+Atualizado em: 2026-12-10
+A EC 142/2026 revogou a polícia ferroviária federal do art. 144 e levou o patrulhamento de ferrovias para a polícia rodoviária federal.
+
+Seções: O que diz o § 2º agora | E quem era da segurança ferroviária? | Antes e depois | Perguntas frequentes | Veja também
+P: Qual emenda revogou a polícia ferroviária federal?
+R: A Emenda Constitucional nº 142, de 3 de dezembro de 2026 (art. 5º da emenda).
+P: Quem faz o policiamento das ferrovias federais?
+R: A polícia rodoviária federal, conforme o § 2º do art. 144 na redação da EC 142/2026.
+P: Quando a mudança entrou em vigor?
+R: Na data da publicação da emenda, em 3 de dezembro de 2026.
 
 ## Quais leis federais caem em concursos municipais e o que mudou?
 URL: https://araujo19con.github.io/questaodiaria/legislacao-federal-concursos-municipais/
@@ -6210,10 +6531,10 @@ Seções: Quem faz | Como o conteúdo é produzido | O que o material não é | 
 
 ## Legislação Institucional TCE-GO 2026: Lei Orgânica, Regimento, Plano de Cargos e Ética
 URL: https://araujo19con.github.io/questaodiaria/tce-go/
-Atualizado em: 2026-12-08
+Atualizado em: 2026-12-10
 Legislação Institucional do TCE-GO 2026 (FCC): Lei Orgânica, Regimento Interno, Plano de Cargos e Código de Ética. 10 questões grátis comentadas e amostra em PDF.
 
-Seções: O que vem no material | Concurso TCE-GO 2026: o bloco de Legislação Institucional | As normas do TCE-GO cobertas pelo material | O que diz o edital | Material: Legislação Institucional TCE-GO 2026 (FCC) | Como funciona a compra | 10 questões grátis da legislação institucional do TCE-GO, comentadas | Amostra grátis em PDF | Quer treinar com simulados? | Vai prestar outros concursos em Goiás? | Conteúdo grátis de TCE-GO | E o Português da prova? | Perguntas frequentes | Outros materiais de legislação | Salve esta imagem no Pinterest
+Seções: O que vem no material | Concurso TCE-GO 2026: o bloco de Legislação Institucional | As normas do TCE-GO cobertas pelo material | O que diz o edital | Material: Legislação Institucional TCE-GO 2026 (FCC) | Como funciona a compra | 10 questões grátis da legislação institucional do TCE-GO, comentadas | Amostra grátis em PDF | Quer treinar com simulados? | Vai prestar outros concursos em Goiás? | Conteúdo grátis de TCE-GO | E o Português da prova? | Perguntas frequentes | Outros materiais de legislação | Salve esta imagem no Pinterest | Situações de busca deste concurso
 P: Cobre todo o programa de Legislação Institucional?
 R: Não. Cobre a Lei Orgânica, o Regimento Interno, o Plano de Cargos e o Código de Ética. O Regime Jurídico dos Servidores (Lei estadual nº 20.756/2020) não está incluído, e as tabelas de vencimento dos anexos do Plano também não. Confira o edital.
 P: As questões são de provas anteriores?
@@ -6247,12 +6568,57 @@ R: Lei Orgânica, Regimento Interno, Plano de Cargos e Código de Ética do TCE-
 P: Este material é oficial?
 R: Não. É um material independente, sem vínculo com o órgão ou com a banca, e não garante aprovação.
 
+## Como é a prova do TCE-GO e quais leis do tribunal caem em Legislação Institucional?
+URL: https://araujo19con.github.io/questaodiaria/tce-go/estrutura-da-prova/
+Atualizado em: 2026-12-10
+Estrutura da prova do TCE-GO (FCC), com 70 questões objetivas, e as normas citadas em Legislação Institucional: Lei 16.168/2007 e outras.
+
+Seções: Prova objetiva do Técnico Administrativo (70 questões) | Normas citadas para a legislação do tribunal | Perguntas frequentes | Veja também
+P: Como é a prova do TCE-GO e quais leis do tribunal caem em Legislação Institucional?
+R: A prova objetiva tem 70 questões e a discursiva é no mesmo dia, em 17/01/2027, em Goiânia, com 4h30. Para Técnico Administrativo, Legislação Institucional vale 5 questões, entre elas a Lei Orgânica do TCE-GO (Lei 16.168/2007).
+P: Quantas questões tem a prova objetiva do TCE-GO?
+R: 70 questões de múltipla escolha, mais a prova discursiva no mesmo dia.
+P: Qual é a Lei Orgânica do TCE-GO?
+R: A Lei Estadual nº 16.168/2007, segundo o noticiário sobre o edital.
+P: Qual o regimento interno do TCE-GO?
+R: A Resolução nº 22/2008 e alterações, segundo o noticiário sobre o edital.
+
 ## Fiscalização no TCE-GO (Lei Orgânica): resumo
 URL: https://araujo19con.github.io/questaodiaria/tce-go/fiscalizacao-tce-go-lei-organica-resumo/
 Atualizado em: 2026-11-26
 Resumo da fiscalização na Lei Orgânica do TCE-GO (Lei estadual 16.168/2007, arts. 85 a 103) para a prova da FCC.
 
 Seções: 1.9 Fiscalização (arts. 85 a 103) | Quer o resumo completo e as questões comentadas? | Mais conteúdo grátis de TCE-GO
+
+## Quanto custou e até quando foi a inscrição do concurso do TCE-GO?
+URL: https://araujo19con.github.io/questaodiaria/tce-go/inscricao-e-taxa/
+Atualizado em: 2026-12-10
+Taxa de R$ 100, prazos de inscrição e editais publicados do concurso do TCE-GO para Técnico de Controle Externo, banca FCC.
+
+Seções: Dados da inscrição | Editais publicados até 04/12/2026 | Perguntas frequentes | Veja também
+P: Quanto custou e até quando foi a inscrição do concurso do TCE-GO?
+R: A taxa foi de R$ 100,00 para Técnico de Controle Externo. As inscrições foram de 05/10/2026 a 06/11/2026, com pagamento até 09/11/2026. A banca é a FCC e o vencimento inicial é de R$ 11.862,19.
+P: Qual a banca do concurso do TCE-GO?
+R: A Fundação Carlos Chagas (FCC), em concursosfcc.com.br.
+P: As inscrições ainda estão abertas?
+R: Não. Terminaram em 06/11/2026, com pagamento até 09/11/2026.
+P: Qual o cargo e o salário?
+R: Técnico de Controle Externo, de nível médio, com vencimento inicial de R$ 11.862,19.
+
+## Onde e quando é a prova do TCE-GO e quando sai o local?
+URL: https://araujo19con.github.io/questaodiaria/tce-go/local-e-horario-da-prova/
+Atualizado em: 2026-12-10
+Data, cidade e quando sai o edital de convocação com o local da prova do concurso do TCE-GO (FCC), marcada para 17/01/2027 em Goiânia.
+
+Seções: O que se sabe | Perguntas frequentes | Veja também
+P: Onde e quando é a prova do TCE-GO e quando sai o local?
+R: A prova é em 17/01/2027, em Goiânia. Na página da FCC, atualizada em 04/12/2026, ainda não havia edital de convocação para as provas, que o cronograma noticiado prevê para 11/12/2026.
+P: Em que dia é a prova do TCE-GO?
+R: Em 17/01/2027.
+P: Em que cidade é a prova?
+R: Em Goiânia, segundo o noticiário sobre o edital.
+P: A prova é de manhã ou à tarde?
+R: As fontes lidas não informam o turno.
 
 ## Sanções e medidas cautelares no TCE-GO (Lei Orgânica): resumo
 URL: https://araujo19con.github.io/questaodiaria/tce-go/sancoes-cautelares-tce-go-lei-organica-resumo/
@@ -6289,7 +6655,7 @@ R: Não. É um material independente, sem vínculo com o órgão ou com a banca,
 
 ## Concursos de Tribunal: legislação e questões comentadas
 URL: https://araujo19con.github.io/questaodiaria/tribunais/
-Atualizado em: 2026-12-08
+Atualizado em: 2026-12-10
 Concurso de Tribunal (TRT e outros): Regimento Interno, Código de Ética, resoluções do CNJ e do CSJT e direitos da pessoa com deficiência em resumos e questões.
 
 Seções: Escolha o concurso | Provas por data | Por banca | Páginas de apoio (resumos e artigos grátis) | Outros temas
@@ -6303,7 +6669,7 @@ Seções: Calendário das provas | Material de cada concurso
 
 ## Reta Final TRT-8 2027: questões do Regimento Interno do TRT-8 e de Direitos PcD
 URL: https://araujo19con.github.io/questaodiaria/trt8/
-Atualizado em: 2026-12-08
+Atualizado em: 2026-12-10
 Reta Final TRT-8 2027 (FCC): 10 questões grátis comentadas do Regimento Interno do TRT-8, Código de Ética, resoluções do CNJ/CSJT e Direitos PcD (LBI).
 
 Seções: O que vem no material | Concurso TRT-8 2027: legislação do tribunal e Direitos PcD | O que cai: Regimento Interno do TRT-8, resoluções e Direitos PcD | Revisão em vídeo | Material: Reta Final TRT-8 2027 (FCC): Direitos PcD + Legislação do TRT-8 | Como funciona a compra | 10 questões grátis do Regimento Interno do TRT-8, legislação e Direitos PcD | Amostra grátis em PDF | Plano de estudos até a prova | Vai fazer também o ALEPA (prova em 13/12/2026)? | Quer treinar com simulados? | Conteúdo grátis de TRT-8 | E o Português da prova? | Perguntas frequentes | Outros materiais de legislação | Salve 
@@ -6378,6 +6744,49 @@ P: Que legislação nosso material cobre para a TRT-8?
 R: Direitos das Pessoas com Deficiência (LBI) e legislação do TRT-8, para Técnico e Analista. Material independente: confira o edital para saber o conteúdo exato da sua prova.
 P: Este material é oficial?
 R: Não. É um material independente, sem vínculo com o órgão ou com a banca, e não garante aprovação.
+
+## Como é a prova do TRT-8: quantas questões e qual a nota mínima?
+URL: https://araujo19con.github.io/questaodiaria/trt8/estrutura-da-prova/
+Atualizado em: 2026-12-10
+Estrutura da prova do TRT-8 (FCC): 60 questões objetivas com pesos 1 e 2, nota mínima 6,00 e prova discursiva para Analista e Técnico.
+
+Seções: Prova objetiva | Prova discursiva | Perguntas frequentes | Veja também
+P: Como é a prova do TRT-8: quantas questões e qual a nota mínima?
+R: A prova objetiva tem 60 questões de múltipla escolha: 20 de Conhecimentos Gerais (peso 1) e 40 de Específicos (peso 2), em 4h30. A nota mínima é 6,00 na ampla concorrência. Há também prova discursiva.
+P: Quantas questões tem a prova do TRT-8?
+R: 60 questões objetivas: 20 de Conhecimentos Gerais e 40 de Específicos.
+P: Todos os cargos fazem prova discursiva?
+R: Sim, mas muda a forma: estudo de caso para Analista da Área Judiciária e Oficial de Justiça; redação para os demais.
+P: Quem faz teste físico?
+R: Só o Técnico Judiciário, Agente da Polícia Judicial, em Belém.
+
+## Quando sai o gabarito e o resultado do concurso do TRT-8?
+URL: https://araujo19con.github.io/questaodiaria/trt8/gabarito-e-resultado/
+Atualizado em: 2026-12-10
+Datas previstas do gabarito preliminar (18/01/2027) e dos resultados do concurso do TRT-8, banca FCC. Cronograma sujeito a alteração.
+
+Seções: Datas previstas (sujeitas a alteração) | Perguntas frequentes | Veja também
+P: Quando sai o gabarito e o resultado do concurso do TRT-8?
+R: O cronograma noticiado prevê gabarito preliminar em 18/01/2027 e resultado preliminar das provas em 09/03/2027. O prazo de recurso contra o gabarito não foi confirmado nas fontes lidas.
+P: Quando sai o gabarito do TRT-8?
+R: A previsão é 18/01/2027, um dia depois da prova.
+P: Quando sai o resultado final?
+R: Previsto para 11/06/2027, exceto Agente da Polícia Judicial, cujo resultado final está previsto para 15/07/2027.
+
+## Quanto custou e até quando foi a inscrição do concurso do TRT-8?
+URL: https://araujo19con.github.io/questaodiaria/trt8/inscricao-e-taxa/
+Atualizado em: 2026-12-10
+Taxas de R$ 110 (Analista) e R$ 90 (Técnico), prazos de inscrição e editais já publicados do concurso do TRT da 8ª Região, banca FCC.
+
+Seções: Dados da inscrição | Editais publicados até 10/12/2026 | Perguntas frequentes | Veja também
+P: Quanto custou e até quando foi a inscrição do concurso do TRT-8?
+R: A taxa foi de R$ 110,00 para Analista Judiciário e R$ 90,00 para Técnico Judiciário. As inscrições foram de 05/10/2026 a 05/11/2026, e o pagamento ia até 06/11/2026. A banca é a FCC.
+P: Qual a banca do concurso do TRT-8?
+R: A Fundação Carlos Chagas (FCC), em concursosfcc.com.br.
+P: As inscrições ainda estão abertas?
+R: Não. Terminaram em 05/11/2026, com pagamento até 06/11/2026.
+P: Qual o salário inicial?
+R: R$ 16.040,88 para Analista Judiciário e R$ 9.776,71 para Técnico Judiciário, segundo a FCC.
 
 ## LBI: acessibilidade (arts. 53 a 62-A)
 URL: https://araujo19con.github.io/questaodiaria/trt8/lbi-acessibilidade/
@@ -6455,6 +6864,21 @@ Atualizado em: 2026-11-26
 Resumo da Lei 7.853/1989: apoio às pessoas com deficiência, ação civil pública, atuação do Ministério Público e os crimes do art. 8º.
 
 Seções: Quer o resumo completo e as questões comentadas? | Mais conteúdo grátis de TRT-8
+
+## Onde e quando é a prova do TRT-8 e como consultar o local?
+URL: https://araujo19con.github.io/questaodiaria/trt8/local-e-horario-da-prova/
+Atualizado em: 2026-12-10
+Data, turnos, cidades e edital de convocação do concurso do TRT-8 (FCC), com prova em 17/01/2027 em Belém, Marabá, Santarém e Macapá.
+
+Seções: Dia, turno e cidades | Edital de convocação (nº 04/2026) | Perguntas frequentes | Veja também
+P: Onde e quando é a prova do TRT-8 e como consultar o local?
+R: As provas são em 17/01/2027, em Belém, Marabá, Santarém ou Macapá, com Analista pela manhã e Técnico à tarde. O Edital nº 04/2026, de convocação para as provas, saiu no DOU de 10/12/2026 e traz o local.
+P: Em que dia é a prova do TRT-8?
+R: Em 17/01/2027, domingo.
+P: A prova de Técnico é de manhã ou à tarde?
+R: À tarde. Analista faz a prova pela manhã.
+P: Em que cidades haverá prova?
+R: Belém, Marabá e Santarém, no Pará, e Macapá, no Amapá.
 
 ## Direitos da pessoa com deficiência: quadros de revisão (TRT-8)
 URL: https://araujo19con.github.io/questaodiaria/trt8/quadros-revisao-pessoa-com-deficiencia-trt8/

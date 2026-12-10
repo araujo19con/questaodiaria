@@ -6,6 +6,186 @@
  "feed_url": "https://araujo19con.github.io/questaodiaria/feed.json",
  "items": [
   {
+   "id": "https://araujo19con.github.io/questaodiaria/pmal-cbmal/local-e-horario-da-prova/",
+   "url": "https://araujo19con.github.io/questaodiaria/pmal-cbmal/local-e-horario-da-prova/",
+   "title": "Local e horário da prova da PMAL e do CBMAL",
+   "summary": "Cidades, turnos e como consultar o local da prova da PMAL (17/01/2027) e do CBMAL (24/01/2027), conforme os editais do Cebraspe.",
+   "date_published": "2026-12-10T12:00:00Z",
+   "date_modified": "2026-12-10T12:00:00Z",
+   "image": "https://araujo19con.github.io/questaodiaria/img/logo.png"
+  },
+  {
+   "id": "https://araujo19con.github.io/questaodiaria/pmal-cbmal/inscricao-e-taxa/",
+   "url": "https://araujo19con.github.io/questaodiaria/pmal-cbmal/inscricao-e-taxa/",
+   "title": "Inscrição PMAL e CBMAL: taxa de R$ 150 e prazos",
+   "summary": "Taxa, prazos de inscrição e de pagamento dos concursos da PMAL (530 vagas) e do CBMAL (172 vagas), banca Cebraspe, conforme os editais.",
+   "date_published": "2026-12-10T12:00:00Z",
+   "date_modified": "2026-12-10T12:00:00Z",
+   "image": "https://araujo19con.github.io/questaodiaria/img/logo.png"
+  },
+  {
+   "id": "https://araujo19con.github.io/questaodiaria/pmal-cbmal/gabarito-e-recurso/",
+   "url": "https://araujo19con.github.io/questaodiaria/pmal-cbmal/gabarito-e-recurso/",
+   "title": "Gabarito e recurso PMAL e CBMAL: datas e regras",
+   "summary": "Datas previstas do gabarito preliminar e do recurso da PMAL (prova em 17/01/2027) e do CBMAL (24/01/2027), com as regras de recurso do edital.",
+   "date_published": "2026-12-10T12:00:00Z",
+   "date_modified": "2026-12-10T12:00:00Z",
+   "image": "https://araujo19con.github.io/questaodiaria/img/logo.png"
+  },
+  {
+   "id": "https://araujo19con.github.io/questaodiaria/pmal-cbmal/conteudo-programatico/",
+   "url": "https://araujo19con.github.io/questaodiaria/pmal-cbmal/conteudo-programatico/",
+   "title": "O que cai na prova da PMAL: conteúdo programático",
+   "summary": "Conteúdo programático da PMAL (Cebraspe): estrutura da prova de Certo ou Errado e as 18 leis de Legislação do Soldado, conforme o edital.",
+   "date_published": "2026-12-10T12:00:00Z",
+   "date_modified": "2026-12-10T12:00:00Z",
+   "image": "https://araujo19con.github.io/questaodiaria/img/logo.png"
+  },
+  {
+   "id": "https://araujo19con.github.io/questaodiaria/militares-pe/simulados-finais/",
+   "url": "https://araujo19con.github.io/questaodiaria/militares-pe/simulados-finais/",
+   "title": "Simulados Finais Militares de PE (Instituto AOCP): R$ 14,90",
+   "summary": "Simulado de legislação para a prova da Militares de PE (Instituto AOCP), com formato, preço de R$ 14,90 e como se compara ao material completo.",
+   "date_published": "2026-12-10T12:00:00Z",
+   "date_modified": "2026-12-10T12:00:00Z",
+   "image": "https://araujo19con.github.io/questaodiaria/img/logo.png"
+  },
+  {
+   "id": "https://araujo19con.github.io/questaodiaria/legislacao-federal-concursos-municipais/redacao-desatualizada-em-material-de-legislacao/",
+   "url": "https://araujo19con.github.io/questaodiaria/legislacao-federal-concursos-municipais/redacao-desatualizada-em-material-de-legislacao/",
+   "title": "Redação revogada que material de legislação ainda repete",
+   "summary": "Três trechos de legislação federal que material desatualizado ainda cobra errado: art. 37, XVI, b da CF, art. 25 da Lei 13.460/2017 e art. 22 da Lei 8.159/1991.",
+   "date_published": "2026-12-10T12:00:00Z",
+   "date_modified": "2026-12-10T12:00:00Z",
+   "image": "https://araujo19con.github.io/questaodiaria/img/capa-legislacao-federal-base.jpg"
+  },
+  {
+   "id": "https://araujo19con.github.io/questaodiaria/legislacao-federal-concursos-municipais/limite-despesa-pessoal-camara-municipal-lrf/",
+   "url": "https://araujo19con.github.io/questaodiaria/legislacao-federal-concursos-municipais/limite-despesa-pessoal-camara-municipal-lrf/",
+   "title": "Limite de gasto com pessoal da Câmara Municipal: 6% da RCL",
+   "summary": "Qual o limite de despesa com pessoal do Legislativo municipal pela LRF: 60% da RCL no Município, 6% para a Câmara, 54% para o Executivo e limite prudencial.",
+   "date_published": "2026-12-10T12:00:00Z",
+   "date_modified": "2026-12-10T12:00:00Z",
+   "image": "https://araujo19con.github.io/questaodiaria/img/capa-legislacao-federal-base.jpg"
+  },
+  {
+   "id": "https://araujo19con.github.io/questaodiaria/legislacao-federal-concursos-municipais/lei-complementar-101-2000-lei-de-responsabilidade-fiscal/",
+   "url": "https://araujo19con.github.io/questaodiaria/legislacao-federal-concursos-municipais/lei-complementar-101-2000-lei-de-responsabilidade-fiscal/",
+   "title": "Lei de Responsabilidade Fiscal (LC 101/2000): o que cai",
+   "summary": "Lei de Responsabilidade Fiscal (LC 101/2000) para concursos municipais: limites de pessoal, limite prudencial, fim de mandato, relatórios e transparência.",
+   "date_published": "2026-12-10T12:00:00Z",
+   "date_modified": "2026-12-10T12:00:00Z",
+   "image": "https://araujo19con.github.io/questaodiaria/img/capa-legislacao-federal-base.jpg"
+  },
+  {
+   "id": "https://araujo19con.github.io/questaodiaria/legislacao-federal-concursos-municipais/lei-8159-1991-politica-nacional-de-arquivos/",
+   "url": "https://araujo19con.github.io/questaodiaria/legislacao-federal-concursos-municipais/lei-8159-1991-politica-nacional-de-arquivos/",
+   "title": "Lei 8.159/1991 (Política Nacional de Arquivos): o que cai",
+   "summary": "Lei 8.159/1991 para concursos municipais: gestão documental, arquivos correntes, intermediários e permanentes, eliminação, CONARQ e o art. 22 revogado.",
+   "date_published": "2026-12-10T12:00:00Z",
+   "date_modified": "2026-12-10T12:00:00Z",
+   "image": "https://araujo19con.github.io/questaodiaria/img/pins-auto/legislacao-federal-concursos-municipais-lei-8159-1991-politica-nacional-de-arquivos.jpg"
+  },
+  {
+   "id": "https://araujo19con.github.io/questaodiaria/legislacao-federal-concursos-municipais/lei-4320-1964-normas-gerais-de-direito-financeiro/",
+   "url": "https://araujo19con.github.io/questaodiaria/legislacao-federal-concursos-municipais/lei-4320-1964-normas-gerais-de-direito-financeiro/",
+   "title": "Lei 4.320/1964 (Direito Financeiro): o que cai em concursos",
+   "summary": "Lei 4.320/1964 para concursos municipais: princípios orçamentários, receitas e despesas, exercício financeiro, empenho, liquidação e pagamento.",
+   "date_published": "2026-12-10T12:00:00Z",
+   "date_modified": "2026-12-10T12:00:00Z",
+   "image": "https://araujo19con.github.io/questaodiaria/img/pins-auto/legislacao-federal-concursos-municipais-lei-4320-1964-normas-gerais-de-direito-financeiro.jpg"
+  },
+  {
+   "id": "https://araujo19con.github.io/questaodiaria/legislacao-federal-concursos-municipais/lei-14133-2021-licitacoes-e-contratos/",
+   "url": "https://araujo19con.github.io/questaodiaria/legislacao-federal-concursos-municipais/lei-14133-2021-licitacoes-e-contratos/",
+   "title": "Lei 14.133/2021 (Licitações e Contratos): o que cai",
+   "summary": "Lei 14.133/2021 para concursos municipais: princípios, fases, modalidades, dispensa por valor, aditivos de 25%, sanções e as três linhas de defesa.",
+   "date_published": "2026-12-10T12:00:00Z",
+   "date_modified": "2026-12-10T12:00:00Z",
+   "image": "https://araujo19con.github.io/questaodiaria/img/pins-auto/legislacao-federal-concursos-municipais-lei-14133-2021-licitacoes-e-contratos.jpg"
+  },
+  {
+   "id": "https://araujo19con.github.io/questaodiaria/legislacao-federal-concursos-municipais/lei-13709-2018-lgpd-no-servico-publico/",
+   "url": "https://araujo19con.github.io/questaodiaria/legislacao-federal-concursos-municipais/lei-13709-2018-lgpd-no-servico-publico/",
+   "title": "LGPD (Lei 13.709/2018) no serviço público: o que cai",
+   "summary": "LGPD (Lei 13.709/2018) para concursos municipais: princípios, dado pessoal e sensível, controlador, operador, encarregado, direitos do titular e Poder Público.",
+   "date_published": "2026-12-10T12:00:00Z",
+   "date_modified": "2026-12-10T12:00:00Z",
+   "image": "https://araujo19con.github.io/questaodiaria/img/pins-auto/legislacao-federal-concursos-municipais-lei-13709-2018-lgpd-no-servico-publico.jpg"
+  },
+  {
+   "id": "https://araujo19con.github.io/questaodiaria/legislacao-federal-concursos-municipais/lei-13460-2017-defesa-do-usuario-de-servicos-publicos/",
+   "url": "https://araujo19con.github.io/questaodiaria/legislacao-federal-concursos-municipais/lei-13460-2017-defesa-do-usuario-de-servicos-publicos/",
+   "title": "Lei 13.460/2017 (Defesa do Usuário): o que cai e prazos",
+   "summary": "Lei 13.460/2017 para concursos municipais: manifestações, ouvidoria, 30 dias, Conselho de Usuários e os prazos de vigência de 360, 540 e 720 dias.",
+   "date_published": "2026-12-10T12:00:00Z",
+   "date_modified": "2026-12-10T12:00:00Z",
+   "image": "https://araujo19con.github.io/questaodiaria/img/pins-auto/legislacao-federal-concursos-municipais-lei-13460-2017-defesa-do-usuario-de-servicos-publicos.jpg"
+  },
+  {
+   "id": "https://araujo19con.github.io/questaodiaria/legislacao-federal-concursos-municipais/lei-12527-2011-lei-de-acesso-a-informacao/",
+   "url": "https://araujo19con.github.io/questaodiaria/legislacao-federal-concursos-municipais/lei-12527-2011-lei-de-acesso-a-informacao/",
+   "title": "Lei de Acesso à Informação (Lei 12.527/2011): o que cai",
+   "summary": "Lei de Acesso à Informação (Lei 12.527/2011) para concursos municipais: transparência ativa, prazos de 20 e 10 dias, graus de sigilo e dados pessoais.",
+   "date_published": "2026-12-10T12:00:00Z",
+   "date_modified": "2026-12-10T12:00:00Z",
+   "image": "https://araujo19con.github.io/questaodiaria/img/pins-auto/legislacao-federal-concursos-municipais-lei-12527-2011-lei-de-acesso-a-informacao.jpg"
+  },
+  {
+   "id": "https://araujo19con.github.io/questaodiaria/legislacao-federal-concursos-municipais/legislacao-do-cargo-federal-ou-municipal/",
+   "url": "https://araujo19con.github.io/questaodiaria/legislacao-federal-concursos-municipais/legislacao-do-cargo-federal-ou-municipal/",
+   "title": "Legislação do concurso: federal ou municipal? Como saber",
+   "summary": "Como saber se a legislação do seu cargo é federal ou municipal: onde ler no edital e três exemplos reais de câmaras (Osasco, Paranaguá e Vila Boa).",
+   "date_published": "2026-12-10T12:00:00Z",
+   "date_modified": "2026-12-10T12:00:00Z",
+   "image": "https://araujo19con.github.io/questaodiaria/img/pins-auto/legislacao-federal-concursos-municipais-legislacao-do-cargo-federal-ou-municipal.jpg"
+  },
+  {
+   "id": "https://araujo19con.github.io/questaodiaria/legislacao-federal-concursos-municipais/constituicao-federal-art-37-administracao-publica/",
+   "url": "https://araujo19con.github.io/questaodiaria/legislacao-federal-concursos-municipais/constituicao-federal-art-37-administracao-publica/",
+   "title": "Art. 37 da Constituição Federal: o que cai em concursos",
+   "summary": "Art. 37 da Constituição Federal para concursos de câmaras e prefeituras: princípios, concurso, acumulação, teto e improbidade, com o inciso de cada regra.",
+   "date_published": "2026-12-10T12:00:00Z",
+   "date_modified": "2026-12-10T12:00:00Z",
+   "image": "https://araujo19con.github.io/questaodiaria/img/pins-auto/legislacao-federal-concursos-municipais-constituicao-federal-art-37-administracao-publica.jpg"
+  },
+  {
+   "id": "https://araujo19con.github.io/questaodiaria/legislacao-federal-concursos-municipais/acumulacao-de-cargos-professor-ec-138-2025/",
+   "url": "https://araujo19con.github.io/questaodiaria/legislacao-federal-concursos-municipais/acumulacao-de-cargos-professor-ec-138-2025/",
+   "title": "Professor pode acumular com outro cargo? EC 138/2025",
+   "summary": "Acumulação de cargos públicos depois da EC 138/2025: dois cargos de professor, professor com outro de qualquer natureza e dois de saúde, com o art. 37, XVI.",
+   "date_published": "2026-12-10T12:00:00Z",
+   "date_modified": "2026-12-10T12:00:00Z",
+   "image": "https://araujo19con.github.io/questaodiaria/img/pins-auto/legislacao-federal-concursos-municipais-acumulacao-de-cargos-professor-ec-138-2025.jpg"
+  },
+  {
+   "id": "https://araujo19con.github.io/questaodiaria/gcm-sao-goncalo/simulados-finais/",
+   "url": "https://araujo19con.github.io/questaodiaria/gcm-sao-goncalo/simulados-finais/",
+   "title": "Simulados Finais GCM São Gonçalo (Selecon): R$ 14,90",
+   "summary": "Simulado de legislação para a prova da GCM São Gonçalo (Selecon), com formato, preço de R$ 14,90 e como se compara ao material completo.",
+   "date_published": "2026-12-10T12:00:00Z",
+   "date_modified": "2026-12-10T12:00:00Z",
+   "image": "https://araujo19con.github.io/questaodiaria/img/pins-auto/gcm-sao-goncalo-simulados-finais.jpg"
+  },
+  {
+   "id": "https://araujo19con.github.io/questaodiaria/gcm-santana-ap/simulados-finais/",
+   "url": "https://araujo19con.github.io/questaodiaria/gcm-santana-ap/simulados-finais/",
+   "title": "Simulados Finais GCM Santana/AP (IDCAP): R$ 14,90",
+   "summary": "Simulado de legislação para a prova da GCM Santana/AP (IDCAP), com formato, preço de R$ 14,90 e como se compara ao material completo.",
+   "date_published": "2026-12-10T12:00:00Z",
+   "date_modified": "2026-12-10T12:00:00Z",
+   "image": "https://araujo19con.github.io/questaodiaria/img/pins-auto/gcm-santana-ap-simulados-finais.jpg"
+  },
+  {
+   "id": "https://araujo19con.github.io/questaodiaria/gcm-angra-dos-reis/simulados-finais/",
+   "url": "https://araujo19con.github.io/questaodiaria/gcm-angra-dos-reis/simulados-finais/",
+   "title": "Simulados Finais GCM Angra dos Reis (IDIB): R$ 14,90",
+   "summary": "Simulado de legislação para a prova da GCM Angra dos Reis (IDIB), com formato, preço de R$ 14,90 e como se compara ao material completo.",
+   "date_published": "2026-12-10T12:00:00Z",
+   "date_modified": "2026-12-10T12:00:00Z",
+   "image": "https://araujo19con.github.io/questaodiaria/img/pins-auto/gcm-angra-dos-reis-simulados-finais.jpg"
+  },
+  {
    "id": "https://araujo19con.github.io/questaodiaria/alepa/local-e-horario-da-prova/",
    "url": "https://araujo19con.github.io/questaodiaria/alepa/local-e-horario-da-prova/",
    "title": "Prova da ALEPA 13/12: horário, local e o que levar",
@@ -186,6 +366,87 @@
    "image": "https://araujo19con.github.io/questaodiaria/img/pins-auto/arrais-amador-simulado.jpg"
   },
   {
+   "id": "https://araujo19con.github.io/questaodiaria/policia-militar/",
+   "url": "https://araujo19con.github.io/questaodiaria/policia-militar/",
+   "title": "Concursos de Polícia Militar e Bombeiros: legislação e itens",
+   "summary": "Concurso de Polícia Militar e Corpo de Bombeiros: Estatuto, regulamento disciplinar, Lei 14.751/2023 e legislação penal especial em resumos e itens Certo/Errado.",
+   "date_published": "2026-12-08T12:00:00Z",
+   "date_modified": "2026-12-10T12:00:00Z",
+   "image": "https://araujo19con.github.io/questaodiaria/img/logo.png"
+  },
+  {
+   "id": "https://araujo19con.github.io/questaodiaria/pmal-cbmal/data-da-prova/",
+   "url": "https://araujo19con.github.io/questaodiaria/pmal-cbmal/data-da-prova/",
+   "title": "Prova da PMAL e CBMAL: 17/01/2027, banca Cebraspe",
+   "summary": "Data, banca e legislação da prova da PMAL e CBMAL (17/01/2027, Cebraspe). Veja o conteúdo grátis e o resumo do material.",
+   "date_published": "2026-12-08T12:00:00Z",
+   "date_modified": "2026-12-10T12:00:00Z",
+   "image": "https://araujo19con.github.io/questaodiaria/img/logo.png"
+  },
+  {
+   "id": "https://araujo19con.github.io/questaodiaria/militares-pe/data-da-prova/",
+   "url": "https://araujo19con.github.io/questaodiaria/militares-pe/data-da-prova/",
+   "title": "Prova da Militares de PE: 21/02/2027, banca Instituto AOCP",
+   "summary": "Data, banca e legislação da prova da Militares de PE (21/02/2027, Instituto AOCP). Veja o conteúdo grátis e o resumo do material.",
+   "date_published": "2026-12-08T12:00:00Z",
+   "date_modified": "2026-12-10T12:00:00Z",
+   "image": "https://araujo19con.github.io/questaodiaria/img/logo.png"
+  },
+  {
+   "id": "https://araujo19con.github.io/questaodiaria/legislacao-federal-concursos-municipais/",
+   "url": "https://araujo19con.github.io/questaodiaria/legislacao-federal-concursos-municipais/",
+   "title": "Legislação federal para concursos municipais: o que cai e o que mudou",
+   "summary": "As 8 leis federais que mais aparecem em concursos de câmaras e prefeituras, 3 questões grátis e as redações revogadas que o material antigo repete.",
+   "date_published": "2026-12-08T12:00:00Z",
+   "date_modified": "2026-12-10T12:00:00Z",
+   "image": "https://araujo19con.github.io/questaodiaria/img/pins-auto/legislacao-federal-concursos-municipais.jpg"
+  },
+  {
+   "id": "https://araujo19con.github.io/questaodiaria/guardas-municipais/",
+   "url": "https://araujo19con.github.io/questaodiaria/guardas-municipais/",
+   "title": "Concursos de Guarda Civil Municipal: legislação e questões",
+   "summary": "Concurso de Guarda Civil Municipal: Estatuto Geral das Guardas (Lei 13.022/2014), plano de carreira e regime disciplinar em resumos e questões no estilo da banca.",
+   "date_published": "2026-12-08T12:00:00Z",
+   "date_modified": "2026-12-10T12:00:00Z",
+   "image": "https://araujo19con.github.io/questaodiaria/img/logo.png"
+  },
+  {
+   "id": "https://araujo19con.github.io/questaodiaria/gcm-sao-goncalo/data-da-prova/",
+   "url": "https://araujo19con.github.io/questaodiaria/gcm-sao-goncalo/data-da-prova/",
+   "title": "Prova da GCM São Gonçalo: 24/01/2027, banca Selecon",
+   "summary": "Data, banca e legislação da prova da GCM São Gonçalo (24/01/2027, Selecon). Veja o conteúdo grátis e o resumo do material.",
+   "date_published": "2026-12-08T12:00:00Z",
+   "date_modified": "2026-12-10T12:00:00Z",
+   "image": "https://araujo19con.github.io/questaodiaria/img/logo.png"
+  },
+  {
+   "id": "https://araujo19con.github.io/questaodiaria/gcm-santana-ap/data-da-prova/",
+   "url": "https://araujo19con.github.io/questaodiaria/gcm-santana-ap/data-da-prova/",
+   "title": "Prova da GCM Santana/AP: 17/01/2027, banca IDCAP",
+   "summary": "Data, banca e legislação da prova da GCM Santana/AP (17/01/2027, IDCAP). Veja o conteúdo grátis e o resumo do material.",
+   "date_published": "2026-12-08T12:00:00Z",
+   "date_modified": "2026-12-10T12:00:00Z",
+   "image": "https://araujo19con.github.io/questaodiaria/img/logo.png"
+  },
+  {
+   "id": "https://araujo19con.github.io/questaodiaria/gcm-angra-dos-reis/data-da-prova/",
+   "url": "https://araujo19con.github.io/questaodiaria/gcm-angra-dos-reis/data-da-prova/",
+   "title": "Prova da GCM Angra dos Reis: 24/01/2027, banca IDIB",
+   "summary": "Data, banca e legislação da prova da GCM Angra dos Reis (24/01/2027, IDIB). Veja o conteúdo grátis e o resumo do material.",
+   "date_published": "2026-12-08T12:00:00Z",
+   "date_modified": "2026-12-10T12:00:00Z",
+   "image": "https://araujo19con.github.io/questaodiaria/img/logo.png"
+  },
+  {
+   "id": "https://araujo19con.github.io/questaodiaria/bancas/selecon/",
+   "url": "https://araujo19con.github.io/questaodiaria/bancas/selecon/",
+   "title": "Provas da Selecon: legislação e questões por concurso",
+   "summary": "Materiais de legislação para provas da Selecon (Câmara de Cuiabá, GCM São Gonçalo): resumos, questões inéditas no estilo da banca e a data de cada prova.",
+   "date_published": "2026-12-08T12:00:00Z",
+   "date_modified": "2026-12-10T12:00:00Z",
+   "image": "https://araujo19con.github.io/questaodiaria/img/logo.png"
+  },
+  {
    "id": "https://araujo19con.github.io/questaodiaria/assembleias-legislativas/",
    "url": "https://araujo19con.github.io/questaodiaria/assembleias-legislativas/",
    "title": "Concursos de Assembleia Legislativa: legislação e questões",
@@ -220,6 +481,15 @@
    "date_published": "2026-12-08T12:00:00Z",
    "date_modified": "2026-12-10T12:00:00Z",
    "image": "https://araujo19con.github.io/questaodiaria/img/pins-auto/alepa-gabarito-e-recurso.jpg"
+  },
+  {
+   "id": "https://araujo19con.github.io/questaodiaria/alepa/data-da-prova/",
+   "url": "https://araujo19con.github.io/questaodiaria/alepa/data-da-prova/",
+   "title": "Prova da ALEPA: 13/12/2026, banca Cetap",
+   "summary": "Data, banca e legislação da prova da ALEPA (13/12/2026, Cetap). Veja o conteúdo grátis e o resumo do material.",
+   "date_published": "2026-12-08T12:00:00Z",
+   "date_modified": "2026-12-10T12:00:00Z",
+   "image": "https://araujo19con.github.io/questaodiaria/img/pins-auto/alepa-data-da-prova.jpg"
   },
   {
    "id": "https://araujo19con.github.io/questaodiaria/alepa/conteudo-programatico/",
@@ -267,15 +537,6 @@
    "image": "https://araujo19con.github.io/questaodiaria/img/logo.png"
   },
   {
-   "id": "https://araujo19con.github.io/questaodiaria/legislacao-federal-concursos-municipais/",
-   "url": "https://araujo19con.github.io/questaodiaria/legislacao-federal-concursos-municipais/",
-   "title": "Legislação federal para concursos municipais: o que cai e o que mudou",
-   "summary": "As 8 leis federais que mais aparecem em concursos de câmaras e prefeituras, 3 questões grátis e as redações revogadas que o material antigo repete.",
-   "date_published": "2026-12-08T12:00:00Z",
-   "date_modified": "2026-12-09T12:00:00Z",
-   "image": "https://araujo19con.github.io/questaodiaria/img/pins-auto/legislacao-federal-concursos-municipais.jpg"
-  },
-  {
    "id": "https://araujo19con.github.io/questaodiaria/campo-limpo-goias/simulados-finais/",
    "url": "https://araujo19con.github.io/questaodiaria/campo-limpo-goias/simulados-finais/",
    "title": "Simulados Finais Campo Limpo de Goiás (ITAME): R$ 14,90",
@@ -283,267 +544,6 @@
    "date_published": "2026-12-08T12:00:00Z",
    "date_modified": "2026-12-09T12:00:00Z",
    "image": "https://araujo19con.github.io/questaodiaria/img/pins-auto/campo-limpo-goias-simulados-finais.jpg"
-  },
-  {
-   "id": "https://araujo19con.github.io/questaodiaria/camaras-municipais/rn/",
-   "url": "https://araujo19con.github.io/questaodiaria/camaras-municipais/rn/",
-   "title": "Concursos de Câmara Municipal em Rio Grande do Norte: legislação",
-   "summary": "Concursos de Câmara Municipal em Rio Grande do Norte: Goianinha, Mossoró. Regimento Interno e Lei Orgânica em resumos e questões inéditas no estilo da banca.",
-   "date_published": "2026-12-08T12:00:00Z",
-   "date_modified": "2026-12-09T12:00:00Z",
-   "image": "https://araujo19con.github.io/questaodiaria/img/logo.png"
-  },
-  {
-   "id": "https://araujo19con.github.io/questaodiaria/camaras-municipais/",
-   "url": "https://araujo19con.github.io/questaodiaria/camaras-municipais/",
-   "title": "Concursos de Câmara Municipal: legislação e questões",
-   "summary": "Concursos de Câmara Municipal: Regimento Interno, Lei Orgânica e Estatuto em resumos e questões inéditas no estilo da banca. Veja por cidade, banca e data da prova.",
-   "date_published": "2026-12-08T12:00:00Z",
-   "date_modified": "2026-12-09T12:00:00Z",
-   "image": "https://araujo19con.github.io/questaodiaria/img/logo.png"
-  },
-  {
-   "id": "https://araujo19con.github.io/questaodiaria/camara-vila-boa/regimento-interno-camara-de-vila-boa/",
-   "url": "https://araujo19con.github.io/questaodiaria/camara-vila-boa/regimento-interno-camara-de-vila-boa/",
-   "title": "Regimento Interno da Câmara de Vila Boa: prazos, quóruns e questões",
-   "summary": "Regimento Interno da Câmara Municipal de Vila Boa/GO (concurso 2027, ITAME): prazos, quóruns e artigos que mais caem, com as alterações das Resoluções de 2025 e 2026 e questões comentadas.",
-   "date_published": "2026-12-08T12:00:00Z",
-   "date_modified": "2026-12-09T12:00:00Z",
-   "image": "https://araujo19con.github.io/questaodiaria/img/capa-camara-vila-boa.jpg"
-  },
-  {
-   "id": "https://araujo19con.github.io/questaodiaria/camara-vila-boa/lei-organica-de-vila-boa/",
-   "url": "https://araujo19con.github.io/questaodiaria/camara-vila-boa/lei-organica-de-vila-boa/",
-   "title": "Lei Orgânica de Vila Boa: o que cai na prova da Câmara",
-   "summary": "Lei Orgânica do Município de Vila Boa/GO (concurso da Câmara 2027, ITAME): quóruns, prazos de veto, urgência e contas do Prefeito, com o artigo e questões comentadas.",
-   "date_published": "2026-12-08T12:00:00Z",
-   "date_modified": "2026-12-09T12:00:00Z",
-   "image": "https://araujo19con.github.io/questaodiaria/img/capa-camara-vila-boa.jpg"
-  },
-  {
-   "id": "https://araujo19con.github.io/questaodiaria/camara-vila-boa/",
-   "url": "https://araujo19con.github.io/questaodiaria/camara-vila-boa/",
-   "title": "Câmara de Vila Boa 2027 (ITAME): Regimento, Lei Orgânica e Estatuto em questões",
-   "summary": "Concurso da Câmara de Vila Boa/GO 2027 (ITAME): o que cai em Legislação, divergências entre Regimento, Lei Orgânica e Estatuto e 5 questões grátis comentadas.",
-   "date_published": "2026-12-08T12:00:00Z",
-   "date_modified": "2026-12-09T12:00:00Z",
-   "image": "https://araujo19con.github.io/questaodiaria/img/capa-camara-vila-boa.jpg"
-  },
-  {
-   "id": "https://araujo19con.github.io/questaodiaria/camara-unai/simulados-finais/",
-   "url": "https://araujo19con.github.io/questaodiaria/camara-unai/simulados-finais/",
-   "title": "Simulados Finais Câmara de Unaí (Consulplan): R$ 14,90",
-   "summary": "Simulado de legislação para a prova da Câmara de Unaí (Consulplan), com formato, preço de R$ 14,90 e como se compara ao material completo.",
-   "date_published": "2026-12-08T12:00:00Z",
-   "date_modified": "2026-12-09T12:00:00Z",
-   "image": "https://araujo19con.github.io/questaodiaria/img/pins-auto/camara-unai-simulados-finais.jpg"
-  },
-  {
-   "id": "https://araujo19con.github.io/questaodiaria/camara-tupaciguara/simulados-finais/",
-   "url": "https://araujo19con.github.io/questaodiaria/camara-tupaciguara/simulados-finais/",
-   "title": "Simulados Finais Câmara de Tupaciguara (IADHED): R$ 14,90",
-   "summary": "Simulado de legislação para a prova da Câmara de Tupaciguara (IADHED), com formato, preço de R$ 14,90 e como se compara ao material completo.",
-   "date_published": "2026-12-08T12:00:00Z",
-   "date_modified": "2026-12-09T12:00:00Z",
-   "image": "https://araujo19con.github.io/questaodiaria/img/pins-auto/camara-tupaciguara-simulados-finais.jpg"
-  },
-  {
-   "id": "https://araujo19con.github.io/questaodiaria/camara-sao-francisco-do-sul/simulados-finais/",
-   "url": "https://araujo19con.github.io/questaodiaria/camara-sao-francisco-do-sul/simulados-finais/",
-   "title": "Simulados Finais Câmara de São Francisco do Sul: R$ 14,90",
-   "summary": "Simulado de legislação para a prova da Câmara de São Francisco do Sul (FURB), com formato, preço de R$ 14,90 e como se compara ao material completo.",
-   "date_published": "2026-12-08T12:00:00Z",
-   "date_modified": "2026-12-09T12:00:00Z",
-   "image": "https://araujo19con.github.io/questaodiaria/img/pins-auto/camara-sao-francisco-do-sul-simulados-finais.jpg"
-  },
-  {
-   "id": "https://araujo19con.github.io/questaodiaria/camara-santa-helena/simulados-finais/",
-   "url": "https://araujo19con.github.io/questaodiaria/camara-santa-helena/simulados-finais/",
-   "title": "Simulados Finais Câmara de Santa Helena de Goiás: R$ 14,90",
-   "summary": "Simulado de legislação para a prova da Câmara de Santa Helena de Goiás (ITAME), com formato, preço de R$ 14,90 e como se compara ao material completo.",
-   "date_published": "2026-12-08T12:00:00Z",
-   "date_modified": "2026-12-09T12:00:00Z",
-   "image": "https://araujo19con.github.io/questaodiaria/img/pins-auto/camara-santa-helena-simulados-finais.jpg"
-  },
-  {
-   "id": "https://araujo19con.github.io/questaodiaria/camara-pires-do-rio/simulados-finais/",
-   "url": "https://araujo19con.github.io/questaodiaria/camara-pires-do-rio/simulados-finais/",
-   "title": "Simulados Finais Câmara de Pires do Rio: R$ 14,90",
-   "summary": "Simulado de legislação para a prova da Câmara de Pires do Rio (Instituto Verbena/UFG), com formato, preço de R$ 14,90 e como se compara ao material completo.",
-   "date_published": "2026-12-08T12:00:00Z",
-   "date_modified": "2026-12-09T12:00:00Z",
-   "image": "https://araujo19con.github.io/questaodiaria/img/pins-auto/camara-pires-do-rio-simulados-finais.jpg"
-  },
-  {
-   "id": "https://araujo19con.github.io/questaodiaria/camara-petrolina/simulados-finais/",
-   "url": "https://araujo19con.github.io/questaodiaria/camara-petrolina/simulados-finais/",
-   "title": "Simulados Finais Câmara de Petrolina (IDECAN): R$ 14,90",
-   "summary": "Simulado de legislação para a prova da Câmara de Petrolina (IDECAN), com formato, preço de R$ 14,90 e como se compara ao material completo.",
-   "date_published": "2026-12-08T12:00:00Z",
-   "date_modified": "2026-12-09T12:00:00Z",
-   "image": "https://araujo19con.github.io/questaodiaria/img/pins-auto/camara-petrolina-simulados-finais.jpg"
-  },
-  {
-   "id": "https://araujo19con.github.io/questaodiaria/camara-cuiaba/simulados-finais/",
-   "url": "https://araujo19con.github.io/questaodiaria/camara-cuiaba/simulados-finais/",
-   "title": "Simulados Finais Câmara de Cuiabá (Selecon): R$ 14,90",
-   "summary": "Simulado de legislação para a prova da Câmara de Cuiabá (Selecon), com formato, preço de R$ 14,90 e como se compara ao material completo.",
-   "date_published": "2026-12-08T12:00:00Z",
-   "date_modified": "2026-12-09T12:00:00Z",
-   "image": "https://araujo19con.github.io/questaodiaria/img/pins-auto/camara-cuiaba-simulados-finais.jpg"
-  },
-  {
-   "id": "https://araujo19con.github.io/questaodiaria/camara-cristalina/simulados-finais/",
-   "url": "https://araujo19con.github.io/questaodiaria/camara-cristalina/simulados-finais/",
-   "title": "Simulados Finais Câmara de Cristalina (Consulplan): R$ 14,90",
-   "summary": "Simulado de legislação para a prova da Câmara de Cristalina (Consulplan), com formato, preço de R$ 14,90 e como se compara ao material completo.",
-   "date_published": "2026-12-08T12:00:00Z",
-   "date_modified": "2026-12-09T12:00:00Z",
-   "image": "https://araujo19con.github.io/questaodiaria/img/pins-auto/camara-cristalina-simulados-finais.jpg"
-  },
-  {
-   "id": "https://araujo19con.github.io/questaodiaria/camara-cachoeiro-de-itapemirim/simulados-finais/",
-   "url": "https://araujo19con.github.io/questaodiaria/camara-cachoeiro-de-itapemirim/simulados-finais/",
-   "title": "Simulados Finais Câmara de Cachoeiro de Itapemirim: R$ 14,90",
-   "summary": "Simulado de legislação para a prova da Câmara de Cachoeiro de Itapemirim (Instituto ACCESS): formato, preço de R$ 14,90 e comparação com o material completo.",
-   "date_published": "2026-12-08T12:00:00Z",
-   "date_modified": "2026-12-09T12:00:00Z",
-   "image": "https://araujo19con.github.io/questaodiaria/img/pins-auto/camara-cachoeiro-de-itapemirim-simulados-finais.jpg"
-  },
-  {
-   "id": "https://araujo19con.github.io/questaodiaria/bancas/selecon/",
-   "url": "https://araujo19con.github.io/questaodiaria/bancas/selecon/",
-   "title": "Provas da Selecon: legislação e questões por concurso",
-   "summary": "Materiais de legislação para provas da Selecon (Câmara de Cuiabá, GCM São Gonçalo): resumos, questões inéditas no estilo da banca e a data de cada prova.",
-   "date_published": "2026-12-08T12:00:00Z",
-   "date_modified": "2026-12-09T12:00:00Z",
-   "image": "https://araujo19con.github.io/questaodiaria/img/logo.png"
-  },
-  {
-   "id": "https://araujo19con.github.io/questaodiaria/bancas/comperve/",
-   "url": "https://araujo19con.github.io/questaodiaria/bancas/comperve/",
-   "title": "Provas da Comperve: legislação e questões por concurso",
-   "summary": "Materiais de legislação para provas da Comperve (Câmara de Goianinha, Câmara de Mossoró): resumos, questões inéditas no estilo da banca e a data de cada prova.",
-   "date_published": "2026-12-08T12:00:00Z",
-   "date_modified": "2026-12-09T12:00:00Z",
-   "image": "https://araujo19con.github.io/questaodiaria/img/logo.png"
-  },
-  {
-   "id": "https://araujo19con.github.io/questaodiaria/arrais-amador/",
-   "url": "https://araujo19con.github.io/questaodiaria/arrais-amador/",
-   "title": "Arrais-Amador: prova, NORMAM-211 e RIPEAM",
-   "summary": "Prova de Arrais-Amador: 40 questões, 2 horas e nota mínima 5,0, segundo a NORMAM-211/DPC. Resumo da norma e do RIPEAM com questões comentadas grátis.",
-   "date_published": "2026-12-08T12:00:00Z",
-   "date_modified": "2026-12-09T12:00:00Z",
-   "image": "https://araujo19con.github.io/questaodiaria/img/pins-auto/arrais-amador.jpg"
-  },
-  {
-   "id": "https://araujo19con.github.io/questaodiaria/us/new-york-notary-exam/",
-   "url": "https://araujo19con.github.io/questaodiaria/us/new-york-notary-exam/",
-   "title": "NY Notary Public Exam: what the License Law asks",
-   "summary": "What the New York notary public exam covers, per the official License Law booklet: fees, term, acknowledgments, oaths, identity and e-notarization.",
-   "date_published": "2026-12-08T12:00:00Z",
-   "date_modified": "2026-12-08T12:00:00Z",
-   "image": "https://araujo19con.github.io/questaodiaria/img/pins-auto/us-new-york-notary-exam.jpg"
-  },
-  {
-   "id": "https://araujo19con.github.io/questaodiaria/us/",
-   "url": "https://araujo19con.github.io/questaodiaria/us/",
-   "title": "Study guides for US licensing exams",
-   "summary": "Independent study guides in English for US state licensing exams, written from the official law texts. First guide: the New York notary public exam.",
-   "date_published": "2026-12-08T12:00:00Z",
-   "date_modified": "2026-12-08T12:00:00Z",
-   "image": "https://araujo19con.github.io/questaodiaria/img/pins-auto/us.jpg"
-  },
-  {
-   "id": "https://araujo19con.github.io/questaodiaria/trt8/simulados-finais/",
-   "url": "https://araujo19con.github.io/questaodiaria/trt8/simulados-finais/",
-   "title": "Simulados Finais TRT-8 (FCC): R$ 14,90",
-   "summary": "Simulado de legislação para a prova da TRT-8 (FCC), com formato, preço de R$ 14,90 e como se compara ao material completo.",
-   "date_published": "2026-12-08T12:00:00Z",
-   "date_modified": "2026-12-08T12:00:00Z",
-   "image": "https://araujo19con.github.io/questaodiaria/img/logo.png"
-  },
-  {
-   "id": "https://araujo19con.github.io/questaodiaria/trt8/resolucao-cnj-400-2021-sustentabilidade-resumo/",
-   "url": "https://araujo19con.github.io/questaodiaria/trt8/resolucao-cnj-400-2021-sustentabilidade-resumo/",
-   "title": "Resolução CNJ 400/2021 resumida: PLS, prazos e Comissão Gestora",
-   "summary": "Res. CNJ 400/2021: PLS, revisão a cada 2 anos, Comissão Gestora, prazos do PLS-Jud e neutralidade de carbono até 2030, com o artigo de cada regra.",
-   "date_published": "2026-12-08T12:00:00Z",
-   "date_modified": "2026-12-08T12:00:00Z",
-   "image": "https://araujo19con.github.io/questaodiaria/img/capa-trt8.jpg"
-  },
-  {
-   "id": "https://araujo19con.github.io/questaodiaria/trt8/regimento-interno-trt8-composicao-eleicao-pleno/",
-   "url": "https://araujo19con.github.io/questaodiaria/trt8/regimento-interno-trt8-composicao-eleicao-pleno/",
-   "title": "Regimento Interno do TRT-8: composição, eleição e Tribunal Pleno",
-   "summary": "Composição do TRT-8 (23 Desembargadores), eleição de Presidente, Vice e Corregedor e quórum do Tribunal Pleno no Regimento Interno.",
-   "date_published": "2026-12-08T12:00:00Z",
-   "date_modified": "2026-12-08T12:00:00Z",
-   "image": "https://araujo19con.github.io/questaodiaria/img/capa-trt8.jpg"
-  },
-  {
-   "id": "https://araujo19con.github.io/questaodiaria/trt8/data-da-prova/",
-   "url": "https://araujo19con.github.io/questaodiaria/trt8/data-da-prova/",
-   "title": "Prova da TRT-8: 17/01/2027, banca FCC",
-   "summary": "Data, banca e legislação da prova da TRT-8 (17/01/2027, FCC). Veja o conteúdo grátis e o resumo do material.",
-   "date_published": "2026-12-08T12:00:00Z",
-   "date_modified": "2026-12-08T12:00:00Z",
-   "image": "https://araujo19con.github.io/questaodiaria/img/logo.png"
-  },
-  {
-   "id": "https://araujo19con.github.io/questaodiaria/trt8/codigo-etica-servidores-trt8-res-88-2012/",
-   "url": "https://araujo19con.github.io/questaodiaria/trt8/codigo-etica-servidores-trt8-res-88-2012/",
-   "title": "Código de Ética do TRT-8 (Res. 88/2012): vedações e presentes",
-   "summary": "Vedações, presentes e brindes, quarentena e Comitê de Ética e Integridade no Código de Ética do TRT-8 (Res. TRT8 88/2012), com o artigo de cada regra.",
-   "date_published": "2026-12-08T12:00:00Z",
-   "date_modified": "2026-12-08T12:00:00Z",
-   "image": "https://araujo19con.github.io/questaodiaria/img/capa-trt8.jpg"
-  },
-  {
-   "id": "https://araujo19con.github.io/questaodiaria/trt8/assedio-discriminacao-trt8-resolucao-65-2025/",
-   "url": "https://araujo19con.github.io/questaodiaria/trt8/assedio-discriminacao-trt8-resolucao-65-2025/",
-   "title": "Assédio no TRT-8: Resolução 65/2025, prazos e subcomitês",
-   "summary": "Res. TRT8 65/2025: retaliação, subcomitês, 20 horas de capacitação, apuração em 30 dias e Semana de Combate, com o artigo de cada regra.",
-   "date_published": "2026-12-08T12:00:00Z",
-   "date_modified": "2026-12-08T12:00:00Z",
-   "image": "https://araujo19con.github.io/questaodiaria/img/capa-trt8.jpg"
-  },
-  {
-   "id": "https://araujo19con.github.io/questaodiaria/trilha-concursos-goias/",
-   "url": "https://araujo19con.github.io/questaodiaria/trilha-concursos-goias/",
-   "title": "Concursos em Goiás 2026/2027: provas, bancas e legislação",
-   "summary": "Calendário dos concursos de Câmaras e do TCE-GO em Goiás com prova de dezembro de 2026 a março de 2027: data, banca e legislação de cada um.",
-   "date_published": "2026-12-08T12:00:00Z",
-   "date_modified": "2026-12-08T12:00:00Z",
-   "image": "https://araujo19con.github.io/questaodiaria/img/capa-camara-cristalina.jpg"
-  },
-  {
-   "id": "https://araujo19con.github.io/questaodiaria/tribunais/",
-   "url": "https://araujo19con.github.io/questaodiaria/tribunais/",
-   "title": "Concursos de Tribunal: legislação e questões comentadas",
-   "summary": "Concurso de Tribunal (TRT e outros): Regimento Interno, Código de Ética, resoluções do CNJ e do CSJT e direitos da pessoa com deficiência em resumos e questões.",
-   "date_published": "2026-12-08T12:00:00Z",
-   "date_modified": "2026-12-08T12:00:00Z",
-   "image": "https://araujo19con.github.io/questaodiaria/img/logo.png"
-  },
-  {
-   "id": "https://araujo19con.github.io/questaodiaria/tce-go/simulados-finais/",
-   "url": "https://araujo19con.github.io/questaodiaria/tce-go/simulados-finais/",
-   "title": "Simulados Finais TCE-GO (FCC): R$ 14,90",
-   "summary": "Simulado de legislação para a prova da TCE-GO (FCC), com formato, preço de R$ 14,90 e como se compara ao material completo.",
-   "date_published": "2026-12-08T12:00:00Z",
-   "date_modified": "2026-12-08T12:00:00Z",
-   "image": "https://araujo19con.github.io/questaodiaria/img/logo.png"
-  },
-  {
-   "id": "https://araujo19con.github.io/questaodiaria/tce-go/data-da-prova/",
-   "url": "https://araujo19con.github.io/questaodiaria/tce-go/data-da-prova/",
-   "title": "Prova da TCE-GO: 17/01/2027, banca FCC",
-   "summary": "Data, banca e legislação da prova da TCE-GO (17/01/2027, FCC). Veja o conteúdo grátis e o resumo do material.",
-   "date_published": "2026-12-08T12:00:00Z",
-   "date_modified": "2026-12-08T12:00:00Z",
-   "image": "https://araujo19con.github.io/questaodiaria/img/logo.png"
   }
  ]
 }

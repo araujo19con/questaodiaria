@@ -25,10 +25,10 @@ Seções: Como funciona | Produtos, pela data da prova | Combo Pará 2026: TRT-8
 
 ## Legislação ALEPA 2026: questões comentadas e resumo do Regimento Interno
 URL: https://araujo19con.github.io/questaodiaria/alepa/
-Atualizado em: 2026-12-08
+Atualizado em: 2026-12-10
 Legislação ALEPA 2026 (Cetap): 10 questões grátis comentadas do Regimento Interno, da Constituição do Pará, LGPD e mais. Amostra grátis com resumo do Regimento.
 
-Seções: O que vem no material | Concurso ALEPA 2026: o bloco de Legislação e Ética | O que cai na legislação da ALEPA | O que diz o edital | Revisão em vídeo | Material: Legislação ALEPA 2026 (Cetap) | Como funciona a compra | 10 questões grátis de legislação ALEPA 2026, comentadas | Amostra grátis em PDF | Plano de estudos até a prova | Vai fazer também o TRT-8 (prova em 17/01/2027)? | Quer treinar com simulados? | Conteúdo grátis de ALEPA | E o Português da prova? | Perguntas frequentes | Outros materiais de legislação | Salve esta imagem no Pinterest
+Seções: O que vem no material | Concurso ALEPA 2026: o bloco de Legislação e Ética | O que cai na legislação da ALEPA | O que diz o edital | Revisão em vídeo | Material: Legislação ALEPA 2026 (Cetap) | Como funciona a compra | 10 questões grátis de legislação ALEPA 2026, comentadas | Amostra grátis em PDF | Plano de estudos até a prova | Vai fazer também o TRT-8 (prova em 17/01/2027)? | Quer treinar com simulados? | Conteúdo grátis de ALEPA | E o Português da prova? | Perguntas frequentes | Outros materiais de legislação | Salve esta imagem no Pinterest | Situações de busca deste concurso
 P: Serve para o meu cargo?
 R: Sim. O bloco de Legislação e Ética é comum aos três editais. Confira no edital os itens exatos.
 P: As questões são de provas anteriores?
@@ -78,10 +78,10 @@ R: Sim, por retificação do edital. Confira sempre o edital e os avisos oficiai
 
 ## Quando é a prova do concurso da Assembleia Legislativa do Pará?
 URL: https://araujo19con.github.io/questaodiaria/alepa/data-da-prova/
-Atualizado em: 2026-12-08
+Atualizado em: 2026-12-10
 Data, banca e legislação da prova da ALEPA (13/12/2026, Cetap). Veja o conteúdo grátis e o resumo do material.
 
-Seções: Conteúdo grátis sobre a ALEPA | Perguntas frequentes
+Seções: Conteúdo grátis sobre a ALEPA | Perguntas frequentes | Situações de busca deste concurso
 P: Quando é a prova do concurso da Assembleia Legislativa do Pará?
 R: A prova do concurso da Assembleia Legislativa do Pará está marcada para 13/12/2026 (domingo), organizada pela banca Cetap, conforme os dados que conferimos. Confirme sempre no edital.
 P: Qual banca organiza o concurso da Assembleia Legislativa do Pará?
@@ -443,7 +443,7 @@ Seções: Escolha o concurso | Provas por data | Páginas de apoio (resumos e ar
 
 ## Provas da Selecon: legislação e questões por concurso
 URL: https://araujo19con.github.io/questaodiaria/bancas/selecon/
-Atualizado em: 2026-12-09
+Atualizado em: 2026-12-10
 Materiais de legislação para provas da Selecon (Câmara de Cuiabá, GCM São Gonçalo): resumos, questões inéditas no estilo da banca e a data de cada prova.
 
 Seções: Escolha o concurso | Provas por data | Páginas de apoio (resumos e artigos grátis) | Outros temas
@@ -2821,7 +2821,7 @@ R: São 20 questões com peso 2, ou 40 dos 80 pontos da objetiva. É preciso faz
 
 ## Quando é a prova do concurso da Guarda Civil Municipal de Angra dos Reis/RJ?
 URL: https://araujo19con.github.io/questaodiaria/gcm-angra-dos-reis/data-da-prova/
-Atualizado em: 2026-12-08
+Atualizado em: 2026-12-10
 Data, banca e legislação da prova da GCM Angra dos Reis (24/01/2027, IDIB). Veja o conteúdo grátis e o resumo do material.
 
 Seções: Conteúdo grátis sobre a GCM Angra dos Reis | Perguntas frequentes
@@ -2861,6 +2861,25 @@ P: Em quanto tempo o servidor de Angra dos Reis deve entrar em exercício?
 R: Em 48 horas contadas da posse. Quem não entra em exercício no prazo é exonerado, salvo força maior (art. 14).
 P: Existe idade máxima para concurso em Angra dos Reis?
 R: Não há limite máximo de idade, mas o candidato precisa poder permanecer no mínimo 5 anos em efetivo exercício (Lei 412/1995, art. 6º, § 3º).
+
+## Existe simulado para o concurso da Guarda Civil Municipal de Angra dos Reis/RJ?
+URL: https://araujo19con.github.io/questaodiaria/gcm-angra-dos-reis/simulados-finais/
+Atualizado em: 2026-12-09
+Simulado de legislação para a prova da GCM Angra dos Reis (IDIB), com formato, preço de R$ 14,90 e como se compara ao material completo.
+
+Seções: Conteúdo grátis sobre a GCM Angra dos Reis | Perguntas frequentes
+P: Existe simulado para o concurso da Guarda Civil Municipal de Angra dos Reis/RJ?
+R: Sim. O Simulados Finais GCM Angra dos Reis reúne 50 questões de legislação com gabarito comentado, em estilo IDIB. Custa R$ 14,90 e a prova do concurso está marcada para 24/01/2027, conforme os dados que conferimos.
+P: Quantas questões tem o Simulados Finais GCM Angra dos Reis e qual o formato?
+R: O produto reúne 50 questões de legislação com gabarito comentado, em estilo IDIB.
+P: Quanto custa e tem garantia?
+R: O Simulados Finais custa R$ 14,90, com 7 dias de garantia pela Hotmart.
+P: Qual a diferença entre o simulado e o material de legislação da GCM Angra dos Reis?
+R: O simulado serve para treinar em questões perto da prova. O material de legislação (R$ 29,90) traz o resumo das normas: Leis municipais 2.872/2012 e 412/1995 (RJU) e questões inéditas no estilo IDIB.
+P: Quando é a prova da GCM Angra dos Reis e qual a banca?
+R: A prova está marcada para 24/01/2027 (domingo), organizada pela banca IDIB. Confirme sempre no edital e nos avisos oficiais.
+P: Este material é oficial?
+R: Não. É um material independente, sem vínculo com o órgão ou com a banca, e não garante aprovação.
 
 ## Legislação GCM Marabá 2027: leis municipais da Guarda e Estatuto Geral das Guardas
 URL: https://araujo19con.github.io/questaodiaria/gcm-maraba/
@@ -3185,16 +3204,35 @@ R: Segundo a cobertura do edital, são 10 questões de Legislação da Guarda Ci
 
 ## Quando é a prova do concurso da Guarda Civil Municipal de Santana/AP?
 URL: https://araujo19con.github.io/questaodiaria/gcm-santana-ap/data-da-prova/
-Atualizado em: 2026-12-08
+Atualizado em: 2026-12-10
 Data, banca e legislação da prova da GCM Santana/AP (17/01/2027, IDCAP). Veja o conteúdo grátis e o resumo do material.
 
-Seções: Perguntas frequentes
+Seções: Conteúdo grátis sobre a GCM Santana/AP | Perguntas frequentes
 P: Quando é a prova do concurso da Guarda Civil Municipal de Santana/AP?
 R: A prova do concurso da Guarda Civil Municipal de Santana/AP está marcada para 17/01/2027 (domingo), organizada pela banca IDCAP, conforme os dados que conferimos. Confirme sempre no edital.
 P: Qual banca organiza o concurso da Guarda Civil Municipal de Santana/AP?
 R: A banca é a IDCAP. Confira no edital e nos avisos oficiais da banca qualquer mudança de data ou de regras.
 P: Que legislação nosso material cobre para a GCM Santana/AP?
 R: Estatuto da Guarda (LC 81/2026) e 66 questões inéditas no estilo IDCAP. Material independente: confira o edital para saber o conteúdo exato da sua prova.
+P: Este material é oficial?
+R: Não. É um material independente, sem vínculo com o órgão ou com a banca, e não garante aprovação.
+
+## Existe simulado para o concurso da Guarda Civil Municipal de Santana/AP?
+URL: https://araujo19con.github.io/questaodiaria/gcm-santana-ap/simulados-finais/
+Atualizado em: 2026-12-09
+Simulado de legislação para a prova da GCM Santana/AP (IDCAP), com formato, preço de R$ 14,90 e como se compara ao material completo.
+
+Seções: Perguntas frequentes
+P: Existe simulado para o concurso da Guarda Civil Municipal de Santana/AP?
+R: Sim. O Simulados Finais GCM Santana/AP reúne 40 questões de legislação com gabarito comentado, em estilo IDCAP. Custa R$ 14,90 e a prova do concurso está marcada para 17/01/2027, conforme os dados que conferimos.
+P: Quantas questões tem o Simulados Finais GCM Santana/AP e qual o formato?
+R: O produto reúne 40 questões de legislação com gabarito comentado, em estilo IDCAP.
+P: Quanto custa e tem garantia?
+R: O Simulados Finais custa R$ 14,90, com 7 dias de garantia pela Hotmart.
+P: Qual a diferença entre o simulado e o material de legislação da GCM Santana/AP?
+R: O simulado serve para treinar em questões perto da prova. O material de legislação (R$ 29,90) traz o resumo das normas: Estatuto da Guarda (LC 81/2026) e 66 questões inéditas no estilo IDCAP.
+P: Quando é a prova da GCM Santana/AP e qual a banca?
+R: A prova está marcada para 17/01/2027 (domingo), organizada pela banca IDCAP. Confirme sempre no edital e nos avisos oficiais.
 P: Este material é oficial?
 R: Não. É um material independente, sem vínculo com o órgão ou com a banca, e não garante aprovação.
 
@@ -3223,7 +3261,7 @@ R: Sim. São 7 dias de garantia Hotmart. Se não gostar, pede o reembolso dentro
 
 ## Quando é a prova do concurso da Guarda Civil Municipal de São Gonçalo/RJ?
 URL: https://araujo19con.github.io/questaodiaria/gcm-sao-goncalo/data-da-prova/
-Atualizado em: 2026-12-08
+Atualizado em: 2026-12-10
 Data, banca e legislação da prova da GCM São Gonçalo (24/01/2027, Selecon). Veja o conteúdo grátis e o resumo do material.
 
 Seções: Conteúdo grátis sobre a GCM São Gonçalo | Perguntas frequentes
@@ -3271,6 +3309,25 @@ Resumo da Lei Municipal 1.416/2022 de São Gonçalo/RJ para a Selecon: proviment
 
 Seções: 2.1 Provimento e posse (L16, arts. 21 a 32) | 2.2 Estágio probatório e estabilidade (L16, arts. 35 a 38) | 2.3 Vacância, remoção e redistribuição (L16, arts. 39 a 52) | 2.4 Férias e licenças (L16, arts. 145 a 154 e 276 a 280) | Quer o resumo completo e as questões comentadas? | Mais conteúdo grátis de GCM São Gonçalo
 
+## Existe simulado para o concurso da Guarda Civil Municipal de São Gonçalo/RJ?
+URL: https://araujo19con.github.io/questaodiaria/gcm-sao-goncalo/simulados-finais/
+Atualizado em: 2026-12-09
+Simulado de legislação para a prova da GCM São Gonçalo (Selecon), com formato, preço de R$ 14,90 e como se compara ao material completo.
+
+Seções: Conteúdo grátis sobre a GCM São Gonçalo | Perguntas frequentes
+P: Existe simulado para o concurso da Guarda Civil Municipal de São Gonçalo/RJ?
+R: Sim. O Simulados Finais GCM São Gonçalo reúne 50 questões de legislação com gabarito comentado, em estilo Selecon. Custa R$ 14,90 e a prova do concurso está marcada para 24/01/2027, conforme os dados que conferimos.
+P: Quantas questões tem o Simulados Finais GCM São Gonçalo e qual o formato?
+R: O produto reúne 50 questões de legislação com gabarito comentado, em estilo Selecon.
+P: Quanto custa e tem garantia?
+R: O Simulados Finais custa R$ 14,90, com 7 dias de garantia pela Hotmart.
+P: Qual a diferença entre o simulado e o material de legislação da GCM São Gonçalo?
+R: O simulado serve para treinar em questões perto da prova. O material de legislação (R$ 29,90) traz o resumo das normas: Estatuto da Guarda Municipal (Lei 1.625/2026), Lei 1.416/2022, Lei 13.022/2014 e Lei 13.675/2018.
+P: Quando é a prova da GCM São Gonçalo e qual a banca?
+R: A prova está marcada para 24/01/2027 (domingo), organizada pela banca Selecon. Confirme sempre no edital e nos avisos oficiais.
+P: Este material é oficial?
+R: Não. É um material independente, sem vínculo com o órgão ou com a banca, e não garante aprovação.
+
 ## Susp e PNSPDS (Lei 13.675/2018): resumo para a Guarda Municipal
 URL: https://araujo19con.github.io/questaodiaria/gcm-sao-goncalo/susp-lei-13675-resumo-guarda-municipal-sao-goncalo/
 Atualizado em: 2026-11-26
@@ -3280,17 +3337,17 @@ Seções: 4.1 Disposições gerais e princípios (L75, arts. 1º a 6º) | 4.2 Co
 
 ## Concursos de Guarda Civil Municipal: legislação e questões
 URL: https://araujo19con.github.io/questaodiaria/guardas-municipais/
-Atualizado em: 2026-12-08
+Atualizado em: 2026-12-10
 Concurso de Guarda Civil Municipal: Estatuto Geral das Guardas (Lei 13.022/2014), plano de carreira e regime disciplinar em resumos e questões no estilo da banca.
 
 Seções: Escolha o concurso | Provas por data | Por banca | Páginas de apoio (resumos e artigos grátis) | Outros temas
 
 ## Quais leis federais caem em concursos municipais e o que mudou?
 URL: https://araujo19con.github.io/questaodiaria/legislacao-federal-concursos-municipais/
-Atualizado em: 2026-12-09
+Atualizado em: 2026-12-10
 As 8 leis federais que mais aparecem em concursos de câmaras e prefeituras, 3 questões grátis e as redações revogadas que o material antigo repete.
 
-Seções: As 8 leis do módulo | Três redações que o material antigo ainda repete | 3 questões grátis comentadas | Perguntas frequentes | Material completo: Legislação Federal Base para Concursos Municipais
+Seções: As 8 leis do módulo | Três redações que o material antigo ainda repete | 3 questões grátis comentadas | Perguntas frequentes | Material completo: Legislação Federal Base para Concursos Municipais | Cada lei e cada dúvida, em uma página
 P: Quais leis federais caem em concursos de câmaras e prefeituras?
 R: As que mais aparecem em cargos administrativos e de controle são o art. 37 da Constituição Federal, a Lei 14.133/2021 (licitações), a Lei 4.320/1964 (orçamento), a Lei Complementar 101/2000 (Responsabilidade Fiscal), a Lei 12.527/2011 (Acesso à Informação), a LGPD (Lei 13.709/2018), a Lei 13.460/2017 (usuários de serviços públicos) e a Lei 8.159/1991 (arquivos).
 P: O que mudou no art. 37, XVI, b da Constituição em 2025?
@@ -3299,6 +3356,162 @@ P: Qual o prazo para decidir em processo de ouvidoria pela Lei 13.460/2017?
 R: Trinta dias para a decisão administrativa final, prorrogáveis de forma justificada uma única vez por igual período (art. 16).
 P: Este material tem data de validade ligada a uma prova?
 R: Não. É um material de base, sem data de prova, que serve para qualquer concurso municipal cujo edital cobre essas leis.
+
+## Quem é professor pode acumular com outro cargo público depois da EC 138/2025?
+URL: https://araujo19con.github.io/questaodiaria/legislacao-federal-concursos-municipais/acumulacao-de-cargos-professor-ec-138-2025/
+Atualizado em: 2026-12-10
+Acumulação de cargos públicos depois da EC 138/2025: dois cargos de professor, professor com outro de qualquer natureza e dois de saúde, com o art. 37, XVI.
+
+Seções: Hipóteses de acumulação do inciso XVI | Perguntas frequentes | Material completo: Legislação Federal Base para Concursos Municipais | Mais conteúdo grátis
+P: Professor pode ter dois cargos públicos?
+R: Sim, havendo compatibilidade de horários (art. 37, XVI, "a").
+P: Professor pode acumular com cargo que não seja técnico ou científico?
+R: Sim, desde a Emenda Constitucional 138/2025: o outro cargo pode ser de qualquer natureza, com compatibilidade de horários.
+P: A vedação de acumular vale para empresas públicas?
+R: Sim. O inciso XVII a estende a empregos e funções em autarquias, fundações, empresas públicas, sociedades de economia mista e controladas.
+
+## O que cai do art. 37 da Constituição Federal em concursos de câmaras e prefeituras?
+URL: https://araujo19con.github.io/questaodiaria/legislacao-federal-concursos-municipais/constituicao-federal-art-37-administracao-publica/
+Atualizado em: 2026-12-10
+Art. 37 da Constituição Federal para concursos de câmaras e prefeituras: princípios, concurso, acumulação, teto e improbidade, com o inciso de cada regra.
+
+Seções: Regras mais cobradas, com o dispositivo | O que mudou: acumulação de cargos | Perguntas frequentes | Material completo: Legislação Federal Base para Concursos Municipais | Mais conteúdo grátis
+P: Quais são os princípios do art. 37 da Constituição Federal?
+R: Legalidade, impessoalidade, moralidade, publicidade e eficiência. A eficiência foi acrescentada pela Emenda Constitucional 19/1998.
+P: Qual a validade do concurso público pela Constituição?
+R: Até 2 anos, prorrogável uma vez por igual período, conforme o art. 37, III.
+P: Qual é o teto remuneratório nos Municípios?
+R: O subsídio do Prefeito (art. 37, XI).
+
+## A legislação que cai no meu concurso é federal ou municipal?
+URL: https://araujo19con.github.io/questaodiaria/legislacao-federal-concursos-municipais/legislacao-do-cargo-federal-ou-municipal/
+Atualizado em: 2026-12-10
+Como saber se a legislação do seu cargo é federal ou municipal: onde ler no edital e três exemplos reais de câmaras (Osasco, Paranaguá e Vila Boa).
+
+Seções: Onde olhar no edital | Três exemplos de editais reais | Perguntas frequentes | Material completo: Legislação Federal Base para Concursos Municipais | Mais conteúdo grátis
+P: Como descobrir qual legislação cai no meu cargo?
+R: Leia o anexo de conteúdo programático do edital, no item de Legislação ou de Conhecimentos Específicos do seu cargo.
+P: Cargo de nível médio cobra lei municipal?
+R: Depende do edital. Em Osasco, 3 dos 5 cargos cobram normas locais; em Paranaguá, o Anexo II do nível médio lista só normas federais.
+P: A legislação federal basta para passar?
+R: Ninguém pode prometer isso. Ela cobre apenas o que o edital listar: confira o conteúdo programático e estude as normas que ele citar.
+
+## O que cai da Lei de Acesso à Informação (Lei 12.527/2011) em concursos municipais?
+URL: https://araujo19con.github.io/questaodiaria/legislacao-federal-concursos-municipais/lei-12527-2011-lei-de-acesso-a-informacao/
+Atualizado em: 2026-12-10
+Lei de Acesso à Informação (Lei 12.527/2011) para concursos municipais: transparência ativa, prazos de 20 e 10 dias, graus de sigilo e dados pessoais.
+
+Seções: Regras mais cobradas, com o artigo | Perguntas frequentes | Material completo: Legislação Federal Base para Concursos Municipais | Mais conteúdo grátis
+P: Qual o prazo para o órgão responder a um pedido de acesso à informação?
+R: 20 dias, prorrogáveis por mais 10 mediante justificativa expressa (Lei 12.527/2011, art. 11).
+P: Quais os graus de sigilo da Lei de Acesso à Informação?
+R: Ultrassecreto (25 anos), secreto (15 anos) e reservado (5 anos), conforme o art. 24.
+P: Preciso explicar por que quero a informação?
+R: Não. São vedadas exigências sobre os motivos da solicitação (art. 10, § 3º).
+
+## O que cai da Lei 13.460/2017, de Defesa do Usuário de Serviços Públicos, e quais são os prazos de vigência?
+URL: https://araujo19con.github.io/questaodiaria/legislacao-federal-concursos-municipais/lei-13460-2017-defesa-do-usuario-de-servicos-publicos/
+Atualizado em: 2026-12-10
+Lei 13.460/2017 para concursos municipais: manifestações, ouvidoria, 30 dias, Conselho de Usuários e os prazos de vigência de 360, 540 e 720 dias.
+
+Seções: Regras mais cobradas, com o artigo | Perguntas frequentes | Material completo: Legislação Federal Base para Concursos Municipais | Mais conteúdo grátis
+P: Quais os prazos de vigência da Lei 13.460/2017 para os Municípios?
+R: 540 dias para os de 100 mil a 500 mil habitantes e 720 dias para os com menos de 100 mil (art. 25). Para os com mais de 500 mil, 360 dias.
+P: Quais são os tipos de manifestação da Lei 13.460/2017?
+R: Reclamação, denúncia, sugestão, elogio e solicitação de providência (art. 9º).
+P: Qual o prazo da decisão final da ouvidoria?
+R: 30 dias, prorrogáveis uma única vez, de forma justificada, por igual período.
+
+## O que cai da LGPD (Lei 13.709/2018) em concursos de câmaras e prefeituras?
+URL: https://araujo19con.github.io/questaodiaria/legislacao-federal-concursos-municipais/lei-13709-2018-lgpd-no-servico-publico/
+Atualizado em: 2026-12-10
+LGPD (Lei 13.709/2018) para concursos municipais: princípios, dado pessoal e sensível, controlador, operador, encarregado, direitos do titular e Poder Público.
+
+Seções: Regras mais cobradas, com o artigo | Perguntas frequentes | Material completo: Legislação Federal Base para Concursos Municipais | Mais conteúdo grátis
+P: Quais são os princípios da LGPD?
+R: Finalidade, adequação, necessidade, livre acesso, qualidade dos dados, transparência, segurança, prevenção, não discriminação e responsabilização e prestação de contas (art. 6º).
+P: Qual a diferença entre controlador e operador na LGPD?
+R: O controlador toma as decisões sobre o tratamento; o operador realiza o tratamento em nome do controlador (art. 5º).
+P: O Poder Público precisa indicar um encarregado?
+R: Sim. O art. 23 exige que o ente informe as hipóteses de tratamento e indique um encarregado.
+
+## O que cai da Lei 14.133/2021, a Lei de Licitações e Contratos, em concursos municipais?
+URL: https://araujo19con.github.io/questaodiaria/legislacao-federal-concursos-municipais/lei-14133-2021-licitacoes-e-contratos/
+Atualizado em: 2026-12-10
+Lei 14.133/2021 para concursos municipais: princípios, fases, modalidades, dispensa por valor, aditivos de 25%, sanções e as três linhas de defesa.
+
+Seções: Regras mais cobradas, com o artigo | Perguntas frequentes | Material completo: Legislação Federal Base para Concursos Municipais | Mais conteúdo grátis
+P: Qual a ordem das fases da licitação na Lei 14.133/2021?
+R: Preparatória, divulgação do edital, apresentação de propostas e lances, julgamento, habilitação, recursal e homologação (art. 17).
+P: Quais são as modalidades de licitação da Lei 14.133/2021?
+R: Pregão, concorrência, concurso, leilão e diálogo competitivo (art. 28). Convite e tomada de preços deixaram de existir.
+P: Qual o limite de acréscimo nos contratos?
+R: 25% do valor inicial atualizado, e 50% em reforma de edifício ou de equipamento (art. 125).
+
+## O que cai da Lei 4.320/1964, de normas gerais de Direito Financeiro, em concursos municipais?
+URL: https://araujo19con.github.io/questaodiaria/legislacao-federal-concursos-municipais/lei-4320-1964-normas-gerais-de-direito-financeiro/
+Atualizado em: 2026-12-10
+Lei 4.320/1964 para concursos municipais: princípios orçamentários, receitas e despesas, exercício financeiro, empenho, liquidação e pagamento.
+
+Seções: Regras mais cobradas, com o artigo | Perguntas frequentes | Material completo: Legislação Federal Base para Concursos Municipais | Mais conteúdo grátis
+P: Qual a ordem dos estágios da despesa pública?
+R: Empenho, liquidação e pagamento (Lei 4.320/1964, arts. 58, 63 e 62).
+P: O que são restos a pagar?
+R: Despesas empenhadas, mas não pagas até 31 de dezembro (art. 36), distinguindo-se as processadas das não processadas.
+P: Quais são os princípios orçamentários do art. 2º?
+R: Unidade, universalidade e anualidade.
+
+## O que cai da Lei 8.159/1991, a Política Nacional de Arquivos, e o que está revogado?
+URL: https://araujo19con.github.io/questaodiaria/legislacao-federal-concursos-municipais/lei-8159-1991-politica-nacional-de-arquivos/
+Atualizado em: 2026-12-10
+Lei 8.159/1991 para concursos municipais: gestão documental, arquivos correntes, intermediários e permanentes, eliminação, CONARQ e o art. 22 revogado.
+
+Seções: Regras mais cobradas, com o artigo | O que está revogado | Perguntas frequentes | Material completo: Legislação Federal Base para Concursos Municipais | Mais conteúdo grátis
+P: Quais são as idades dos arquivos na Lei 8.159/1991?
+R: Correntes, intermediários e permanentes (art. 8º).
+P: O art. 22 da Lei 8.159/1991 está em vigor?
+R: Não. Foi revogado pela Lei 12.527/2011, a Lei de Acesso à Informação.
+P: Os documentos permanentes podem ser alienados?
+R: Não. São inalienáveis e imprescritíveis (art. 10).
+
+## O que cai da Lei de Responsabilidade Fiscal (LC 101/2000) em concursos de câmaras e prefeituras?
+URL: https://araujo19con.github.io/questaodiaria/legislacao-federal-concursos-municipais/lei-complementar-101-2000-lei-de-responsabilidade-fiscal/
+Atualizado em: 2026-12-10
+Lei de Responsabilidade Fiscal (LC 101/2000) para concursos municipais: limites de pessoal, limite prudencial, fim de mandato, relatórios e transparência.
+
+Seções: Regras mais cobradas, com o artigo | Perguntas frequentes | Material completo: Legislação Federal Base para Concursos Municipais | Mais conteúdo grátis
+P: Qual o limite de despesa com pessoal dos Municípios?
+R: 60% da receita corrente líquida (LC 101/2000, art. 19).
+P: De quanto em quanto tempo saem o RREO e o RGF?
+R: O RREO é bimestral e o RGF é quadrimestral, ambos publicados até 30 dias após o encerramento do período (arts. 52 e 55).
+P: O que é o limite prudencial?
+R: 95% do limite legal de despesa com pessoal; ultrapassado, ficam vedados reajuste, criação de cargo, provimento e hora extra, com as ressalvas legais (art. 22).
+
+## Qual o limite de despesa com pessoal da Câmara Municipal pela Lei de Responsabilidade Fiscal?
+URL: https://araujo19con.github.io/questaodiaria/legislacao-federal-concursos-municipais/limite-despesa-pessoal-camara-municipal-lrf/
+Atualizado em: 2026-12-10
+Qual o limite de despesa com pessoal do Legislativo municipal pela LRF: 60% da RCL no Município, 6% para a Câmara, 54% para o Executivo e limite prudencial.
+
+Seções: Os números, com o artigo | Perguntas frequentes | Material completo: Legislação Federal Base para Concursos Municipais | Mais conteúdo grátis
+P: Qual o limite de gasto com pessoal do Legislativo municipal?
+R: 6% da receita corrente líquida do Município (LC 101/2000, art. 20).
+P: Quanto o Município pode gastar com pessoal no total?
+R: 60% da receita corrente líquida (art. 19).
+P: O que acontece ao passar de 95% do limite?
+R: Entra o limite prudencial do art. 22, com vedações como reajuste, criação de cargo e provimento, ressalvados os casos legais.
+
+## Quais trechos de legislação federal estão desatualizados em muito material de estudo?
+URL: https://araujo19con.github.io/questaodiaria/legislacao-federal-concursos-municipais/redacao-desatualizada-em-material-de-legislacao/
+Atualizado em: 2026-12-10
+Três trechos de legislação federal que material desatualizado ainda cobra errado: art. 37, XVI, b da CF, art. 25 da Lei 13.460/2017 e art. 22 da Lei 8.159/1991.
+
+Seções: O que mudou, trecho a trecho | Como conferir qualquer dispositivo | Perguntas frequentes | Material completo: Legislação Federal Base para Concursos Municipais | Mais conteúdo grátis
+P: O art. 22 da Lei 8.159/1991 ainda vale?
+R: Não. Foi revogado pela Lei 12.527/2011.
+P: A Emenda Constitucional 138/2025 mudou a acumulação de cargos?
+R: Sim, na alínea "b" do inciso XVI do art. 37: professor com outro cargo de qualquer natureza.
+P: Os prazos do art. 25 da Lei 13.460/2017 são em anos?
+R: Não. São 360, 540 e 720 dias.
 
 ## MEI 2027: o que muda com a LC 238/2026 (limite, empregados e remissão)
 URL: https://araujo19con.github.io/questaodiaria/mei-2027/
@@ -3350,7 +3563,7 @@ R: Até 2 dias úteis da ciência oficial dos fatos; a autoridade despacha em at
 
 ## Quando é a prova do concurso da Polícia Militar e Corpo de Bombeiros Militar de Pernambuco?
 URL: https://araujo19con.github.io/questaodiaria/militares-pe/data-da-prova/
-Atualizado em: 2026-12-08
+Atualizado em: 2026-12-10
 Data, banca e legislação da prova da Militares de PE (21/02/2027, Instituto AOCP). Veja o conteúdo grátis e o resumo do material.
 
 Seções: Conteúdo grátis sobre a Militares de PE | Perguntas frequentes
@@ -3402,6 +3615,25 @@ Atualizado em: 2026-10-17
 Penas e medidas administrativas do Código Disciplinar dos Militares de Pernambuco (Lei 11.817/2000, arts. 27 a 44), para o Instituto AOCP.
 
 Seções: 2.4 Penas e medidas administrativas (CD, arts. 27 a 31) | 2.5 Aplicação, cumprimento e modificação das penas (CD, arts. 32 a 44) | Quer o resumo completo e as questões comentadas? | Mais conteúdo grátis de Militares de PE
+
+## Existe simulado para o concurso da Polícia Militar e Corpo de Bombeiros Militar de Pernambuco?
+URL: https://araujo19con.github.io/questaodiaria/militares-pe/simulados-finais/
+Atualizado em: 2026-12-09
+Simulado de legislação para a prova da Militares de PE (Instituto AOCP), com formato, preço de R$ 14,90 e como se compara ao material completo.
+
+Seções: Conteúdo grátis sobre a Militares de PE | Perguntas frequentes
+P: Existe simulado para o concurso da Polícia Militar e Corpo de Bombeiros Militar de Pernambuco?
+R: Sim. O Simulados Finais Militares de PE reúne 40 questões de legislação com gabarito comentado, em estilo Instituto AOCP. Custa R$ 14,90 e a prova do concurso está marcada para 21/02/2027 (PM) e 28/02/2027 (CBM), conforme os dados que conferimos.
+P: Quantas questões tem o Simulados Finais Militares de PE e qual o formato?
+R: O produto reúne 40 questões de legislação com gabarito comentado, em estilo Instituto AOCP.
+P: Quanto custa e tem garantia?
+R: O Simulados Finais custa R$ 14,90, com 7 dias de garantia pela Hotmart.
+P: Qual a diferença entre o simulado e o material de legislação da Militares de PE?
+R: O simulado serve para treinar em questões perto da prova. O material de legislação (R$ 19,90) traz o resumo das normas: Lei 6.783/1974 (Estatuto) e Lei 11.817/2000 (Código Disciplinar), com Decreto 50.014/2020 e Lei 15.187/2013, em questões inéditas no estilo AOCP.
+P: Quando é a prova da Militares de PE e qual a banca?
+R: A prova está marcada para 21/02/2027 (PM) e 28/02/2027 (CBM), organizada pela banca Instituto AOCP. Confirme sempre no edital e nos avisos oficiais.
+P: Este material é oficial?
+R: Não. É um material independente, sem vínculo com o órgão ou com a banca, e não garante aprovação.
 
 ## Transgressões e penas no Código Disciplinar dos Militares de PE
 URL: https://araujo19con.github.io/questaodiaria/militares-pe/transgressoes-penas-codigo-disciplinar-militares-pe/
@@ -3481,10 +3713,10 @@ Seções: Cronograma semana a semana | Como encaixar na sua rotina | Quer o mate
 
 ## Legislação PMAL e CBMAL 2027: Estatuto PMAL atualizado e itens Certo/Errado
 URL: https://araujo19con.github.io/questaodiaria/pmal-cbmal/
-Atualizado em: 2026-12-08
+Atualizado em: 2026-12-10
 Estatuto PMAL atualizado até 2024, RDPM, Lei 14.751/2023 e promoções do CBMAL: 10 itens Certo/Errado grátis e comentados (Cebraspe 2027). Amostra em PDF.
 
-Seções: O que vem no material | Concurso PMAL e CBMAL 2027: a legislação específica | Estatuto PMAL atualizado e o que mais cai | O que diz o edital | Revisão em vídeo | Material: Legislação PMAL e CBMAL 2027 (Cebraspe) | Como funciona a compra | 10 itens grátis de legislação PMAL e CBMAL (Certo ou Errado), comentados | Amostra grátis em PDF | Plano de estudos até a prova | Conteúdo grátis de PMAL e CBMAL | E o Português da prova? | Quer treinar com simulados? | Perguntas frequentes | Outros materiais de legislação | Salve esta imagem no Pinterest
+Seções: O que vem no material | Concurso PMAL e CBMAL 2027: a legislação específica | Estatuto PMAL atualizado e o que mais cai | O que diz o edital | Revisão em vídeo | Material: Legislação PMAL e CBMAL 2027 (Cebraspe) | Como funciona a compra | 10 itens grátis de legislação PMAL e CBMAL (Certo ou Errado), comentados | Amostra grátis em PDF | Plano de estudos até a prova | Conteúdo grátis de PMAL e CBMAL | E o Português da prova? | Quer treinar com simulados? | Perguntas frequentes | Outros materiais de legislação | Salve esta imagem no Pinterest | Situações de busca deste concurso
 P: Serve para o CBMAL?
 R: Sim. Inclui as Leis 6.514 e 6.544/2004 e a Lei 14.751/2023, que vale para PM e CBM.
 P: Os itens são de provas anteriores?
@@ -3505,6 +3737,21 @@ Resumo da Lei de Abuso de Autoridade para policiais (Cebraspe): dolo específico
 
 Seções: Elemento subjetivo: o "dolo específico" (art. 1º) | Quem pode cometer (art. 2º) | Ação penal e efeitos da condenação (arts. 3º a 8º) | Crimes que mais interessam ao policial | Treine no estilo Cebraspe | E a legislação estadual do edital? | Mais conteúdo grátis de PMAL e CBMAL
 
+## O que cai na prova da PMAL: legislação e disciplinas do edital?
+URL: https://araujo19con.github.io/questaodiaria/pmal-cbmal/conteudo-programatico/
+Atualizado em: 2026-12-10
+Conteúdo programático da PMAL (Cebraspe): estrutura da prova de Certo ou Errado e as 18 leis de Legislação do Soldado, conforme o edital.
+
+Seções: Estrutura da prova | Soldado do Quadro de Praças: Conhecimentos Específicos | Soldado: Conhecimentos Básicos | Oficial de Estado-Maior | Perguntas frequentes | Veja também
+P: O que cai na prova da PMAL: legislação e disciplinas do edital?
+R: A prova objetiva da PMAL (Cebraspe) tem 50 itens de Conhecimentos Básicos e 70 de Conhecimentos Específicos, julgados como Certo ou Errado. A Legislação pertinente à atuação do policial militar inclui o Estatuto dos Policiais Militares (Lei Estadual nº 5.346/1992) e o Regulamento Disciplinar (Decreto Estadual nº 37.042/1996).
+P: Qual o formato da prova da PMAL?
+R: Itens de Certo ou Errado: 50 de Conhecimentos Básicos e 70 de Conhecimentos Específicos, com 4 horas e 30 minutos de duração (itens 7.1, 7.2 e 8.2 do edital).
+P: A PMAL cobra o Estatuto dos Policiais Militares?
+R: Sim. A Lei Estadual nº 5.346/1992 é o primeiro item da Legislação pertinente à atuação do policial militar de Alagoas, para Soldado e para Oficial.
+P: O conteúdo pode mudar?
+R: Sim, por retificação do edital. Confira sempre o edital e os avisos oficiais do Cebraspe.
+
 ## Crimes hediondos (Lei 8.072/1990) atualizada até 2026 para a PM-AL
 URL: https://araujo19con.github.io/questaodiaria/pmal-cbmal/crimes-hediondos-lei-8072-pm-al/
 Atualizado em: 2026-11-26
@@ -3514,10 +3761,10 @@ Seções: Rol do art. 1º (consumados ou tentados, do Código Penal) | Também s
 
 ## Quando é a prova do concurso da Polícia Militar e Corpo de Bombeiros Militar de Alagoas?
 URL: https://araujo19con.github.io/questaodiaria/pmal-cbmal/data-da-prova/
-Atualizado em: 2026-12-08
+Atualizado em: 2026-12-10
 Data, banca e legislação da prova da PMAL e CBMAL (17/01/2027, Cebraspe). Veja o conteúdo grátis e o resumo do material.
 
-Seções: Conteúdo grátis sobre a PMAL e CBMAL | Perguntas frequentes
+Seções: Conteúdo grátis sobre a PMAL e CBMAL | Perguntas frequentes | Situações de busca deste concurso
 P: Quando é a prova do concurso da Polícia Militar e Corpo de Bombeiros Militar de Alagoas?
 R: A prova do concurso da Polícia Militar e Corpo de Bombeiros Militar de Alagoas está marcada para 17/01/2027 (domingo), organizada pela banca Cebraspe, conforme os dados que conferimos. Confirme sempre no edital.
 P: Qual banca organiza o concurso da Polícia Militar e Corpo de Bombeiros Militar de Alagoas?
@@ -3540,6 +3787,36 @@ Atualizado em: 2026-11-26
 Resumo do Estatuto dos Policiais Militares de Alagoas (Lei 5.346/1992) com as alterações de 2017 a 2024: conceitos, generalidades e ingresso, para o Cebraspe.
 
 Seções: 1.0 Quadro das alterações 2017–2024 ⚠️ | 1.1 Generalidades e conceitos (arts. 1º a 6º) | 1.2 Ingresso (arts. 7º e 8º) | Revisão em vídeo | Quer o resumo completo e as questões comentadas? | Mais conteúdo grátis de PMAL e CBMAL
+
+## Quando sai o gabarito da PMAL e do CBMAL e como recorrer?
+URL: https://araujo19con.github.io/questaodiaria/pmal-cbmal/gabarito-e-recurso/
+Atualizado em: 2026-12-10
+Datas previstas do gabarito preliminar e do recurso da PMAL (prova em 17/01/2027) e do CBMAL (24/01/2027), com as regras de recurso do edital.
+
+Seções: PMAL (prova em 17/01/2027) | CBMAL (prova em 24/01/2027) | Regras do recurso (edital da PMAL, item 15) | Perguntas frequentes | Veja também
+P: Quando sai o gabarito da PMAL e do CBMAL e como recorrer?
+R: Pelo cronograma previsto, a consulta ao gabarito preliminar da PMAL começa em 19/01/2027, às 19h, e o recurso é de 20/01 a 26/01/2027. No CBMAL a consulta é de 26/01 a 02/02/2027 e o recurso de 27/01 a 02/02/2027.
+P: Posso recorrer do gabarito definitivo?
+R: Não. O edital da PMAL diz que não cabe recurso contra o gabarito oficial definitivo (item 15.1, f).
+P: Onde faço o recurso?
+R: Pelo Sistema Eletrônico de Interposição de Recurso, na página do concurso no site do Cebraspe. Recurso por e-mail ou correio não é aceito.
+P: As datas podem mudar?
+R: Sim. O cronograma é previsto e só vale como definitivo o que o Cebraspe publicar em edital.
+
+## Qual o valor e o prazo da inscrição do concurso da PMAL e do CBMAL?
+URL: https://araujo19con.github.io/questaodiaria/pmal-cbmal/inscricao-e-taxa/
+Atualizado em: 2026-12-10
+Taxa, prazos de inscrição e de pagamento dos concursos da PMAL (530 vagas) e do CBMAL (172 vagas), banca Cebraspe, conforme os editais.
+
+Seções: Os dois concursos lado a lado | Como era o pagamento | Regras de inscrição (edital da PMAL) | Remuneração informada pelo Cebraspe | Perguntas frequentes | Veja também
+P: Qual o valor e o prazo da inscrição do concurso da PMAL e do CBMAL?
+R: A taxa é de R$ 150,00 nos dois concursos, ambos organizados pelo Cebraspe. As inscrições da PMAL foram de 14/09 a 16/10/2026 e as do CBMAL de 18/09 a 26/10/2026, já encerradas.
+P: Qual a banca da PMAL e do CBMAL?
+R: O Cebraspe, em www.cebraspe.org.br/concursos/PM_AL_26 (PMAL) e www.cebraspe.org.br/concursos/CBM_AL_26 (CBMAL).
+P: As inscrições ainda estão abertas?
+R: Não: terminaram em 16/10/2026 (PMAL) e 26/10/2026 (CBMAL).
+P: Dá para pagar a inscrição por Pix?
+R: Não. O edital da PMAL diz que só vale boleto bancário e que Pix não é aceito.
 
 ## Juizados Especiais Criminais (Lei 9.099/1995) para a PM-AL: resumo
 URL: https://araujo19con.github.io/questaodiaria/pmal-cbmal/juizados-especiais-criminais-lei-9099-pm-al/
@@ -3575,6 +3852,21 @@ Atualizado em: 2026-11-26
 Resumo da Lei 14.751/2023 para concursos de PM e Bombeiro: princípios, competências, organização, hierarquia, ingresso, garantias e vedações.
 
 Seções: 3.1 Natureza, princípios e diretrizes (arts. 1º a 4º) | 3.2 Competências (arts. 5º a 8º) | 3.3 Organização, efetivos e hierarquia (arts. 9º a 12) | 3.4 Ingresso, carreira, quadros e ensino (arts. 13 a 16) | 3.5 Material, garantias e vedações (arts. 17 a 23) | 3.6 Convocação, mobilização e comando (arts. 24 a 30) | 3.7 Disposições finais (arts. 31 a 44) | 3.8 Estatuto x Lei Orgânica: diferenças que viram pegadinha | Quer o resumo completo e as questões comentadas? | Mais conteúdo grátis de PMAL e CBMAL
+
+## Onde e a que horas é a prova da PMAL e do CBMAL?
+URL: https://araujo19con.github.io/questaodiaria/pmal-cbmal/local-e-horario-da-prova/
+Atualizado em: 2026-12-10
+Cidades, turnos e como consultar o local da prova da PMAL (17/01/2027) e do CBMAL (24/01/2027), conforme os editais do Cebraspe.
+
+Seções: Datas e cidades | Como descobrir o local | Turno e duração na PMAL | Perguntas frequentes | Veja também
+P: Onde e a que horas é a prova da PMAL e do CBMAL?
+R: As provas são em Arapiraca/AL ou Maceió/AL, conforme a cidade escolhida na inscrição: PMAL em 17/01/2027 e CBMAL em 24/01/2027. O local individual sai por consulta no site do Cebraspe, em edital previsto para 30/12/2026 (PMAL) e 08/01/2027 (CBMAL).
+P: Onde vejo o local da minha prova?
+R: Na página do concurso no site do Cebraspe, por busca individual, depois do edital de locais.
+P: Posso trocar a cidade de prova?
+R: Só durante o período de inscrição. Depois do fim do prazo, a inscrição paga ou isenta não pode mais ser alterada (itens 6.4.1.3 e 6.4.1.4 do edital da PMAL).
+P: Que turno é a prova do Soldado da PMAL?
+R: O turno da tarde. O Oficial de Estado-Maior faz a prova de manhã.
 
 ## Organização criminosa (Lei 12.850/2013) para o concurso da PM-AL
 URL: https://araujo19con.github.io/questaodiaria/pmal-cbmal/organizacao-criminosa-lei-12850-pm-al/
@@ -3632,7 +3924,7 @@ Seções: Quer o resumo completo e as questões comentadas? | Mais conteúdo gr�
 
 ## Concursos de Polícia Militar e Bombeiros: legislação e itens
 URL: https://araujo19con.github.io/questaodiaria/policia-militar/
-Atualizado em: 2026-12-08
+Atualizado em: 2026-12-10
 Concurso de Polícia Militar e Corpo de Bombeiros: Estatuto, regulamento disciplinar, Lei 14.751/2023 e legislação penal especial em resumos e itens Certo/Errado.
 
 Seções: Escolha o concurso | Provas por data | Páginas de apoio (resumos e artigos grátis) | Outros temas

@@ -564,7 +564,7 @@ URL: https://araujo19con.github.io/questaodiaria/calendario-de-provas-concursos-
 Atualizado em: 2026-12-10
 Datas das provas de 22 concursos de dezembro de 2026 a abril de 2027 (Câmaras Municipais, Guardas, Tribunais, PM): banca, cidade e questões grátis de legislação.
 
-Seções: Dezembro de 2026 | Janeiro de 2027 | Fevereiro de 2027 | Março de 2027 | Questões por banca | Por tema | Processo unificado em todo o país | Polícia Civil de Pernambuco
+Seções: Dezembro de 2026 | Janeiro de 2027 | Fevereiro de 2027 | Março de 2027 | Questões por banca | Por tema | Processo unificado em todo o país | Polícia Civil de Pernambuco | Mais provas de câmaras
 
 ## Legislação Câmara de Cachoeiro de Itapemirim 2027: Lei Orgânica, Regimento Interno e Estatuto
 URL: https://araujo19con.github.io/questaodiaria/camara-cachoeiro-de-itapemirim/
@@ -2160,6 +2160,28 @@ R: Em 30 dias do recebimento, pela redação atual do art. 43, § 4º, da Lei Or
 P: Qual o prazo da urgência pedida pelo Prefeito?
 R: 45 dias (Lei Orgânica, art. 42, § 1º; Regimento, art. 340).
 
+## Quando é a prova do concurso da Câmara Municipal de Santa Rita do Sapucaí/MG?
+URL: https://araujo19con.github.io/questaodiaria/camara-santa-rita-do-sapucai/data-da-prova/
+Atualizado em: 2026-12-10
+Data da prova do concurso da Câmara de Santa Rita do Sapucaí/MG (28/02/2027), banca IDEAP, período de inscrição, taxa e cronograma do edital nº 01/2026.
+
+Seções: Cronograma do edital nº 01/2026 | Cargo de Assistente Administrativo | Material de estudo: Legislação Federal Base para Concursos Municipais | Perguntas frequentes | Veja também
+P: Qual é a banca do concurso da Câmara de Santa Rita do Sapucaí?
+R: O Instituto IDEAP, que recebe as inscrições em www.institutoideap.org.br, conforme o edital nº 01/2026.
+P: Até quando vão as inscrições do concurso da Câmara de Santa Rita do Sapucaí?
+R: Até 26/01/2027, pela internet ou presencialmente no CAC; o boleto vence em 27/01/2027, segundo o cronograma do edital.
+
+## Quais leis federais caem no concurso da Câmara de Santa Rita do Sapucaí/MG para Assistente Administrativo?
+URL: https://araujo19con.github.io/questaodiaria/camara-santa-rita-do-sapucai/leis-federais-assistente-administrativo/
+Atualizado em: 2026-12-10
+Quais leis federais o edital 01/2026 da Câmara de Santa Rita do Sapucaí/MG cobra do Assistente Administrativo, com os artigos e a prova de 28/02/2027.
+
+Seções: O que o edital pede de Assistente Administrativo | O que é federal e o que é municipal neste cargo | Como usar isto no estudo | Material de estudo: Legislação Federal Base para Concursos Municipais | Perguntas frequentes | Veja também
+P: A Lei 14.133/2021 cai no concurso da Câmara de Santa Rita do Sapucaí?
+R: Sim, para Assistente Administrativo: o edital pede os arts. 5º ao 17 e 18 a 32 da Lei Federal 14.133, de 1º de abril de 2021, em Conhecimentos Específicos (Anexo II).
+P: A Lei de Improbidade cai no concurso da Câmara de Santa Rita do Sapucaí?
+R: Sim. O programa do Assistente Administrativo cita a Lei de Improbidade Administrativa (Lei nº 8.429/1992). Ela não faz parte do material Legislação Federal Base.
+
 ## Legislação Câmara de São Francisco do Sul 2027: Lei Orgânica, Regimento Interno e Estatuto
 URL: https://araujo19con.github.io/questaodiaria/camara-sao-francisco-do-sul/
 Atualizado em: 2026-12-08
@@ -2316,6 +2338,28 @@ P: Qual o prazo da licença do Vereador para interesse particular?
 R: Até 120 dias por sessão legislativa, sem remuneração, e nunca inferior a 30 dias (Lei Orgânica, art. 34, II e § 4º).
 P: Quantas faltas levam à perda do mandato?
 R: Faltar à terça parte das sessões ordinárias de cada sessão legislativa, salvo licença ou missão oficial, ou a cinco Sessões Ordinárias consecutivas sem estar licenciado (Lei Orgânica, art. 33, IV e V).
+
+## Quando é a prova do concurso da Câmara Municipal de Serranos/MG?
+URL: https://araujo19con.github.io/questaodiaria/camara-serranos/data-da-prova/
+Atualizado em: 2026-12-10
+Data da prova do concurso da Câmara de Serranos/MG (17/01/2027), banca Instituto DOM, período de inscrição, taxa de R$ 100 e cronograma completo do edital.
+
+Seções: Cronograma do edital nº 001/2026 | Cargo de Agente Administrativo | Material de estudo: Legislação Federal Base para Concursos Municipais | Perguntas frequentes | Veja também
+P: Qual é a banca do concurso da Câmara de Serranos?
+R: O Instituto DOM, que recebe as inscrições em www.institutodom.com, conforme o Edital do Concurso Público nº 001/2026.
+P: Quanto custa a inscrição para Agente Administrativo na Câmara de Serranos?
+R: R$ 100,00, valor do nível médio na Tabela 1 do edital. O nível superior paga R$ 140,00.
+
+## Quais leis federais caem no concurso da Câmara de Serranos/MG para Agente Administrativo?
+URL: https://araujo19con.github.io/questaodiaria/camara-serranos/leis-federais-agente-administrativo/
+Atualizado em: 2026-12-10
+Quais leis federais o edital 001/2026 da Câmara de Serranos/MG cobra do Agente Administrativo: 13.460, 14.133, 8.429, LRF, LAI e LGPD. Prova em 17/01/2027.
+
+Seções: O que o edital pede de Agente Administrativo | O que o material Legislação Federal Base cobre neste edital | O que fica fora do material | Material de estudo: Legislação Federal Base para Concursos Municipais | Perguntas frequentes | Veja também
+P: A Lei 14.133/2021 cai no concurso da Câmara de Serranos?
+R: Sim, para Agente Administrativo: o item 4 de Conhecimentos Específicos pede licitações e contratos administrativos pela Lei nº 14.133/2021 (Anexo III do Edital 001/2026).
+P: A LGPD cai no concurso da Câmara de Serranos?
+R: Sim. O item 19 do programa do Agente Administrativo trata da Lei Geral de Proteção de Dados (Lei nº 13.709/2018), com princípios, tratamento no setor público e responsabilidades.
 
 ## Legislação Câmara de Tupaciguara 2026: Regimento Interno e Lei Orgânica
 URL: https://araujo19con.github.io/questaodiaria/camara-tupaciguara/
@@ -3319,6 +3363,25 @@ R: Não: o parágrafo único do art. 35 diz que a sanção de censura não pode 
 P: Qual o valor da multa disciplinar da OAB?
 R: Entre o valor de uma anuidade e o seu décuplo, cumulativa com censura ou suspensão quando houver circunstâncias agravantes (art. 39).
 
+## Existe simulado de Ética para a 1ª fase do Exame de Ordem?
+URL: https://araujo19con.github.io/questaodiaria/etica-oab/simulados-finais/
+Atualizado em: 2026-12-10
+Simulados Finais Ética para a OAB: 40 questões de múltipla escolha no estilo FGV sobre o Estatuto da Advocacia, por R$ 14,90.
+
+Seções: Perguntas frequentes
+P: Existe simulado de Ética para a 1ª fase do Exame de Ordem?
+R: Sim. O Simulados Finais Ética para a OAB reúne 2 simulados de 20 questões de múltipla escolha, no estilo FGV, sobre o Estatuto da Advocacia (Lei 8.906/1994), com gabarito comentado e o trecho da lei em cada resposta. Custa R$ 14,90 e a prova está marcada para 10/01/2027, conforme os dados que conferimos.
+P: O simulado cobre o Código de Ética e Disciplina?
+R: Não. Os 40 itens cobrem o Estatuto da Advocacia e da OAB (Lei 8.906/1994), com o texto literal da lei no gabarito comentado. O resumo do Código de Ética e Disciplina está no material Ética para a OAB.
+P: Quantas questões tem e qual o formato?
+R: 40 questões de múltipla escolha com quatro alternativas, divididas em 2 simulados de 20, com gabarito comentado.
+P: Quanto custa e tem garantia?
+R: O Simulados Finais custa R$ 14,90, com 7 dias de garantia pela Hotmart.
+P: Qual a diferença para o material Ética para a OAB?
+R: O material (R$ 19,90) traz o resumo do Estatuto e do Código de Ética e 60 questões comentadas. O simulado traz 40 questões novas, de outros dispositivos, para treinar em volume perto da prova.
+P: Este material é oficial?
+R: Não. É um material independente, sem vínculo com a OAB ou com a FGV, e não garante aprovação.
+
 ## Sociedade de advogados, associação e advogado empregado (arts. 15 a 21)
 URL: https://araujo19con.github.io/questaodiaria/etica-oab/sociedade-de-advogados-oab/
 Atualizado em: 2026-10-18
@@ -3886,7 +3949,7 @@ URL: https://araujo19con.github.io/questaodiaria/legislacao-federal-concursos-mu
 Atualizado em: 2026-12-10
 As 8 leis federais que mais aparecem em concursos de câmaras e prefeituras, 3 questões grátis e as redações revogadas que o material antigo repete.
 
-Seções: As 8 leis do módulo | Três redações que o material antigo ainda repete | 3 questões grátis comentadas | Perguntas frequentes | Material completo: Legislação Federal Base para Concursos Municipais | Cada lei e cada dúvida, em uma página
+Seções: As 8 leis do módulo | Três redações que o material antigo ainda repete | 3 questões grátis comentadas | Perguntas frequentes | Material completo: Legislação Federal Base para Concursos Municipais | Cada lei e cada dúvida, em uma página | Concursos abertos que cobram leis federais
 P: Quais leis federais caem em concursos de câmaras e prefeituras?
 R: As que mais aparecem em cargos administrativos e de controle são o art. 37 da Constituição Federal, a Lei 14.133/2021 (licitações), a Lei 4.320/1964 (orçamento), a Lei Complementar 101/2000 (Responsabilidade Fiscal), a Lei 12.527/2011 (Acesso à Informação), a LGPD (Lei 13.709/2018), a Lei 13.460/2017 (usuários de serviços públicos) e a Lei 8.159/1991 (arquivos).
 P: O que mudou no art. 37, XVI, b da Constituição em 2025?

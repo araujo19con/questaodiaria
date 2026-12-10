@@ -378,6 +378,7 @@ Cada página traz o concurso, a banca e a data da prova; os artigos citados são
   - [Regulamento Geral da OAB: nome oficial completo](https://araujo19con.github.io/questaodiaria/etica-oab/regulamento-geral-oab-nome-oficial/): Nome oficial completo do Regulamento Geral do Estatuto da Advocacia e da OAB, quem o aprovou, onde foi publicado e como o edital do 48º Exame o cobra.
   - [Resultado da 1ª fase da OAB 48: datas previstas](https://araujo19con.github.io/questaodiaria/etica-oab/resultado-primeira-fase-oab-48/): Datas previstas para o resultado preliminar (27/01/2027) e definitivo (10/02/2027) da prova objetiva do 48º Exame de Ordem, e o prazo de recurso do gabarito.
   - [Sanções disciplinares da OAB: quais são (art. 35)](https://araujo19con.github.io/questaodiaria/etica-oab/sancoes-disciplinares-oab-quais-sao/): As quatro sanções disciplinares da OAB (art. 35 da Lei 8.906/1994): censura, suspensão, exclusão e multa, quando cada uma se aplica e a regra de publicidade.
+  - [Simulado de Ética para a OAB 48 (FGV): R$ 14,90](https://araujo19con.github.io/questaodiaria/etica-oab/simulados-finais/): Simulados Finais Ética para a OAB: 40 questões de múltipla escolha no estilo FGV sobre o Estatuto da Advocacia, por R$ 14,90.
   - [Sociedade de advogados e advogado empregado: resumo OAB](https://araujo19con.github.io/questaodiaria/etica-oab/sociedade-de-advogados-oab/): Resumo da sociedade de advogados, sociedade unipessoal e associação (arts. 15 a 17-B) e do advogado empregado (arts. 18 a 21 do Estatuto).
 
 ## Advogados

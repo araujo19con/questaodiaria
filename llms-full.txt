@@ -485,7 +485,7 @@ Seções: Escolha o concurso | Provas por data | Páginas de apoio (resumos e ar
 
 ## Provas da FGV: legislação e questões por concurso
 URL: https://araujo19con.github.io/questaodiaria/bancas/fgv/
-Atualizado em: 2026-12-08
+Atualizado em: 2026-12-10
 Materiais de legislação para provas da FGV (Ética OAB, GCM Salvador): resumos, questões inéditas no estilo da banca e a data de cada prova.
 
 Seções: Escolha o concurso | Provas por data | Páginas de apoio (resumos e artigos grátis) | Outros temas
@@ -554,10 +554,10 @@ R: Não. É uma ferramenta de organização e não garante resultado.
 
 ## Calendário de provas de concursos: dezembro de 2026 a abril de 2027
 URL: https://araujo19con.github.io/questaodiaria/calendario-de-provas-concursos-2027/
-Atualizado em: 2026-12-08
+Atualizado em: 2026-12-10
 Datas das provas de 22 concursos de dezembro de 2026 a abril de 2027 (Câmaras Municipais, Guardas, Tribunais, PM): banca, cidade e questões grátis de legislação.
 
-Seções: Dezembro de 2026 | Janeiro de 2027 | Fevereiro de 2027 | Março de 2027 | Questões por banca | Por tema
+Seções: Dezembro de 2026 | Janeiro de 2027 | Fevereiro de 2027 | Março de 2027 | Questões por banca | Por tema | Processo unificado em todo o país | Polícia Civil de Pernambuco
 
 ## Legislação Câmara de Cachoeiro de Itapemirim 2027: Lei Orgânica, Regimento Interno e Estatuto
 URL: https://araujo19con.github.io/questaodiaria/camara-cachoeiro-de-itapemirim/
@@ -2833,6 +2833,171 @@ Passo a passo para sair das dívidas: listar saldos e juros, parar de criar dív
 
 Seções: 1. Liste todas as dívidas | 2. Pare de criar dívida nova | 3. Renegocie as dívidas mais caras | 4. Escolha a ordem de pagamento | 5. Ache o dinheiro extra no orçamento | 6. Acompanhe todo mês | Use a calculadora grátis | Planilha para Quitar Dívidas (R$ 19,90) | Salve esta imagem no Pinterest
 
+## Como será o processo de escolha de conselheiro tutelar em 2027?
+URL: https://araujo19con.github.io/questaodiaria/conselheiro-tutelar-2027/
+Atualizado em: 2026-12-10
+Guia do processo de escolha de conselheiro tutelar em 2027: data unificada, requisitos, prova, edital, votação e a base do ECA, com fonte oficial.
+
+Seções: Perguntas frequentes | Perguntas deste guia
+P: A eleição do Conselho Tutelar é em 2027?
+R: Sim. A regra do art. 139, § 1º, do ECA leva o próximo processo de escolha ao primeiro domingo de outubro de 2027, dia 3, porque a última eleição presidencial foi em 2026.
+P: Onde fica o edital do meu município?
+R: O edital é publicado pelo CMDCA do município, com antecedência mínima de seis meses (Resolução CONANDA nº 231/2022, art. 7º). Procure no diário oficial e no site da prefeitura.
+
+## Quais são as atribuições do Conselho Tutelar?
+URL: https://araujo19con.github.io/questaodiaria/conselheiro-tutelar-2027/atribuicoes-do-conselho-tutelar/
+Atualizado em: 2026-12-10
+As atribuições do Conselho Tutelar no art. 136 do ECA, inciso por inciso, e o que o conselho não pode fazer sozinho, como afastar a criança da família.
+
+Seções: Principais incisos do art. 136 | O que o conselho não faz sozinho | Perguntas frequentes | Perguntas relacionadas
+P: O Conselho Tutelar pode tirar a criança da família?
+R: Não sozinho. O art. 101, § 2º, do ECA dá competência exclusiva à autoridade judiciária para o afastamento do convívio familiar, ressalvadas medidas emergenciais para proteção de vítimas de violência ou abuso sexual.
+P: O Conselho Tutelar julga processos?
+R: Não. O art. 131 o define como órgão não jurisdicional. Suas decisões só podem ser revistas pela autoridade judiciária, a pedido de quem tenha legítimo interesse (art. 137).
+
+## Como funciona a votação e a propaganda na escolha do Conselho Tutelar?
+URL: https://araujo19con.github.io/questaodiaria/conselheiro-tutelar-2027/como-funciona-a-votacao-e-a-propaganda-no-conselho-tutelar/
+Atualizado em: 2026-12-10
+Voto facultativo e secreto, candidatura individual e regras de propaganda e brindes na escolha do Conselho Tutelar, segundo o ECA e a Resolução 231/2022.
+
+Seções: Quem apura e quem nomeia | Propaganda e brindes | Perguntas frequentes | Perguntas relacionadas
+P: O voto para conselheiro tutelar é obrigatório?
+R: Não. A Resolução CONANDA nº 231/2022 (art. 5º, I) prevê voto facultativo, uninominal e secreto dos eleitores do município ou do Distrito Federal.
+P: Candidato a conselheiro tutelar pode distribuir brindes?
+R: Não. O art. 139, § 3º, do ECA veda doar, oferecer, prometer ou entregar bem ou vantagem pessoal ao eleitor, inclusive brindes de pequeno valor.
+
+## Onde sai o edital do processo de escolha de conselheiro tutelar em 2027?
+URL: https://araujo19con.github.io/questaodiaria/conselheiro-tutelar-2027/edital-de-conselheiro-tutelar-2027/
+Atualizado em: 2026-12-10
+Quem publica o edital do processo de escolha de conselheiro tutelar em 2027, com que antecedência e o que ele deve conter, segundo a Resolução CONANDA 231/2022.
+
+Seções: O que o edital deve prever (art. 7º, § 1º) | Onde procurar | Perguntas frequentes | Perguntas relacionadas
+P: Quem publica o edital do Conselho Tutelar?
+R: O Conselho Municipal dos Direitos da Criança e do Adolescente, que é o responsável pelo processo de escolha (ECA, art. 139; Resolução CONANDA nº 231/2022, art. 7º).
+P: O edital do Conselho Tutelar pode exigir mais que o ECA?
+R: Só o que a lei municipal previr e for compatível com as atribuições do conselho. O art. 7º, § 2º, da Resolução CONANDA nº 231/2022 veda exigir além da lei federal e da legislação local.
+
+## Como funcionam a impugnação e o recurso no processo de escolha do Conselho Tutelar?
+URL: https://araujo19con.github.io/questaodiaria/conselheiro-tutelar-2027/impugnacao-e-recurso-no-processo-de-escolha/
+Atualizado em: 2026-12-10
+Prazo de impugnação de candidaturas ao Conselho Tutelar, quem decide os recursos e quando cabe recurso na prova de conhecimentos, pela Resolução 231/2022.
+
+Seções: Passos previstos na resolução | Recurso na prova de conhecimentos | Perguntas frequentes | Perguntas relacionadas
+P: Quem pode impugnar uma candidatura a conselheiro tutelar?
+R: Qualquer cidadão, em cinco dias contados da publicação da relação de inscritos, segundo o art. 11, § 2º, da Resolução CONANDA nº 231/2022.
+P: Para quem se recorre da decisão da comissão especial?
+R: Para a plenária do Conselho Municipal dos Direitos da Criança e do Adolescente, conforme o art. 11, § 5º, da Resolução CONANDA nº 231/2022.
+
+## Quais medidas o ECA prevê para os pais ou responsável, no art. 129?
+URL: https://araujo19con.github.io/questaodiaria/conselheiro-tutelar-2027/medidas-aplicaveis-aos-pais-art-129/
+Atualizado em: 2026-12-10
+As dez medidas do art. 129 do ECA aplicáveis aos pais ou responsável e a divisão entre as que o Conselho Tutelar aplica (I a VII) e as só judiciais (VIII a X).
+
+Seções: O rol do art. 129 | Afastamento do agressor | Perguntas frequentes | Perguntas relacionadas
+P: O Conselho Tutelar pode advertir os pais?
+R: Sim. A advertência é a medida do art. 129, VII, e o art. 136, II, autoriza o Conselho Tutelar a aplicar as medidas dos incisos I a VII.
+P: Quem decide a perda da guarda?
+R: A autoridade judiciária. Perda da guarda, destituição da tutela e suspensão ou destituição do poder familiar são os incisos VIII a X do art. 129, fora das atribuições do Conselho Tutelar.
+
+## Quais são as medidas de proteção do ECA, no art. 101?
+URL: https://araujo19con.github.io/questaodiaria/conselheiro-tutelar-2027/medidas-de-protecao-do-eca-art-101/
+Atualizado em: 2026-12-10
+As nove medidas de proteção do art. 101 do ECA, quais o Conselho Tutelar aplica (I a VII) e o que só a Justiça decide, como acolhimento e família substituta.
+
+Seções: O rol do art. 101 | O que é do juiz | Perguntas frequentes | Perguntas relacionadas
+P: Quais medidas de proteção o Conselho Tutelar aplica?
+R: As do art. 101, incisos I a VII, conforme o art. 136, I, do ECA. A colocação em família substituta (IX) é decidida pela Justiça.
+P: O acolhimento institucional é privação de liberdade?
+R: Não. O art. 101, § 1º, do ECA diz que o acolhimento institucional e o familiar são medidas provisórias e excepcionais e não implicam privação de liberdade.
+
+## O que cai na prova de conselheiro tutelar?
+URL: https://araujo19con.github.io/questaodiaria/conselheiro-tutelar-2027/o-que-cai-na-prova-de-conselheiro-tutelar/
+Atualizado em: 2026-12-10
+A lei federal não fixa o conteúdo da prova de conselheiro tutelar. Veja o que define o edital e quais artigos do ECA formam a base comum de estudo.
+
+Seções: Base comum para estudar já | O que o edital pode acrescentar | Perguntas frequentes | Perguntas relacionadas
+P: Quais artigos do ECA estudar para conselheiro tutelar?
+R: Comece pelos arts. 131 a 140, que tratam do Conselho Tutelar, e pelos arts. 98 a 102 e 129, das medidas de proteção e das medidas aplicáveis aos pais. O edital do município define o programa efetivo.
+P: Existe conteúdo programático nacional para conselheiro tutelar?
+R: Não. A lei federal fixa a data unificada e as regras gerais do processo, mas o programa de uma eventual prova é definido pelo edital de cada município.
+
+## Quando é a posse do conselheiro tutelar e quem não pode servir junto?
+URL: https://araujo19con.github.io/questaodiaria/conselheiro-tutelar-2027/posse-e-impedimentos-do-conselheiro-tutelar/
+Atualizado em: 2026-12-10
+A posse dos conselheiros tutelares é em 10 de janeiro do ano seguinte à escolha. Veja também quem é impedido de servir no mesmo Conselho, pelo art. 140 do ECA.
+
+Seções: Impedimentos (art. 140) | Perguntas frequentes | Perguntas relacionadas
+P: Em que dia toma posse o conselheiro tutelar?
+R: Em 10 de janeiro do ano subsequente ao processo de escolha, conforme o art. 139, § 2º, do ECA. Para a escolha de outubro de 2027, a data é 10 de janeiro de 2028.
+P: Dois irmãos podem ser conselheiros tutelares no mesmo Conselho?
+R: Não. O art. 140 do ECA impede de servir no mesmo Conselho, entre outros, os irmãos.
+
+## Quando é a eleição do Conselho Tutelar em 2027?
+URL: https://araujo19con.github.io/questaodiaria/conselheiro-tutelar-2027/quando-e-a-eleicao-do-conselho-tutelar-2027/
+Atualizado em: 2026-12-10
+Data unificada do processo de escolha dos conselheiros tutelares em 2027, a data da posse e o prazo mínimo do edital, com base no ECA e na Resolução 231/2022.
+
+Seções: Datas que dá para calcular | O que a data nacional não resolve | Perguntas frequentes | Perguntas relacionadas
+P: Quando foi a última eleição do Conselho Tutelar?
+R: Em 1º de outubro de 2023, o primeiro domingo de outubro do ano seguinte à eleição presidencial de 2022, conforme a regra do art. 139, § 1º, do ECA.
+P: A eleição do Conselho Tutelar é no mesmo dia em todo o Brasil?
+R: Sim. O art. 139, § 1º, do ECA estabelece data unificada em todo o território nacional, a cada quatro anos.
+
+## Quanto ganha um conselheiro tutelar e qual é o mandato?
+URL: https://araujo19con.github.io/questaodiaria/conselheiro-tutelar-2027/quantos-conselheiros-mandato-e-salario-do-conselho-tutelar/
+Atualizado em: 2026-12-10
+O ECA não fixa o salário do conselheiro tutelar: a remuneração vem de lei municipal. Veja o mandato de 4 anos, os 5 membros e os direitos do art. 134.
+
+Seções: Direitos que o ECA garante, qualquer que seja o valor | Perguntas frequentes | Perguntas relacionadas
+P: Qual é o salário de conselheiro tutelar?
+R: O ECA não fixa salário. Cada município define a remuneração por lei, conforme o art. 134. O valor aparece na lei municipal e costuma constar do edital.
+P: Conselheiro tutelar pode ser reeleito?
+R: O art. 132 permite recondução por novos processos de escolha, isto é, o conselheiro precisa participar de um novo processo. A redação anterior falava em uma única recondução.
+
+## Quem organiza e fiscaliza o processo de escolha do Conselho Tutelar?
+URL: https://araujo19con.github.io/questaodiaria/conselheiro-tutelar-2027/quem-organiza-o-processo-de-escolha-do-conselho-tutelar/
+Atualizado em: 2026-12-10
+Quem realiza e quem fiscaliza o processo de escolha dos conselheiros tutelares segundo o art. 139 do ECA e a Resolução 231/2022 do CONANDA.
+
+Seções: Comissão especial | Justiça Eleitoral | Perguntas frequentes | Perguntas relacionadas
+P: A Justiça Eleitoral organiza a eleição do Conselho Tutelar?
+R: Não. O art. 139 do ECA atribui a responsabilidade ao CMDCA, com fiscalização do Ministério Público. A Justiça Eleitoral pode apoiar, mas não conduz o processo.
+P: Quem fiscaliza a escolha dos conselheiros tutelares?
+R: O Ministério Público, conforme o art. 139 do ECA e o art. 5º, III, da Resolução CONANDA nº 231/2022.
+
+## Quem pode ser candidato a conselheiro tutelar?
+URL: https://araujo19con.github.io/questaodiaria/conselheiro-tutelar-2027/quem-pode-ser-candidato-a-conselheiro-tutelar/
+Atualizado em: 2026-12-10
+Requisitos do art. 133 do ECA para candidatura ao Conselho Tutelar e o que a lei local pode exigir a mais, segundo a Resolução CONANDA nº 231/2022.
+
+Seções: O que a lei do município pode acrescentar | Como ler isso na prática | Perguntas frequentes | Perguntas relacionadas
+P: Precisa de ensino médio para ser conselheiro tutelar?
+R: O art. 133 do ECA não exige. A Resolução CONANDA nº 231/2022 (art. 12, § 2º) admite que a lei local exija, no mínimo, o ensino médio completo. Confirme na lei e no edital do seu município.
+P: Candidato precisa morar no município?
+R: Sim. Residir no município é o terceiro requisito do art. 133 do ECA.
+
+## Onde achar um simulado gratuito de conselheiro tutelar com questões do ECA?
+URL: https://araujo19con.github.io/questaodiaria/conselheiro-tutelar-2027/simulado-gratis-eca-conselheiro-tutelar/
+Atualizado em: 2026-12-10
+Simulado gratuito com 12 questões comentadas do ECA e da Resolução CONANDA 231/2022 para quem vai participar do processo de escolha do Conselho Tutelar.
+
+Seções: Perguntas frequentes | Perguntas relacionadas
+P: Existe simulado grátis de conselheiro tutelar?
+R: Sim. Esta página traz 12 questões comentadas e uma amostra gratuita em PDF. São questões de elaboração própria, sobre o ECA e a Resolução CONANDA nº 231/2022.
+P: As questões são de provas de municípios?
+R: Não. São inéditas, escritas a partir do texto do ECA e da resolução, e não reproduzem prova de município nem de banca.
+
+## Tem prova para ser conselheiro tutelar?
+URL: https://araujo19con.github.io/questaodiaria/conselheiro-tutelar-2027/tem-prova-para-conselheiro-tutelar/
+Atualizado em: 2026-12-10
+Quando existe prova de conhecimentos no processo de escolha de conselheiro tutelar, quem a prevê e se ela é eliminatória, segundo a Resolução CONANDA 231/2022.
+
+Seções: Como a resolução trata a prova | Então meu município vai ter prova? | Perguntas frequentes | Perguntas relacionadas
+P: A prova de conselheiro tutelar é eliminatória?
+R: Quando existe, sim: a Resolução CONANDA nº 231/2022 (art. 12, § 3º) dá à prova de conhecimentos caráter eliminatório, com prazo para recurso à comissão especial.
+P: A prova de conselheiro tutelar é igual em todo o país?
+R: Não. Cada município decide, por lei e por edital, se haverá prova e qual será o conteúdo. A data da votação é que é única no país.
+
 ## Contrato simples para pessoa física e MEI: checklist do que não pode faltar
 URL: https://araujo19con.github.io/questaodiaria/contratos-pf-mei-checklist/
 Atualizado em: 2026-11-08
@@ -2849,10 +3014,10 @@ Seções: Perguntas frequentes sobre este tema
 
 ## Ética para a OAB (48º Exame): questões comentadas do Estatuto e do Código de Ética
 URL: https://araujo19con.github.io/questaodiaria/etica-oab/
-Atualizado em: 2026-12-08
+Atualizado em: 2026-12-10
 Ética para a 1ª fase do 48º Exame de Ordem (FGV): 10 questões grátis comentadas do Estatuto da OAB e do Código de Ética, atualizados até 2026.
 
-Seções: O que vem no material | 48º Exame de Ordem: por que Ética decide a 1ª fase | O que cai de Ética na OAB | Revisão em vídeo | Material: Ética para a OAB 48 (FGV): Estatuto e CED Esquematizados | Como funciona a compra | 10 questões grátis de Ética para a OAB, comentadas | Amostra grátis em PDF | Plano de estudos até a prova | Conteúdo grátis de Ética OAB | Perguntas frequentes | Outros materiais de legislação | Salve esta imagem no Pinterest
+Seções: O que vem no material | 48º Exame de Ordem: por que Ética decide a 1ª fase | O que cai de Ética na OAB | Revisão em vídeo | Material: Ética para a OAB 48 (FGV): Estatuto e CED Esquematizados | Como funciona a compra | 10 questões grátis de Ética para a OAB, comentadas | Amostra grátis em PDF | Plano de estudos até a prova | Conteúdo grátis de Ética OAB | Perguntas frequentes | Outros materiais de legislação | Salve esta imagem no Pinterest | Dúvidas da prova de Ética da OAB, uma por página
 P: Cobre as outras matérias da 1ª fase?
 R: Não. É focado em Ética Profissional.
 P: As questões são de provas anteriores?
@@ -2873,12 +3038,23 @@ Resumo dos arts. 1º a 5º do Estatuto da OAB: atividades privativas, habeas cor
 
 Seções: Quer o resumo completo e 60 questões? | Mais conteúdo grátis de Ética OAB
 
+## Qual é o nome oficial completo do Código de Ética e Disciplina da OAB?
+URL: https://araujo19con.github.io/questaodiaria/etica-oab/codigo-de-etica-e-disciplina-oab-nome-oficial/
+Atualizado em: 2026-12-10
+Nome oficial completo do Código de Ética e Disciplina da OAB: Resolução nº 02/2015 do Conselho Federal, datas de aprovação, publicação no DOU e vigência.
+
+Seções: Perguntas frequentes | Veja também
+P: O Código de Ética da OAB é lei?
+R: É uma resolução do Conselho Federal da OAB (Resolução nº 02/2015), não uma lei federal; a Lei nº 8.906/1994 é o Estatuto.
+P: Quando o Código de Ética da OAB passou a valer?
+R: Em 1º de setembro de 2016, segundo o art. 79 na redação da Resolução 03/2016.
+
 ## Código de Ética e Disciplina: deveres, sigilo profissional e publicidade
 URL: https://araujo19con.github.io/questaodiaria/etica-oab/codigo-de-etica-oab-resumo/
-Atualizado em: 2026-10-18
+Atualizado em: 2026-12-10
 Resumo do Código de Ética e Disciplina da OAB para a 1ª fase: deveres do advogado, relação com o cliente, sigilo profissional e regras de publicidade.
 
-Seções: Quer o resumo completo e 60 questões? | Mais conteúdo grátis de Ética OAB
+Seções: Quer o resumo completo e 60 questões? | Mais conteúdo grátis de Ética OAB | Dúvidas da prova de Ética da OAB, uma por página
 
 ## Quando é a prova do concurso da Exame de Ordem (OAB)?
 URL: https://araujo19con.github.io/questaodiaria/etica-oab/data-da-prova/
@@ -2895,26 +3071,72 @@ R: Estatuto da Advocacia e Código de Ética e Disciplina esquematizados. Materi
 P: Este material é oficial?
 R: Não. É um material independente, sem vínculo com o órgão ou com a banca, e não garante aprovação.
 
+## Quando é a prova da 1ª fase do 48º Exame de Ordem (OAB 48) e quem aplica?
+URL: https://araujo19con.github.io/questaodiaria/etica-oab/data-e-horario-prova-oab-48/
+Atualizado em: 2026-12-10
+Data e horário da prova objetiva do 48º Exame de Ordem Unificado, banca (FGV), divulgação dos locais em 04/01/2027 e o que o edital diz sobre a duração.
+
+Seções: Perguntas frequentes | Veja também
+P: Qual a data da prova da OAB 48?
+R: A prova objetiva está marcada para 10/01/2027, data provável, das 13h às 18h (horário de Brasília).
+P: Quem organiza a prova da OAB 48?
+R: O Conselho Federal da OAB é o responsável, e a FGV executa o exame (edital, item 1.1.1).
+P: Quando saem os locais de prova da OAB 48?
+R: O edital prevê a divulgação em 04/01/2027 (itens 3.1.1 e 3.1.1.1).
+
+## Qual é o nome oficial completo do Estatuto da Advocacia e da OAB (Lei nº 8.906/1994)?
+URL: https://araujo19con.github.io/questaodiaria/etica-oab/estatuto-da-advocacia-lei-8906-nome-oficial/
+Atualizado em: 2026-12-10
+Nome oficial completo do Estatuto da Advocacia e da OAB: Lei nº 8.906, de 4 de julho de 1994, a ementa e as duas normas que a completam na prova de Ética.
+
+Seções: Perguntas frequentes | Veja também
+P: Qual é o número do Estatuto da Advocacia?
+R: Lei nº 8.906, de 4 de julho de 1994.
+P: O Estatuto da Advocacia cai na prova da OAB?
+R: Sim: o edital do 48º Exame lista "Estatuto da Advocacia e da OAB" entre as áreas de conhecimento da prova objetiva (item 3.1).
+
+## Quando o advogado é excluído da OAB?
+URL: https://araujo19con.github.io/questaodiaria/etica-oab/exclusao-da-oab-quando-acontece/
+Atualizado em: 2026-12-10
+Quando o advogado é excluído da OAB: três suspensões ou as infrações dos incisos XXVI a XXVIII do art. 34, e o quórum de dois terços do Conselho Seccional.
+
+Seções: Perguntas frequentes | Veja também
+P: Quantas suspensões levam à exclusão da OAB?
+R: Três: o art. 38, I, da Lei nº 8.906/1994 prevê a exclusão na aplicação, por três vezes, de suspensão.
+P: Quem decide a exclusão do advogado?
+R: A exclusão exige manifestação favorável de dois terços dos membros do Conselho Seccional competente (art. 38, parágrafo único).
+
 ## Honorários advocatícios: Estatuto (arts. 22 a 26) e Código de Ética (arts. 48 a 54)
 URL: https://araujo19con.github.io/questaodiaria/etica-oab/honorarios-advocaticios-oab/
-Atualizado em: 2026-10-18
+Atualizado em: 2026-12-10
 Resumo dos honorários contratuais, sucumbenciais e por arbitramento (arts. 22 a 26 do Estatuto e 48 a 54 do CED), com prazos e pegadinhas da FGV.
 
-Seções: Quer o resumo completo e 60 questões? | Mais conteúdo grátis de Ética OAB
+Seções: Quer o resumo completo e 60 questões? | Mais conteúdo grátis de Ética OAB | Dúvidas da prova de Ética da OAB, uma por página
 
 ## Incompatibilidade e impedimento no Estatuto da OAB (arts. 27 a 30)
 URL: https://araujo19con.github.io/questaodiaria/etica-oab/incompatibilidade-impedimento-oab/
-Atualizado em: 2026-10-18
+Atualizado em: 2026-12-10
 Diferença entre incompatibilidade e impedimento no Estatuto da OAB (arts. 27 a 30), com quadro de quem não pode advogar e as exceções que a FGV cobra.
 
-Seções: Quer o resumo completo e 60 questões? | Mais conteúdo grátis de Ética OAB
+Seções: Quer o resumo completo e 60 questões? | Mais conteúdo grátis de Ética OAB | Dúvidas da prova de Ética da OAB, uma por página
+
+## Qual a diferença entre incompatibilidade e impedimento na advocacia?
+URL: https://araujo19con.github.io/questaodiaria/etica-oab/incompatibilidade-ou-impedimento-diferenca/
+Atualizado em: 2026-12-10
+Diferença entre incompatibilidade e impedimento na advocacia: proibição total e parcial (art. 27), onde cada uma está na lei e o caso dos docentes.
+
+Seções: Perguntas frequentes | Veja também
+P: Incompatibilidade é proibição total ou parcial?
+R: Total (Lei nº 8.906/1994, art. 27); o impedimento é a proibição parcial.
+P: Professor de curso jurídico é impedido de advogar?
+R: Não: o parágrafo único do art. 30 exclui os docentes dos cursos jurídicos da hipótese do inciso I.
 
 ## Infrações e sanções disciplinares no Estatuto da OAB (arts. 34 a 43)
 URL: https://araujo19con.github.io/questaodiaria/etica-oab/infracoes-e-sancoes-oab/
-Atualizado em: 2026-10-18
+Atualizado em: 2026-12-10
 Qual sanção cabe para cada inciso do art. 34 do Estatuto da OAB: censura, suspensão, exclusão e multa, com prazos de prescrição e reabilitação.
 
-Seções: Quer o resumo completo e 60 questões? | Mais conteúdo grátis de Ética OAB
+Seções: Quer o resumo completo e 60 questões? | Mais conteúdo grátis de Ética OAB | Dúvidas da prova de Ética da OAB, uma por página
 
 ## Inscrição, licença e cancelamento (arts. 8º a 14 do Estatuto)
 URL: https://araujo19con.github.io/questaodiaria/etica-oab/inscricao-na-oab/
@@ -2922,6 +3144,39 @@ Atualizado em: 2026-10-18
 Requisitos de inscrição como advogado e estagiário, licença e cancelamento da inscrição nos arts. 8º a 14 do Estatuto da OAB.
 
 Seções: Quer o resumo completo e 60 questões? | Mais conteúdo grátis de Ética OAB
+
+## Qual foi o prazo e a taxa de inscrição da OAB 48?
+URL: https://araujo19con.github.io/questaodiaria/etica-oab/inscricao-oab-48-taxa-e-prazo/
+Atualizado em: 2026-12-10
+Prazo e taxa de inscrição do 48º Exame de Ordem Unificado: de 28/09 a 05/10/2026, R$ 350,00, pelo site oab.fgv.br, e até quando o boleto podia ser reimpresso.
+
+Seções: Perguntas frequentes | Veja também
+P: Quanto custou a inscrição da OAB 48?
+R: R$ 350,00, conforme o item 2.1.2 do edital.
+P: Ainda dá para me inscrever na OAB 48?
+R: O período previsto no edital terminou em 05/10/2026; confira no site da FGV se há reabertura.
+
+## Quantos pontos preciso para passar na 1ª fase da OAB 48?
+URL: https://araujo19con.github.io/questaodiaria/etica-oab/nota-minima-primeira-fase-oab-48/
+Atualizado em: 2026-12-10
+Nota mínima da 1ª fase do 48º Exame de Ordem: 40 pontos de 80, o equivalente a 50% de acerto, como a prova é pontuada e o formato das questões.
+
+Seções: Perguntas frequentes | Veja também
+P: Quantos acertos para passar na 1ª fase da OAB?
+R: No mínimo 40 acertos entre as 80 questões, equivalente a 50% (edital do 48º Exame, item 4.1.3).
+P: A prova da OAB 48 é de consulta?
+R: Não: o item 3.4.1 do edital diz que a prova objetiva é sem consulta.
+
+## O que cai de Ética Profissional na 1ª fase da OAB 48?
+URL: https://araujo19con.github.io/questaodiaria/etica-oab/o-que-cai-de-etica-na-oab-48/
+Atualizado em: 2026-12-10
+O que o edital do 48º Exame de Ordem cobra de Ética Profissional na 1ª fase: Estatuto, Regulamento Geral e Código de Ética, e o mínimo de 15% das questões.
+
+Seções: Perguntas frequentes | Veja também
+P: Quantas questões de Ética caem na OAB 48?
+R: O edital não define número por disciplina; fixa apenas o mínimo de 15% (12 de 80 questões) para Estatuto, Regulamento Geral, Código de Ética, Direitos Humanos e Filosofia do Direito somados (item 3.4.1.1).
+P: Quais normas de Ética o edital cobra?
+R: Estatuto da Advocacia e da OAB, seu Regulamento Geral e Código de Ética e Disciplina da OAB (quadro do item 3.1).
 
 ## Organização da OAB e eleições (arts. 44 a 67 do Estatuto)
 URL: https://araujo19con.github.io/questaodiaria/etica-oab/organizacao-da-oab-eleicoes/
@@ -2937,12 +3192,23 @@ As pegadinhas de Ética Profissional que mais aparecem na 1ª fase do Exame de O
 
 Seções: Revisão em vídeo | Quer o resumo completo e 60 questões? | Mais conteúdo grátis de Ética OAB
 
+## Qual é o prazo da suspensão do advogado pela OAB?
+URL: https://araujo19con.github.io/questaodiaria/etica-oab/prazo-da-suspensao-oab/
+Atualizado em: 2026-12-10
+Quanto dura a suspensão do advogado pela OAB: de 30 dias a 12 meses (art. 37, § 1º), os casos em que ela só termina com o pagamento e quando é aplicada.
+
+Seções: Perguntas frequentes | Veja também
+P: Qual o prazo mínimo e máximo de suspensão na OAB?
+R: De trinta dias a doze meses (Lei nº 8.906/1994, art. 37, § 1º).
+P: A suspensão da OAB vale em todo o país?
+R: Sim: o art. 37, § 1º, diz que ela impede o exercício da profissão em todo o território nacional.
+
 ## Prazos, quóruns e números do Estatuto da OAB e do Código de Ética
 URL: https://araujo19con.github.io/questaodiaria/etica-oab/prazos-estatuto-oab/
-Atualizado em: 2026-10-18
+Atualizado em: 2026-12-10
 Tabela com os prazos, quóruns e números do Estatuto da Advocacia e do Código de Ética que mais caem na 1ª fase da OAB (48º Exame, FGV).
 
-Seções: Revisão em vídeo | Quer o resumo completo e 60 questões? | Mais conteúdo grátis de Ética OAB
+Seções: Revisão em vídeo | Quer o resumo completo e 60 questões? | Mais conteúdo grátis de Ética OAB | Dúvidas da prova de Ética da OAB, uma por página
 
 ## Direitos e prerrogativas do advogado (arts. 6º a 7º-B do Estatuto)
 URL: https://araujo19con.github.io/questaodiaria/etica-oab/prerrogativas-do-advogado-oab/
@@ -2951,19 +3217,100 @@ Resumo dos direitos e prerrogativas do advogado nos arts. 6º a 7º-B do Estatut
 
 Seções: Quer o resumo completo e 60 questões? | Mais conteúdo grátis de Ética OAB
 
+## Em quanto tempo prescreve a cobrança de honorários de advogado?
+URL: https://araujo19con.github.io/questaodiaria/etica-oab/prescricao-cobranca-honorarios-advogado/
+Atualizado em: 2026-12-10
+Prazo de prescrição da ação de cobrança de honorários de advogado: cinco anos (art. 25 do Estatuto da Advocacia) e os cinco marcos de início.
+
+Seções: Perguntas frequentes | Veja também
+P: Quantos anos prescreve a ação de honorários do advogado?
+R: Cinco anos, conforme o art. 25 da Lei nº 8.906/1994.
+P: Quando começa a contar a prescrição dos honorários?
+R: O prazo corre do marco que ocorrer: vencimento do contrato, trânsito em julgado da decisão que fixou os honorários, ultimação do serviço extrajudicial, desistência ou transação, ou renúncia ou revogação do mandato (art. 25, I a V).
+
+## Em quanto tempo prescreve a punição disciplinar do advogado na OAB?
+URL: https://araujo19con.github.io/questaodiaria/etica-oab/prescricao-punicao-disciplinar-oab/
+Atualizado em: 2026-12-10
+Prazo de prescrição da punição disciplinar do advogado: cinco anos da constatação oficial do fato (art. 43), três anos de processo parado e interrupção.
+
+Seções: Perguntas frequentes | Veja também
+P: Quantos anos prescreve a infração disciplinar na OAB?
+R: Cinco anos, contados da constatação oficial do fato (Lei nº 8.906/1994, art. 43).
+P: O que interrompe a prescrição disciplinar da OAB?
+R: A instauração de processo disciplinar ou a notificação válida ao representado, e a decisão condenatória recorrível de qualquer órgão julgador da OAB (art. 43, § 2º).
+P: Processo disciplinar parado prescreve?
+R: Sim: o processo paralisado por mais de três anos, pendente de despacho ou julgamento, deve ser arquivado (art. 43, § 1º).
+
 ## Processo disciplinar na OAB (Estatuto, arts. 68 a 77; CED, arts. 55 a 69)
 URL: https://araujo19con.github.io/questaodiaria/etica-oab/processo-disciplinar-oab/
-Atualizado em: 2026-10-18
+Atualizado em: 2026-12-10
 Resumo do processo disciplinar do Estatuto (arts. 68 a 77) e do Código de Ética (arts. 55 a 69): quem julga, prazos de defesa e de recurso.
 
-Seções: Quer o resumo completo e 60 questões? | Mais conteúdo grátis de Ética OAB
+Seções: Quer o resumo completo e 60 questões? | Mais conteúdo grátis de Ética OAB | Dúvidas da prova de Ética da OAB, uma por página
+
+## O advogado pode fazer publicidade segundo o Código de Ética da OAB?
+URL: https://araujo19con.github.io/questaodiaria/etica-oab/publicidade-advocacia-codigo-de-etica/
+Atualizado em: 2026-12-10
+O que o Código de Ética e Disciplina da OAB permite e veda na publicidade do advogado: arts. 39 (informativa, discreta e sóbria), 40, 44 e 46.
+
+Seções: Perguntas frequentes | Veja também
+P: Advogado pode anunciar na televisão?
+R: O art. 40 do Código de Ética e Disciplina veda a publicidade por meios como rádio e televisão; a norma complementar (Provimento nº 205/2021) trata dos detalhes atuais.
+P: O que o art. 39 do Código de Ética diz?
+R: A publicidade profissional deve ser informativa, discreta e sóbria, sem captar clientela nem mercantilizar a profissão.
 
 ## Quantas questões de Ética caem na 1ª fase da OAB e o que mudou até 2026
 URL: https://araujo19con.github.io/questaodiaria/etica-oab/quantas-questoes-etica-oab/
-Atualizado em: 2026-10-18
+Atualizado em: 2026-12-10
 Quantas questões de Ética Profissional caem na 1ª fase da OAB, como a FGV cobra e as mudanças de 2022 a 2026 no Estatuto e no Código de Ética.
 
-Seções: Quer o resumo completo e 60 questões? | Mais conteúdo grátis de Ética OAB
+Seções: Quer o resumo completo e 60 questões? | Mais conteúdo grátis de Ética OAB | Dúvidas da prova de Ética da OAB, uma por página
+
+## Qual o prazo para recorrer do gabarito da 1ª fase da OAB 48?
+URL: https://araujo19con.github.io/questaodiaria/etica-oab/recurso-gabarito-oab-48/
+Atualizado em: 2026-12-10
+Prazo para recorrer do gabarito preliminar da 1ª fase do 48º Exame de Ordem: de 12 a 14 de janeiro de 2027, pelo sistema eletrônico, segundo o edital.
+
+Seções: Perguntas frequentes | Veja também
+P: Até quando posso recorrer do gabarito da OAB 48?
+R: O edital fixa o recurso contra o gabarito preliminar de 12/01/2027 a 14/01/2027; a data de divulgação do gabarito não foi conferida aqui, então consulte o cronograma da FGV.
+P: Como recorrer do gabarito da OAB 48?
+R: Pelo Sistema Eletrônico de Interposição de Recursos, dentro do prazo (itens 5.3 e 5.4 do edital).
+
+## Qual é o nome oficial completo do Regulamento Geral da OAB?
+URL: https://araujo19con.github.io/questaodiaria/etica-oab/regulamento-geral-oab-nome-oficial/
+Atualizado em: 2026-12-10
+Nome oficial completo do Regulamento Geral do Estatuto da Advocacia e da OAB, quem o aprovou, onde foi publicado e como o edital do 48º Exame o cobra.
+
+Seções: Perguntas frequentes | Veja também
+P: O Regulamento Geral da OAB cai na prova?
+R: Sim: o edital do 48º Exame o lista com o Estatuto e o Código de Ética e Disciplina (item 3.1).
+P: O Regulamento Geral é a mesma coisa que o Estatuto?
+R: Não: o Estatuto é a Lei nº 8.906/1994; o Regulamento Geral o regulamenta e foi aprovado pelo Conselho Federal da OAB.
+
+## Quando sai o resultado da 1ª fase da OAB 48?
+URL: https://araujo19con.github.io/questaodiaria/etica-oab/resultado-primeira-fase-oab-48/
+Atualizado em: 2026-12-10
+Datas previstas para o resultado preliminar (27/01/2027) e definitivo (10/02/2027) da prova objetiva do 48º Exame de Ordem, e o prazo de recurso do gabarito.
+
+Seções: Perguntas frequentes | Veja também
+P: Quando sai o resultado da 1ª fase da OAB 48?
+R: O resultado preliminar está previsto para 27/01/2027 e o definitivo para 10/02/2027, datas prováveis (itens 5.1 e 5.15).
+P: As datas do edital podem mudar?
+R: Sim: o edital as chama de datas prováveis; confirme no site da FGV (oab.fgv.br).
+
+## Quais são as sanções disciplinares da OAB?
+URL: https://araujo19con.github.io/questaodiaria/etica-oab/sancoes-disciplinares-oab-quais-sao/
+Atualizado em: 2026-12-10
+As quatro sanções disciplinares da OAB (art. 35 da Lei 8.906/1994): censura, suspensão, exclusão e multa, quando cada uma se aplica e a regra de publicidade.
+
+Seções: Perguntas frequentes | Veja também
+P: Quais são as sanções disciplinares do advogado?
+R: Censura, suspensão, exclusão e multa (Lei nº 8.906/1994, art. 35).
+P: A censura é pública?
+R: Não: o parágrafo único do art. 35 diz que a sanção de censura não pode ser objeto de publicidade.
+P: Qual o valor da multa disciplinar da OAB?
+R: Entre o valor de uma anuidade e o seu décuplo, cumulativa com censura ou suspensão quando houver circunstâncias agravantes (art. 39).
 
 ## Sociedade de advogados, associação e advogado empregado (arts. 15 a 21)
 URL: https://araujo19con.github.io/questaodiaria/etica-oab/sociedade-de-advogados-oab/
@@ -3835,10 +4182,131 @@ R: Não está no rol do art. 28. É orientação verbal que pode preceder a pena
 
 ## Ética para a OAB: Estatuto e Código de Ética em questões
 URL: https://araujo19con.github.io/questaodiaria/oab/
-Atualizado em: 2026-12-08
+Atualizado em: 2026-12-10
 Ética Profissional para a 1ª fase do Exame de Ordem (FGV): Estatuto da Advocacia e Código de Ética esquematizados, com questões inéditas comentadas e artigos de apoio.
 
 Seções: Escolha o concurso | Provas por data | Por banca | Páginas de apoio (resumos e artigos grátis) | Outros temas
+
+## Como é o concurso da Polícia Civil de Pernambuco 2027?
+URL: https://araujo19con.github.io/questaodiaria/pcpe-2027/
+Atualizado em: 2026-12-10
+Guia do concurso da Polícia Civil de Pernambuco 2027: vagas, taxa, datas da prova, requisitos, conteúdo e a Lei 6.425/1972, com fonte no edital.
+
+Seções: Perguntas frequentes | Perguntas deste guia
+P: O concurso da Polícia Civil de Pernambuco está aberto?
+R: As inscrições vão de 15 de outubro a 16 de dezembro de 2026, segundo o cronograma previsto no Anexo I do edital.
+P: Qual a banca do concurso da Polícia Civil de Pernambuco?
+R: O Cebraspe executa o concurso, conforme o edital.
+
+## O que cai na prova de Agente e Escrivão da Polícia Civil de Pernambuco?
+URL: https://araujo19con.github.io/questaodiaria/pcpe-2027/conteudo-programatico-agente-e-escrivao-policia-civil-pe/
+Atualizado em: 2026-12-10
+Matérias e leis estaduais cobradas na prova de Agente e Escrivão da Polícia Civil de Pernambuco, com o número de questões de cada bloco, segundo o edital.
+
+Seções: Noções de Direito (20 questões) | Conhecimentos Específicos (40 questões) | Perguntas frequentes | Perguntas relacionadas
+P: A Lei 6.425/1972 cai na prova da Polícia Civil de Pernambuco?
+R: Sim. Ela está na lista de Legislação Estadual de Noções de Direito do edital de Agente e Escrivão, ao lado de outras quatro normas estaduais.
+P: Quantas questões de Legislação Estadual tem a prova do Delegado?
+R: Cinco, entre as 100 questões objetivas da prova de Delegado, segundo o edital.
+
+## Quando sai o gabarito e qual o prazo de recurso da Polícia Civil de Pernambuco?
+URL: https://araujo19con.github.io/questaodiaria/pcpe-2027/gabarito-e-recurso-da-policia-civil-de-pernambuco/
+Atualizado em: 2026-12-10
+Datas previstas de divulgação do gabarito preliminar, prazo de recurso e resultado final das provas objetivas da Polícia Civil de Pernambuco, por cargo.
+
+Seções: Perguntas frequentes | Perguntas relacionadas
+P: Quando sai o resultado final da prova da Polícia Civil de Pernambuco?
+R: Em 13 de abril de 2027 está previsto o resultado final das provas objetivas e o provisório da discursiva, para todos os cargos.
+P: Quantos dias tem para recorrer do gabarito?
+R: Dois dias, segundo o cronograma: 10 e 11 de março para Agente e Escrivão, 17 e 18 de março para Delegado.
+
+## Qual o valor da taxa e o prazo de inscrição na Polícia Civil de Pernambuco?
+URL: https://araujo19con.github.io/questaodiaria/pcpe-2027/inscricao-e-taxa-da-policia-civil-de-pernambuco/
+Atualizado em: 2026-12-10
+Período de inscrição, valor da taxa e prazo de pagamento do concurso da Polícia Civil de Pernambuco para Agente, Escrivão e Delegado, conforme o edital.
+
+Seções: Prazos do cronograma previsto | Perguntas frequentes | Perguntas relacionadas
+P: Quando terminam as inscrições da Polícia Civil de Pernambuco?
+R: Em 16 de dezembro de 2026, conforme o cronograma previsto no Anexo I do edital. O pagamento da taxa pode ser feito até 18 de dezembro de 2026.
+P: Quanto custa a inscrição para Delegado de Polícia?
+R: R$ 350,00, segundo o item 6.1 do edital. Para Agente e Escrivão a taxa é de R$ 250,00.
+
+## Qual é a Lei nº 6.425/1972 que cai no concurso da Polícia Civil de Pernambuco?
+URL: https://araujo19con.github.io/questaodiaria/pcpe-2027/lei-6425-1972-estatuto-do-policial-civil-de-pernambuco/
+Atualizado em: 2026-12-10
+Nome oficial da Lei nº 6.425, de 29 de setembro de 1972, o Estatuto dos Funcionários Policiais Civis de Pernambuco, e o que ela trata, artigo por artigo.
+
+Seções: Por onde a lei anda | Perguntas frequentes | Perguntas relacionadas
+P: Qual o nome completo da Lei 6.425/1972?
+R: Lei nº 6.425, de 29 de setembro de 1972, o Estatuto dos Funcionários Policiais Civis da Secretaria da Segurança Pública do Estado de Pernambuco.
+P: Onde ler o texto oficial da Lei 6.425/1972?
+R: No portal Alepe Legis, da Assembleia Legislativa de Pernambuco, que traz o texto anotado com as alterações posteriores.
+
+## Quando sai o local de prova da Polícia Civil de Pernambuco?
+URL: https://araujo19con.github.io/questaodiaria/pcpe-2027/local-de-prova-da-policia-civil-de-pernambuco/
+Atualizado em: 2026-12-10
+Quando saem os locais de prova do concurso da Polícia Civil de Pernambuco e onde consultar o cartão de confirmação e o endereço da sua sala.
+
+Seções: Perguntas frequentes | Perguntas relacionadas
+P: Onde ver o cartão de confirmação da Polícia Civil de Pernambuco?
+R: Na página do concurso no Cebraspe, depois da divulgação do edital de locais, previsto para 22 de fevereiro de 2027.
+P: Quando é a prova de Agente da Polícia Civil de Pernambuco?
+R: Em 7 de março de 2027, à tarde, segundo o cronograma previsto no edital.
+
+## Quando é a prova da Polícia Civil de Pernambuco?
+URL: https://araujo19con.github.io/questaodiaria/pcpe-2027/quando-e-a-prova-da-policia-civil-de-pernambuco/
+Atualizado em: 2026-12-10
+Datas previstas das provas objetivas e discursiva do concurso da Polícia Civil de Pernambuco: Escrivão e Agente em 7 de março de 2027, Delegado em 14 de março.
+
+Seções: Cronograma previsto das provas | Perguntas frequentes | Perguntas relacionadas
+P: Qual a banca do concurso da Polícia Civil de Pernambuco?
+R: A execução é do Cebraspe, conforme o edital de abertura do concurso da Polícia Civil de Pernambuco.
+P: Quantas questões tem a prova de Agente e Escrivão?
+R: São 60 questões objetivas, 1 ponto cada: 20 de Noções de Direito e 40 de Conhecimentos Específicos, com 5 alternativas, mais uma prova discursiva de redação.
+
+## Quantas vagas e qual o salário no concurso da Polícia Civil de Pernambuco?
+URL: https://araujo19con.github.io/questaodiaria/pcpe-2027/quantas-vagas-e-salario-policia-civil-pernambuco/
+Atualizado em: 2026-12-10
+Quantas vagas tem o concurso da Polícia Civil de Pernambuco para Agente, Escrivão e Delegado, a remuneração de cada cargo e a validade do concurso.
+
+Seções: Validade | Perguntas frequentes | Perguntas relacionadas
+P: Qual o salário de Agente de Polícia em Pernambuco?
+R: R$ 5.667,92 de remuneração, segundo o edital, que cita a Lei Complementar estadual nº 551/2024.
+P: Quanto tempo vale o concurso da Polícia Civil de Pernambuco?
+R: Dois anos a contar da homologação do resultado final, prorrogável por igual período, conforme o edital.
+
+## Quais os requisitos para Agente e Escrivão da Polícia Civil de Pernambuco?
+URL: https://araujo19con.github.io/questaodiaria/pcpe-2027/requisitos-agente-e-escrivao-policia-civil-pernambuco/
+Atualizado em: 2026-12-10
+Escolaridade e CNH exigidas de Agente e Escrivão de Polícia em Pernambuco, com a exigência de Direito e tempo de atividade para Delegado, segundo o edital.
+
+Seções: Delegado de Polícia | Perguntas frequentes | Perguntas relacionadas
+P: Precisa de curso superior para ser Agente de Polícia em Pernambuco?
+R: Sim. O edital exige diploma de nível superior em qualquer área para Agente e Escrivão, além de CNH de categoria B no mínimo.
+P: Quem pode ser Delegado de Polícia em Pernambuco?
+R: Quem tem bacharelado em Direito, três anos de atividade jurídica ou policial e CNH de categoria B, conforme o edital do concurso.
+
+## Quais as etapas depois da prova da Polícia Civil de Pernambuco?
+URL: https://araujo19con.github.io/questaodiaria/pcpe-2027/resultado-e-etapas-da-policia-civil-de-pernambuco/
+Atualizado em: 2026-12-10
+Etapas depois da prova objetiva da Polícia Civil de Pernambuco: investigação social, exames médicos, capacidade física, digitação, prova oral e psicológica.
+
+Seções: Perguntas frequentes | Perguntas relacionadas
+P: Escrivão de Polícia faz prova de digitação?
+R: Sim. O cronograma prevê prova prática de digitação para Escrivão em 6 de novembro de 2027.
+P: Quando é a avaliação psicológica da Polícia Civil de Pernambuco?
+R: Está prevista para 9 de janeiro de 2028, segundo o cronograma do edital.
+
+## Existe simulado grátis do Estatuto do Policial Civil de Pernambuco?
+URL: https://araujo19con.github.io/questaodiaria/pcpe-2027/simulado-gratis-estatuto-policial-civil-pernambuco/
+Atualizado em: 2026-12-10
+Simulado gratuito com 12 questões comentadas da Lei nº 6.425/1972, o Estatuto do Policial Civil de Pernambuco, com o artigo e o trecho legal de cada resposta.
+
+Seções: Perguntas frequentes | Perguntas relacionadas
+P: Existe simulado grátis da Lei 6.425/1972?
+R: Sim. Esta página traz 12 questões comentadas, de elaboração própria, com o artigo e o trecho da lei em cada resposta.
+P: As questões são de prova do Cebraspe?
+R: Não. São inéditas, escritas a partir do texto da lei, e não reproduzem prova de banca nem de concurso anterior.
 
 ## Planilha de gastos mensais grátis
 URL: https://araujo19con.github.io/questaodiaria/planilha-de-gastos-gratis/
@@ -4942,19 +5410,6 @@ R: O RBAC 100 não fixa idade mínima no item 100.13; o menor de 18 anos pilota 
 P: Quem responde se o menor pilotar?
 R: O piloto remoto maior de 18 anos que o acompanha é o responsável pela operação.
 
-## A prova da ANAC para drone é de consulta? Qual a nota mínima?
-URL: https://araujo19con.github.io/questaodiaria/prova-anac-drone/nota-minima-e-consulta/
-Atualizado em: 2026-12-10
-Como é a prova teórica da ANAC para piloto de drone: questões objetivas, consulta permitida, nota mínima de 70% e cuidado com nome e CPF.
-
-Seções: Perguntas frequentes | Veja também | A virada de 2027: dúvidas de quem voa drone
-P: Posso consultar durante a prova da ANAC?
-R: Sim. A página do exame informa que o candidato pode consultar o material de referência indicado e outros materiais que entenda pertinentes.
-P: Qual a nota mínima da prova da ANAC para drone?
-R: 70% de acerto, segundo a página do exame no Portal de Capacitação.
-P: A prova cobra decoreba?
-R: A ANAC diz que a prova avalia compreensão de conceitos, regras, responsabilidades e riscos, não memorização.
-
 ## O que acontece se eu voar drone sem a prova da ANAC?
 URL: https://araujo19con.github.io/questaodiaria/prova-anac-drone/o-que-acontece-sem-a-prova/
 Atualizado em: 2026-12-10
@@ -5023,21 +5478,6 @@ P: Piloto profissional com experiência também faz a prova?
 R: O item 100.13(b) exige o exame de todo piloto remoto sujeito ao RBAC 100, sem exceção por experiência.
 P: Quem voa só drone de até 250 g precisa?
 R: Não: essas operações ficam fora do RBAC 100 (100.1, e) quando até 120 m em VLOS ou EVLOS.
-
-## Preciso fazer a prova da ANAC para pilotar drone?
-URL: https://araujo19con.github.io/questaodiaria/prova-anac-drone/quem-precisa-da-prova/
-Atualizado em: 2026-12-10
-Quem precisa passar no exame teórico da ANAC para pilotar drone, a data a partir da qual vale, quem está dispensado e como a prova é feita.
-
-Seções: Perguntas frequentes | Veja também | A virada de 2027: dúvidas de quem voa drone
-P: A prova da ANAC para drone já é obrigatória?
-R: A Resolução ANAC 805/2026 dispensou o cumprimento da exigência até 31/12/2026; a partir de 1º/01/2027 ela vale para quem está sujeito ao RBAC 100.
-P: Drone de até 250 g precisa da prova?
-R: Não. O RBAC 100 não se aplica a UA de até 250 g operada até 120 m em VLOS ou EVLOS (100.1, e); essas operações seguem a Resolução ANAC 806/2026.
-P: Quem voa por hobby precisa fazer a prova?
-R: O aeromodelo (uso recreativo) até 120 m em VLOS ou EVLOS fica fora do RBAC 100 (100.1, d) e segue a Resolução 806/2026, que não exige o exame teórico do RBAC 100.
-P: Passar na prova basta para voar em qualquer operação?
-R: Não. A aprovação é requisito necessário, mas não suficiente: operações específicas podem exigir providências adicionais.
 
 ## Quem precisa fazer a prova da ANAC para pilotar drone em 2027?
 URL: https://araujo19con.github.io/questaodiaria/prova-anac-drone/quem-precisa/

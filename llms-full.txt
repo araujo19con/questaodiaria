@@ -299,7 +299,7 @@ Seções: Quer o resumo completo e as questões comentadas? | Mais conteúdo gr�
 
 ## Como é a prova de Arrais-Amador e o que a NORMAM-211 cobra?
 URL: https://araujo19con.github.io/questaodiaria/arrais-amador/
-Atualizado em: 2026-12-10
+Atualizado em: 2026-12-11
 Prova de Arrais-Amador: 40 questões, 2 horas e nota mínima 5,0, segundo a NORMAM-211/DPC. Resumo da norma e do RIPEAM com questões comentadas grátis.
 
 Seções: O exame em números (Anexo 5-A) | O que o programa cobra | Teste-se com questões comentadas | Material de estudo e revisão para o exame de Arrais-Amador | Leia também | Perguntas frequentes | Perguntas frequentes sobre este tema
@@ -318,7 +318,7 @@ R: Não. Pelo Anexo 5-A, as provas são destruídas depois da correção. As 93 
 
 ## Qual a diferença entre Arrais-Amador, Mestre-Amador, Capitão-Amador e Motonauta?
 URL: https://araujo19con.github.io/questaodiaria/arrais-amador/arrais-mestre-capitao-motonauta/
-Atualizado em: 2026-12-10
+Atualizado em: 2026-12-11
 Categorias de amador da NORMAM-211: o que cada habilitação permite conduzir, a escada de inscrição e a regra da moto aquática para CPA, MSA e ARA.
 
 Seções: Perguntas frequentes | Veja também
@@ -331,7 +331,7 @@ R: Até os limites da navegação costeira, definida como a realizada dentro do 
 
 ## Qual colete salva-vidas é obrigatório na navegação interior?
 URL: https://araujo19con.github.io/questaodiaria/arrais-amador/colete-salva-vidas-obrigatorio/
-Atualizado em: 2026-12-10
+Atualizado em: 2026-12-11
 Coletes salva-vidas exigidos pela NORMAM-211: classe por tipo de navegação e porte da embarcação, quantidade por pessoa a bordo e boias salva-vidas.
 
 Seções: Boias salva-vidas (item 4.15) | Perguntas frequentes | Veja também
@@ -344,7 +344,7 @@ R: Comprimento inferior ou igual a 6 metros, segundo a NORMAM-211.
 
 ## Quais documentos preciso para me inscrever no exame de Arrais-Amador?
 URL: https://araujo19con.github.io/questaodiaria/arrais-amador/documentos-para-a-inscricao/
-Atualizado em: 2026-12-10
+Atualizado em: 2026-12-11
 Documentos para o exame de Arrais-Amador pela NORMAM-211: identidade, CPF, residência, GRU, atestado médico e atestado de treinamento. Idade mínima 18 anos.
 
 Seções: Documentos do item 5.4.1 | Idade e exame | O treinamento do atestado | E o valor da GRU? | Material de estudo e revisão para o exame de Arrais-Amador | Leia também | Perguntas frequentes
@@ -361,7 +361,7 @@ R: Para a categoria de Arrais-Amador, sim: é o Anexo 5-E, emitido por estabelec
 
 ## Qual a idade mínima e quais documentos para tirar a Arrais-Amador?
 URL: https://araujo19con.github.io/questaodiaria/arrais-amador/idade-e-documentos/
-Atualizado em: 2026-12-10
+Atualizado em: 2026-12-11
 Documentos e requisitos da inscrição para Arrais-Amador pela NORMAM-211: idade de 18 anos, atestado médico, GRU, treinamento náutico e etapas.
 
 Seções: Passo a passo resumido (item 5.4.3) | Perguntas frequentes | Veja também
@@ -376,7 +376,7 @@ R: O passo a passo prevê a emissão da CHA digital, disponibilizada no aplicati
 
 ## O que o Arrais-Amador pode conduzir e qual a validade da carta?
 URL: https://araujo19con.github.io/questaodiaria/arrais-amador/o-que-o-arrais-pode-conduzir/
-Atualizado em: 2026-12-10
+Atualizado em: 2026-12-11
 O Arrais-Amador conduz embarcações na navegação interior, exceto moto aquática. Veja os limites de cada categoria de amador e a validade da CHA na NORMAM-211.
 
 Seções: As categorias de amador | A CHA | Material de estudo e revisão para o exame de Arrais-Amador | Leia também | Perguntas frequentes
@@ -393,7 +393,7 @@ R: Somente quem conduz dispositivos flutuantes e embarcações miúdas sem propu
 
 ## Quantas questões tem a prova de Arrais-Amador e qual a nota mínima?
 URL: https://araujo19con.github.io/questaodiaria/arrais-amador/prova-numero-de-questoes-e-nota/
-Atualizado em: 2026-12-10
+Atualizado em: 2026-12-11
 Prova de Arrais-Amador pela NORMAM-211: 40 questões, duas horas, nota mínima 5,0 de 10,0, documentos do dia e o que fazer se reprovar.
 
 Seções: Perguntas frequentes | Veja também
@@ -408,7 +408,7 @@ R: Pode ser eletrônica ou escrita, conforme a Capitania, Delegacia ou Agência.
 
 ## Quantas questões tem a prova de Arrais-Amador e qual a nota mínima?
 URL: https://araujo19con.github.io/questaodiaria/arrais-amador/quantas-questoes-e-nota-minima/
-Atualizado em: 2026-12-10
+Atualizado em: 2026-12-11
 A prova de Arrais-Amador tem 40 questões, duas horas e exige nota mínima 5,0 de 10,0, conforme o Anexo 5-A da NORMAM-211/DPC. Veja o que levar no dia.
 
 Seções: Os números da prova | Depois da prova | Material de estudo e revisão para o exame de Arrais-Amador | Leia também | Perguntas frequentes
@@ -425,7 +425,7 @@ R: A norma prevê prova eletrônica ou escrita, conforme a Capitania, Delegacia 
 
 ## Tem simulado grátis de Arrais-Amador com gabarito comentado?
 URL: https://araujo19con.github.io/questaodiaria/arrais-amador/simulado/
-Atualizado em: 2026-12-10
+Atualizado em: 2026-12-11
 Simulado de Arrais-Amador com gabarito comentado: 8 questões do RIPEAM e da NORMAM-211. A prova real tem 40 questões, duas horas e nota mínima 5,0.
 
 Seções: Como usar este simulado | Simulado: 8 questões com gabarito comentado | Para estudar o que errou | Amostra grátis e material completo | Leia também | Perguntas frequentes
@@ -440,7 +440,7 @@ R: Amostra do RIPEAM (vigilância, regras de governo, sinais sonoros) e da NORMA
 
 ## Qual a validade da CHA de Arrais-Amador e como renovar?
 URL: https://araujo19con.github.io/questaodiaria/arrais-amador/validade-da-cha/
-Atualizado em: 2026-12-10
+Atualizado em: 2026-12-11
 A CHA de Arrais-Amador vale 10 anos (5 anos a partir dos 65). Veja a renovação, o protocolo de 30 dias e a dispensa, segundo a NORMAM-211/DPC.
 
 Seções: Validade da CHA (item 5.5.1) | Renovação (item 5.5.4) | Porte e dispensa | Amostra grátis e material completo | Leia também | Perguntas frequentes
@@ -478,7 +478,7 @@ Seções: Escolha o concurso | Provas por data | Páginas de apoio (resumos e ar
 
 ## Provas da Consulplan: legislação e questões por concurso
 URL: https://araujo19con.github.io/questaodiaria/bancas/consulplan/
-Atualizado em: 2026-12-10
+Atualizado em: 2026-12-11
 Materiais de legislação para provas da Consulplan (Câmara de Cristalina, Câmara de Unaí): resumos, questões inéditas no estilo da banca e a data de cada prova.
 
 Seções: Escolha o concurso | Provas por data | Páginas de apoio (resumos e artigos grátis) | Outros temas
@@ -801,12 +801,42 @@ R: Sim. Baixe a amostra grátis nesta página: 2 seções do resumo e 8 questõe
 P: Tem garantia?
 R: Sim. São 7 dias de garantia Hotmart. Se não gostar, pede o reembolso dentro do prazo, sem precisar justificar.
 
+## Quando sai o cartão de confirmação e o local da prova da Câmara de Cristalina?
+URL: https://araujo19con.github.io/questaodiaria/camara-cristalina/cartao-de-confirmacao-e-local-da-prova/
+Atualizado em: 2026-12-10
+Quando saem o cartão de confirmação e os locais da prova da Câmara de Cristalina/GO (Consulplan, 20/12/2026), portões e documentos aceitos.
+
+Seções: O que o edital diz | Documentos | Perguntas frequentes | Veja também
+P: Quando sai o cartão de confirmação e o local da prova da Câmara de Cristalina?
+R: O Cartão de Confirmação de Inscrição e os locais de prova saem a partir das 16h de 14/12/2026, no site do Instituto Consulplan. A prova é em 20/12/2026, com portões fechando às 8h ou às 14h, conforme o cargo.
+P: Preciso imprimir o cartão de confirmação?
+R: Sim. O item 3.9.1 diz que o candidato imprime o CCI, e o item 6.4 manda levá-lo no dia da prova.
+P: Posso entrar depois que o portão fechar?
+R: Não. Os itens 6.6 e 6.8 do edital não admitem retardatários após o fechamento dos portões.
+P: Posso fazer a prova com título de eleitor?
+R: Não. O item 6.10 do edital não aceita título eleitoral como documento de identidade.
+
+## Qual o conteúdo programático da prova da Câmara de Cristalina por cargo?
+URL: https://araujo19con.github.io/questaodiaria/camara-cristalina/conteudo-programatico/
+Atualizado em: 2026-12-10
+Conteúdo programático da Câmara de Cristalina/GO (Consulplan): Legislação Específica, normas por cargo e o que muda no nível fundamental.
+
+Seções: Legislação Específica (Anexo I, Quadros II e III) | Conhecimentos de Direito Administrativo e Constitucional (médio/técnico e superior) | Normas citadas nos Conhecimentos do Cargo | Perguntas frequentes | Veja também
+P: Qual o conteúdo programático da prova da Câmara de Cristalina por cargo?
+R: Nível fundamental não tem Legislação Específica. Nos demais cargos, a Legislação Específica é a Lei Orgânica do Município de Cristalina-GO nº 1/1990, o Regimento Interno da Câmara e o Estatuto (Lei Municipal nº 1.207/94).
+P: Auxiliar Administrativo tem Legislação Específica na prova de Cristalina?
+R: Não. O Quadro do nível fundamental tem Língua Portuguesa, Matemática, Conhecimentos Gerais e Conhecimentos do Cargo (item 5.1).
+P: Qual Estatuto cai na prova da Câmara de Cristalina?
+R: A Lei Municipal nº 1.207/94, depois da Retificação I, que trocou a Lei nº 475/1971.
+P: A Lei Orgânica cai para Técnico Administrativo?
+R: Na Legislação Específica sim, nos Quadros II e III; nos Conhecimentos do Cargo de Técnico Administrativo o Anexo I não a cita.
+
 ## Quando é a prova do concurso da Câmara Municipal de Cristalina/GO?
 URL: https://araujo19con.github.io/questaodiaria/camara-cristalina/data-da-prova/
-Atualizado em: 2026-12-10
+Atualizado em: 2026-12-11
 Data, banca e legislação da prova da Câmara de Cristalina (20/12/2026, Consulplan). Veja o conteúdo grátis e o resumo do material.
 
-Seções: Conteúdo grátis sobre a Câmara de Cristalina | Perguntas frequentes
+Seções: Conteúdo grátis sobre a Câmara de Cristalina | Perguntas frequentes | Situações de busca deste concurso
 P: Quando é a prova do concurso da Câmara Municipal de Cristalina/GO?
 R: A prova do concurso da Câmara Municipal de Cristalina/GO está marcada para 20/12/2026 (domingo), organizada pela banca Consulplan, conforme os dados que conferimos. Confirme sempre no edital.
 P: Qual banca organiza o concurso da Câmara Municipal de Cristalina/GO?
@@ -836,6 +866,51 @@ Atualizado em: 2026-12-10
 O edital da Câmara de Cristalina cita a Lei Municipal nº 475/1971, mas o item 1.4 diz que o regime é o da Lei nº 1.207/1994. Entenda e treine com 3 questões grátis.
 
 Seções: O que diz o edital | Como estudar | 3 questões grátis do Estatuto (Lei 1.207/1994) | Quer treinar mais até 20/12? | Mais conteúdo grátis de Câmara de Cristalina
+
+## Como é a prova da Câmara de Cristalina: quantas questões e qual a nota mínima?
+URL: https://araujo19con.github.io/questaodiaria/camara-cristalina/estrutura-da-prova/
+Atualizado em: 2026-12-10
+Estrutura da prova da Câmara de Cristalina/GO (Consulplan): 40 e 50 questões, 10 de Legislação Específica, nota mínima de 50% e discursiva.
+
+Seções: Prova objetiva (itens 5.1 e 6.1.1) | Prova discursiva (item 5.2) | Perguntas frequentes | Veja também
+P: Como é a prova da Câmara de Cristalina: quantas questões e qual a nota mínima?
+R: A prova objetiva tem 40 questões no nível fundamental e 50 nos níveis médio/técnico e superior, com 4 alternativas (A a D). A aprovação exige 50% dos pontos da objetiva (item 5.1.4). Só o nível superior faz discursiva.
+P: Quantas questões tem a prova da Câmara de Cristalina?
+R: 40 no nível fundamental e 50 nos níveis médio/técnico e superior.
+P: Quantas questões de Legislação Específica tem a prova?
+R: Nos níveis médio/técnico e superior, 10 questões, de 1 ponto cada (item 5.1).
+P: Quantas alternativas tem cada questão?
+R: 4, de A a D, com uma única correta (item 5.1.3).
+
+## Quando sai o gabarito da Câmara de Cristalina e qual o prazo do recurso?
+URL: https://araujo19con.github.io/questaodiaria/camara-cristalina/gabarito-e-recurso/
+Atualizado em: 2026-12-10
+Quando sai o gabarito preliminar da Câmara de Cristalina/GO (Consulplan, prova 20/12/2026), prazo de 2 dias úteis e como fazer o recurso.
+
+Seções: Regras do edital (item 9) | Perguntas frequentes | Veja também
+P: Quando sai o gabarito da Câmara de Cristalina e qual o prazo do recurso?
+R: O gabarito preliminar sai a partir das 16h da segunda-feira seguinte à prova, 21/12/2026. O recurso tem 2 dias úteis, contados do dia seguinte (terça-feira, 22/12), pelo sistema eletrônico do Instituto Consulplan (item 9.2).
+P: Onde faço o recurso do gabarito?
+R: No link do concurso no site do Instituto Consulplan, pelo Sistema Eletrônico de Interposição de Recursos (itens 9.2 e 9.3).
+P: Posso recorrer por e-mail?
+R: Não. O item 9.5 do edital rejeita recurso por outros meios, como correio e fax.
+P: Se uma questão for anulada, vale só para quem recorreu?
+R: Não. Os itens 9.11 e 9.12 dizem que vale para todos os candidatos.
+
+## Quanto custou e até quando foi a inscrição do concurso da Câmara de Cristalina?
+URL: https://araujo19con.github.io/questaodiaria/camara-cristalina/inscricao-e-taxa/
+Atualizado em: 2026-12-10
+Taxas de R$ 80, R$ 100 e R$ 120, prazos de inscrição e vagas por cargo do concurso da Câmara de Cristalina/GO, Consulplan, Edital 1/2026.
+
+Seções: Dados da inscrição | Vagas por cargo (item 1.2) | Perguntas frequentes | Veja também
+P: Quanto custou e até quando foi a inscrição do concurso da Câmara de Cristalina?
+R: A taxa foi de R$ 80,00 (fundamental), R$ 100,00 (médio/técnico) e R$ 120,00 (superior). As inscrições foram de 29/10 a 18/11/2026, às 16h, pelo site do Instituto Consulplan: já encerradas.
+P: Qual a banca do concurso da Câmara de Cristalina?
+R: O Instituto Consulplan, conforme o item 1.1 do edital.
+P: As inscrições ainda estão abertas?
+R: Não. Terminaram às 16h de 18/11/2026.
+P: Quantos cargos tem o concurso?
+R: 8 cargos: 3 de nível superior, 3 de médio/técnico e 2 de fundamental, além de cadastro de reserva em todos.
 
 ## Lei Orgânica de Cristalina/GO: resumo para a Consulplan
 URL: https://araujo19con.github.io/questaodiaria/camara-cristalina/lei-organica-cristalina-resumo/
@@ -2305,7 +2380,7 @@ URL: https://araujo19con.github.io/questaodiaria/camara-sao-francisco-do-sul/
 Atualizado em: 2026-12-11
 Legislação Municipal da Câmara de São Francisco do Sul/SC (FURB, prova 24/01/2027): Lei Orgânica com as Emendas até 2/2026, Regimento Interno (Res. 05/1992) e Estatuto (LC 8/2003). 10 questões grátis comentadas e amostra em PDF.
 
-Seções: O que vem no material | Concurso Câmara de São Francisco do Sul: o peso da Legislação Municipal | Lei Orgânica, Regimento Interno e Estatuto de São Francisco do Sul | Material: Legislação Câmara de São Francisco do Sul 2027 (FURB) | Como funciona a compra | 10 questões grátis de legislação da Câmara de São Francisco do Sul, comentadas | Amostra grátis em PDF | Quer treinar com simulados? | Conteúdo grátis de Câmara de São Francisco do Sul | E o Português da prova? | Perguntas frequentes | Outros materiais de legislação | Salve esta imagem no Pinterest | Situações de busca deste concurso
+Seções: O que vem no material | Concurso Câmara de São Francisco do Sul: o peso da Legislação Municipal | Lei Orgânica, Regimento Interno e Estatuto de São Francisco do Sul | Material: Legislação Câmara de São Francisco do Sul 2027 (FURB) | Como funciona a compra | 10 questões grátis de legislação da Câmara de São Francisco do Sul, comentadas | Amostra grátis em PDF | Quer treinar com simulados? | Conteúdo grátis de Câmara de São Francisco do Sul | E o Português da prova? | Perguntas frequentes | Outros materiais de legislação | Salve esta imagem no Pinterest | Situações de busca deste concurso | Mais
 P: Serve para o meu cargo?
 R: Sim. O edital cobra Lei Orgânica, Estatuto dos Servidores e Regimento Interno como Legislação Municipal para todos os cargos. Confira no edital os itens do seu cargo.
 P: As questões são de provas anteriores?
@@ -2397,6 +2472,19 @@ P: Qual o prazo do recurso do gabarito?
 R: 2 dias corridos: 26 e 27/01/2027, pela Área do Candidato.
 P: Quando sai o resultado da prova?
 R: Em 11/02/2027.
+
+## Quando sai a homologação das inscrições da Câmara de São Francisco do Sul?
+URL: https://araujo19con.github.io/questaodiaria/camara-sao-francisco-do-sul/homologacao-das-inscricoes/
+Atualizado em: 2026-12-10
+Inscrições deferidas, prazo de recurso e data da homologação das inscrições do concurso da Câmara de São Francisco do Sul/SC (FURB).
+
+Seções: Cronograma da fase de inscrições | Perguntas frequentes | Veja também
+P: Quando sai a homologação das inscrições da Câmara de São Francisco do Sul?
+R: A homologação das inscrições sai em 17/12/2026. As inscrições deferidas já foram publicadas em 10/12/2026, e o recurso contra indeferimento é de 11/12 a 12/12/2026, com resposta em 16/12/2026.
+P: Já saiu a lista de inscrições deferidas?
+R: Sim. O portal da FURB publicou as inscrições deferidas em 10/12/2026.
+P: Até quando posso recorrer de inscrição indeferida?
+R: Até 12/12/2026; o período é de 11/12 a 12/12/2026.
 
 ## Quanto custou e até quando foi a inscrição do concurso da Câmara de São Francisco do Sul?
 URL: https://araujo19con.github.io/questaodiaria/camara-sao-francisco-do-sul/inscricao-e-taxa/
@@ -2905,7 +2993,7 @@ Seções: Escolha o concurso | Provas por data | Por estado | Por banca | Págin
 
 ## Concursos de Câmara Municipal em Goiás: legislação e questões
 URL: https://araujo19con.github.io/questaodiaria/camaras-municipais/go/
-Atualizado em: 2026-12-10
+Atualizado em: 2026-12-11
 Concursos de Câmara Municipal em Goiás: Cristalina, Pires do Rio, Vila Boa, Santa Helena de Goiás, Campo Limpo de Goiás. Regimento Interno e Lei Orgânica em resumos e questões inéditas no estilo da banca.
 
 Seções: Escolha o concurso | Provas por data | Páginas de apoio (resumos e artigos grátis)
@@ -3076,7 +3164,7 @@ R: Decorridos 15 dias úteis, o silêncio importa sanção (art. 52, parágrafo 
 
 ## É possível tirar a CNH sem autoescola e o que continua obrigatório?
 URL: https://araujo19con.github.io/questaodiaria/cnh-sem-autoescola/
-Atualizado em: 2026-12-08
+Atualizado em: 2026-12-11
 CNH sem autoescola: o que a Resolução CONTRAN 1.020/2025 mudou, o que segue obrigatório (provas) e por que conferir o Detran do seu estado.
 
 Seções: Resumo | Perguntas frequentes | Para a prova teórica | Fontes e conferência
@@ -3116,10 +3204,10 @@ Seções: 1. Liste todas as dívidas | 2. Pare de criar dívida nova | 3. Renego
 
 ## Como será o processo de escolha de conselheiro tutelar em 2027?
 URL: https://araujo19con.github.io/questaodiaria/conselheiro-tutelar-2027/
-Atualizado em: 2026-12-10
+Atualizado em: 2026-12-11
 Guia do processo de escolha de conselheiro tutelar em 2027: data unificada, requisitos, prova, edital, votação e a base do ECA, com fonte oficial.
 
-Seções: Perguntas frequentes | Perguntas deste guia
+Seções: Perguntas frequentes | Perguntas deste guia | Resumo do ECA e 81 questões comentadas
 P: A eleição do Conselho Tutelar é em 2027?
 R: Sim. A regra do art. 139, § 1º, do ECA leva o próximo processo de escolha ao primeiro domingo de outubro de 2027, dia 3, porque a última eleição presidencial foi em 2026.
 P: Onde fica o edital do meu município?
@@ -3127,10 +3215,10 @@ R: O edital é publicado pelo CMDCA do município, com antecedência mínima de 
 
 ## Quais são as atribuições do Conselho Tutelar?
 URL: https://araujo19con.github.io/questaodiaria/conselheiro-tutelar-2027/atribuicoes-do-conselho-tutelar/
-Atualizado em: 2026-12-10
+Atualizado em: 2026-12-11
 As atribuições do Conselho Tutelar no art. 136 do ECA, inciso por inciso, e o que o conselho não pode fazer sozinho, como afastar a criança da família.
 
-Seções: Principais incisos do art. 136 | O que o conselho não faz sozinho | Perguntas frequentes | Perguntas relacionadas
+Seções: Principais incisos do art. 136 | O que o conselho não faz sozinho | Perguntas frequentes | Perguntas relacionadas | Resumo do ECA e 81 questões comentadas
 P: O Conselho Tutelar pode tirar a criança da família?
 R: Não sozinho. O art. 101, § 2º, do ECA dá competência exclusiva à autoridade judiciária para o afastamento do convívio familiar, ressalvadas medidas emergenciais para proteção de vítimas de violência ou abuso sexual.
 P: O Conselho Tutelar julga processos?
@@ -3138,10 +3226,10 @@ R: Não. O art. 131 o define como órgão não jurisdicional. Suas decisões só
 
 ## Como funciona a votação e a propaganda na escolha do Conselho Tutelar?
 URL: https://araujo19con.github.io/questaodiaria/conselheiro-tutelar-2027/como-funciona-a-votacao-e-a-propaganda-no-conselho-tutelar/
-Atualizado em: 2026-12-10
+Atualizado em: 2026-12-11
 Voto facultativo e secreto, candidatura individual e regras de propaganda e brindes na escolha do Conselho Tutelar, segundo o ECA e a Resolução 231/2022.
 
-Seções: Quem apura e quem nomeia | Propaganda e brindes | Perguntas frequentes | Perguntas relacionadas
+Seções: Quem apura e quem nomeia | Propaganda e brindes | Perguntas frequentes | Perguntas relacionadas | Resumo do ECA e 81 questões comentadas
 P: O voto para conselheiro tutelar é obrigatório?
 R: Não. A Resolução CONANDA nº 231/2022 (art. 5º, I) prevê voto facultativo, uninominal e secreto dos eleitores do município ou do Distrito Federal.
 P: Candidato a conselheiro tutelar pode distribuir brindes?
@@ -3149,10 +3237,10 @@ R: Não. O art. 139, § 3º, do ECA veda doar, oferecer, prometer ou entregar be
 
 ## Onde sai o edital do processo de escolha de conselheiro tutelar em 2027?
 URL: https://araujo19con.github.io/questaodiaria/conselheiro-tutelar-2027/edital-de-conselheiro-tutelar-2027/
-Atualizado em: 2026-12-10
+Atualizado em: 2026-12-11
 Quem publica o edital do processo de escolha de conselheiro tutelar em 2027, com que antecedência e o que ele deve conter, segundo a Resolução CONANDA 231/2022.
 
-Seções: O que o edital deve prever (art. 7º, § 1º) | Onde procurar | Perguntas frequentes | Perguntas relacionadas
+Seções: O que o edital deve prever (art. 7º, § 1º) | Onde procurar | Perguntas frequentes | Perguntas relacionadas | Resumo do ECA e 81 questões comentadas
 P: Quem publica o edital do Conselho Tutelar?
 R: O Conselho Municipal dos Direitos da Criança e do Adolescente, que é o responsável pelo processo de escolha (ECA, art. 139; Resolução CONANDA nº 231/2022, art. 7º).
 P: O edital do Conselho Tutelar pode exigir mais que o ECA?
@@ -3160,10 +3248,10 @@ R: Só o que a lei municipal previr e for compatível com as atribuições do co
 
 ## Como funcionam a impugnação e o recurso no processo de escolha do Conselho Tutelar?
 URL: https://araujo19con.github.io/questaodiaria/conselheiro-tutelar-2027/impugnacao-e-recurso-no-processo-de-escolha/
-Atualizado em: 2026-12-10
+Atualizado em: 2026-12-11
 Prazo de impugnação de candidaturas ao Conselho Tutelar, quem decide os recursos e quando cabe recurso na prova de conhecimentos, pela Resolução 231/2022.
 
-Seções: Passos previstos na resolução | Recurso na prova de conhecimentos | Perguntas frequentes | Perguntas relacionadas
+Seções: Passos previstos na resolução | Recurso na prova de conhecimentos | Perguntas frequentes | Perguntas relacionadas | Resumo do ECA e 81 questões comentadas
 P: Quem pode impugnar uma candidatura a conselheiro tutelar?
 R: Qualquer cidadão, em cinco dias contados da publicação da relação de inscritos, segundo o art. 11, § 2º, da Resolução CONANDA nº 231/2022.
 P: Para quem se recorre da decisão da comissão especial?
@@ -3171,10 +3259,10 @@ R: Para a plenária do Conselho Municipal dos Direitos da Criança e do Adolesce
 
 ## Quais medidas o ECA prevê para os pais ou responsável, no art. 129?
 URL: https://araujo19con.github.io/questaodiaria/conselheiro-tutelar-2027/medidas-aplicaveis-aos-pais-art-129/
-Atualizado em: 2026-12-10
+Atualizado em: 2026-12-11
 As dez medidas do art. 129 do ECA aplicáveis aos pais ou responsável e a divisão entre as que o Conselho Tutelar aplica (I a VII) e as só judiciais (VIII a X).
 
-Seções: O rol do art. 129 | Afastamento do agressor | Perguntas frequentes | Perguntas relacionadas
+Seções: O rol do art. 129 | Afastamento do agressor | Perguntas frequentes | Perguntas relacionadas | Resumo do ECA e 81 questões comentadas
 P: O Conselho Tutelar pode advertir os pais?
 R: Sim. A advertência é a medida do art. 129, VII, e o art. 136, II, autoriza o Conselho Tutelar a aplicar as medidas dos incisos I a VII.
 P: Quem decide a perda da guarda?
@@ -3182,10 +3270,10 @@ R: A autoridade judiciária. Perda da guarda, destituição da tutela e suspens�
 
 ## Quais são as medidas de proteção do ECA, no art. 101?
 URL: https://araujo19con.github.io/questaodiaria/conselheiro-tutelar-2027/medidas-de-protecao-do-eca-art-101/
-Atualizado em: 2026-12-10
+Atualizado em: 2026-12-11
 As nove medidas de proteção do art. 101 do ECA, quais o Conselho Tutelar aplica (I a VII) e o que só a Justiça decide, como acolhimento e família substituta.
 
-Seções: O rol do art. 101 | O que é do juiz | Perguntas frequentes | Perguntas relacionadas
+Seções: O rol do art. 101 | O que é do juiz | Perguntas frequentes | Perguntas relacionadas | Resumo do ECA e 81 questões comentadas
 P: Quais medidas de proteção o Conselho Tutelar aplica?
 R: As do art. 101, incisos I a VII, conforme o art. 136, I, do ECA. A colocação em família substituta (IX) é decidida pela Justiça.
 P: O acolhimento institucional é privação de liberdade?
@@ -3193,10 +3281,10 @@ R: Não. O art. 101, § 1º, do ECA diz que o acolhimento institucional e o fami
 
 ## O que cai na prova de conselheiro tutelar?
 URL: https://araujo19con.github.io/questaodiaria/conselheiro-tutelar-2027/o-que-cai-na-prova-de-conselheiro-tutelar/
-Atualizado em: 2026-12-10
+Atualizado em: 2026-12-11
 A lei federal não fixa o conteúdo da prova de conselheiro tutelar. Veja o que define o edital e quais artigos do ECA formam a base comum de estudo.
 
-Seções: Base comum para estudar já | O que o edital pode acrescentar | Perguntas frequentes | Perguntas relacionadas
+Seções: Base comum para estudar já | O que o edital pode acrescentar | Perguntas frequentes | Perguntas relacionadas | Resumo do ECA e 81 questões comentadas
 P: Quais artigos do ECA estudar para conselheiro tutelar?
 R: Comece pelos arts. 131 a 140, que tratam do Conselho Tutelar, e pelos arts. 98 a 102 e 129, das medidas de proteção e das medidas aplicáveis aos pais. O edital do município define o programa efetivo.
 P: Existe conteúdo programático nacional para conselheiro tutelar?
@@ -3204,10 +3292,10 @@ R: Não. A lei federal fixa a data unificada e as regras gerais do processo, mas
 
 ## Quando é a posse do conselheiro tutelar e quem não pode servir junto?
 URL: https://araujo19con.github.io/questaodiaria/conselheiro-tutelar-2027/posse-e-impedimentos-do-conselheiro-tutelar/
-Atualizado em: 2026-12-10
+Atualizado em: 2026-12-11
 A posse dos conselheiros tutelares é em 10 de janeiro do ano seguinte à escolha. Veja também quem é impedido de servir no mesmo Conselho, pelo art. 140 do ECA.
 
-Seções: Impedimentos (art. 140) | Perguntas frequentes | Perguntas relacionadas
+Seções: Impedimentos (art. 140) | Perguntas frequentes | Perguntas relacionadas | Resumo do ECA e 81 questões comentadas
 P: Em que dia toma posse o conselheiro tutelar?
 R: Em 10 de janeiro do ano subsequente ao processo de escolha, conforme o art. 139, § 2º, do ECA. Para a escolha de outubro de 2027, a data é 10 de janeiro de 2028.
 P: Dois irmãos podem ser conselheiros tutelares no mesmo Conselho?
@@ -3215,10 +3303,10 @@ R: Não. O art. 140 do ECA impede de servir no mesmo Conselho, entre outros, os 
 
 ## Quando é a eleição do Conselho Tutelar em 2027?
 URL: https://araujo19con.github.io/questaodiaria/conselheiro-tutelar-2027/quando-e-a-eleicao-do-conselho-tutelar-2027/
-Atualizado em: 2026-12-10
+Atualizado em: 2026-12-11
 Data unificada do processo de escolha dos conselheiros tutelares em 2027, a data da posse e o prazo mínimo do edital, com base no ECA e na Resolução 231/2022.
 
-Seções: Datas que dá para calcular | O que a data nacional não resolve | Perguntas frequentes | Perguntas relacionadas
+Seções: Datas que dá para calcular | O que a data nacional não resolve | Perguntas frequentes | Perguntas relacionadas | Resumo do ECA e 81 questões comentadas
 P: Quando foi a última eleição do Conselho Tutelar?
 R: Em 1º de outubro de 2023, o primeiro domingo de outubro do ano seguinte à eleição presidencial de 2022, conforme a regra do art. 139, § 1º, do ECA.
 P: A eleição do Conselho Tutelar é no mesmo dia em todo o Brasil?
@@ -3226,10 +3314,10 @@ R: Sim. O art. 139, § 1º, do ECA estabelece data unificada em todo o territór
 
 ## Quanto ganha um conselheiro tutelar e qual é o mandato?
 URL: https://araujo19con.github.io/questaodiaria/conselheiro-tutelar-2027/quantos-conselheiros-mandato-e-salario-do-conselho-tutelar/
-Atualizado em: 2026-12-10
+Atualizado em: 2026-12-11
 O ECA não fixa o salário do conselheiro tutelar: a remuneração vem de lei municipal. Veja o mandato de 4 anos, os 5 membros e os direitos do art. 134.
 
-Seções: Direitos que o ECA garante, qualquer que seja o valor | Perguntas frequentes | Perguntas relacionadas
+Seções: Direitos que o ECA garante, qualquer que seja o valor | Perguntas frequentes | Perguntas relacionadas | Resumo do ECA e 81 questões comentadas
 P: Qual é o salário de conselheiro tutelar?
 R: O ECA não fixa salário. Cada município define a remuneração por lei, conforme o art. 134. O valor aparece na lei municipal e costuma constar do edital.
 P: Conselheiro tutelar pode ser reeleito?
@@ -3237,10 +3325,10 @@ R: O art. 132 permite recondução por novos processos de escolha, isto é, o co
 
 ## Quem organiza e fiscaliza o processo de escolha do Conselho Tutelar?
 URL: https://araujo19con.github.io/questaodiaria/conselheiro-tutelar-2027/quem-organiza-o-processo-de-escolha-do-conselho-tutelar/
-Atualizado em: 2026-12-10
+Atualizado em: 2026-12-11
 Quem realiza e quem fiscaliza o processo de escolha dos conselheiros tutelares segundo o art. 139 do ECA e a Resolução 231/2022 do CONANDA.
 
-Seções: Comissão especial | Justiça Eleitoral | Perguntas frequentes | Perguntas relacionadas
+Seções: Comissão especial | Justiça Eleitoral | Perguntas frequentes | Perguntas relacionadas | Resumo do ECA e 81 questões comentadas
 P: A Justiça Eleitoral organiza a eleição do Conselho Tutelar?
 R: Não. O art. 139 do ECA atribui a responsabilidade ao CMDCA, com fiscalização do Ministério Público. A Justiça Eleitoral pode apoiar, mas não conduz o processo.
 P: Quem fiscaliza a escolha dos conselheiros tutelares?
@@ -3248,10 +3336,10 @@ R: O Ministério Público, conforme o art. 139 do ECA e o art. 5º, III, da Reso
 
 ## Quem pode ser candidato a conselheiro tutelar?
 URL: https://araujo19con.github.io/questaodiaria/conselheiro-tutelar-2027/quem-pode-ser-candidato-a-conselheiro-tutelar/
-Atualizado em: 2026-12-10
+Atualizado em: 2026-12-11
 Requisitos do art. 133 do ECA para candidatura ao Conselho Tutelar e o que a lei local pode exigir a mais, segundo a Resolução CONANDA nº 231/2022.
 
-Seções: O que a lei do município pode acrescentar | Como ler isso na prática | Perguntas frequentes | Perguntas relacionadas
+Seções: O que a lei do município pode acrescentar | Como ler isso na prática | Perguntas frequentes | Perguntas relacionadas | Resumo do ECA e 81 questões comentadas
 P: Precisa de ensino médio para ser conselheiro tutelar?
 R: O art. 133 do ECA não exige. A Resolução CONANDA nº 231/2022 (art. 12, § 2º) admite que a lei local exija, no mínimo, o ensino médio completo. Confirme na lei e no edital do seu município.
 P: Candidato precisa morar no município?
@@ -3259,10 +3347,10 @@ R: Sim. Residir no município é o terceiro requisito do art. 133 do ECA.
 
 ## Onde achar um simulado gratuito de conselheiro tutelar com questões do ECA?
 URL: https://araujo19con.github.io/questaodiaria/conselheiro-tutelar-2027/simulado-gratis-eca-conselheiro-tutelar/
-Atualizado em: 2026-12-10
+Atualizado em: 2026-12-11
 Simulado gratuito com 12 questões comentadas do ECA e da Resolução CONANDA 231/2022 para quem vai participar do processo de escolha do Conselho Tutelar.
 
-Seções: Perguntas frequentes | Perguntas relacionadas
+Seções: Perguntas frequentes | Perguntas relacionadas | Resumo do ECA e 81 questões comentadas
 P: Existe simulado grátis de conselheiro tutelar?
 R: Sim. Esta página traz 12 questões comentadas e uma amostra gratuita em PDF. São questões de elaboração própria, sobre o ECA e a Resolução CONANDA nº 231/2022.
 P: As questões são de provas de municípios?
@@ -3270,10 +3358,10 @@ R: Não. São inéditas, escritas a partir do texto do ECA e da resolução, e n
 
 ## Tem prova para ser conselheiro tutelar?
 URL: https://araujo19con.github.io/questaodiaria/conselheiro-tutelar-2027/tem-prova-para-conselheiro-tutelar/
-Atualizado em: 2026-12-10
+Atualizado em: 2026-12-11
 Quando existe prova de conhecimentos no processo de escolha de conselheiro tutelar, quem a prevê e se ela é eliminatória, segundo a Resolução CONANDA 231/2022.
 
-Seções: Como a resolução trata a prova | Então meu município vai ter prova? | Perguntas frequentes | Perguntas relacionadas
+Seções: Como a resolução trata a prova | Então meu município vai ter prova? | Perguntas frequentes | Perguntas relacionadas | Resumo do ECA e 81 questões comentadas
 P: A prova de conselheiro tutelar é eliminatória?
 R: Quando existe, sim: a Resolução CONANDA nº 231/2022 (art. 12, § 3º) dá à prova de conhecimentos caráter eliminatório, com prazo para recurso à comissão especial.
 P: A prova de conselheiro tutelar é igual em todo o país?
@@ -3634,7 +3722,7 @@ Seções: Quer o resumo completo e 60 questões? | Mais conteúdo grátis de Ét
 
 ## Quem precisa fazer o exame toxicológico para tirar a primeira CNH?
 URL: https://araujo19con.github.io/questaodiaria/exame-toxicologico-cnh/
-Atualizado em: 2026-12-10
+Atualizado em: 2026-12-11
 Quem precisa do exame toxicológico na primeira CNH (categorias A e B), como funciona, janela de 90 dias e o que acontece se der positivo. Com fontes.
 
 Seções: Resumo | Perguntas frequentes | Para a prova teórica | Fontes e conferência
@@ -4562,7 +4650,7 @@ R: Pode, ou optar por integrar-se ao sistema estadual ou compor com ele um siste
 
 ## Quais leis federais caem em concursos municipais e o que mudou?
 URL: https://araujo19con.github.io/questaodiaria/legislacao-federal-concursos-municipais/
-Atualizado em: 2026-12-10
+Atualizado em: 2026-12-11
 As 8 leis federais que mais aparecem em concursos de câmaras e prefeituras, 3 questões grátis e as redações revogadas que o material antigo repete.
 
 Seções: As 8 leis do módulo | Três redações que o material antigo ainda repete | 3 questões grátis comentadas | Perguntas frequentes | Material completo: Legislação Federal Base para Concursos Municipais | Cada lei e cada dúvida, em uma página | Concursos abertos que cobram leis federais
@@ -4577,7 +4665,7 @@ R: Não. É um material de base, sem data de prova, que serve para qualquer conc
 
 ## Quem é professor pode acumular com outro cargo público depois da EC 138/2025?
 URL: https://araujo19con.github.io/questaodiaria/legislacao-federal-concursos-municipais/acumulacao-de-cargos-professor-ec-138-2025/
-Atualizado em: 2026-12-10
+Atualizado em: 2026-12-11
 Acumulação de cargos públicos depois da EC 138/2025: dois cargos de professor, professor com outro de qualquer natureza e dois de saúde, com o art. 37, XVI.
 
 Seções: Hipóteses de acumulação do inciso XVI | Perguntas frequentes | Material completo: Legislação Federal Base para Concursos Municipais | Mais conteúdo grátis
@@ -4590,7 +4678,7 @@ R: Sim. O inciso XVII a estende a empregos e funções em autarquias, fundaçõe
 
 ## O que cai do art. 37 da Constituição Federal em concursos de câmaras e prefeituras?
 URL: https://araujo19con.github.io/questaodiaria/legislacao-federal-concursos-municipais/constituicao-federal-art-37-administracao-publica/
-Atualizado em: 2026-12-10
+Atualizado em: 2026-12-11
 Art. 37 da Constituição Federal para concursos de câmaras e prefeituras: princípios, concurso, acumulação, teto e improbidade, com o inciso de cada regra.
 
 Seções: Regras mais cobradas, com o dispositivo | O que mudou: acumulação de cargos | Perguntas frequentes | Material completo: Legislação Federal Base para Concursos Municipais | Mais conteúdo grátis
@@ -4616,7 +4704,7 @@ R: Ninguém pode prometer isso. Ela cobre apenas o que o edital listar: confira 
 
 ## O que cai da Lei de Acesso à Informação (Lei 12.527/2011) em concursos municipais?
 URL: https://araujo19con.github.io/questaodiaria/legislacao-federal-concursos-municipais/lei-12527-2011-lei-de-acesso-a-informacao/
-Atualizado em: 2026-12-10
+Atualizado em: 2026-12-11
 Lei de Acesso à Informação (Lei 12.527/2011) para concursos municipais: transparência ativa, prazos de 20 e 10 dias, graus de sigilo e dados pessoais.
 
 Seções: Regras mais cobradas, com o artigo | Perguntas frequentes | Material completo: Legislação Federal Base para Concursos Municipais | Mais conteúdo grátis
@@ -4629,7 +4717,7 @@ R: Não. São vedadas exigências sobre os motivos da solicitação (art. 10, §
 
 ## O que cai da Lei 13.460/2017, de Defesa do Usuário de Serviços Públicos, e quais são os prazos de vigência?
 URL: https://araujo19con.github.io/questaodiaria/legislacao-federal-concursos-municipais/lei-13460-2017-defesa-do-usuario-de-servicos-publicos/
-Atualizado em: 2026-12-10
+Atualizado em: 2026-12-11
 Lei 13.460/2017 para concursos municipais: manifestações, ouvidoria, 30 dias, Conselho de Usuários e os prazos de vigência de 360, 540 e 720 dias.
 
 Seções: Regras mais cobradas, com o artigo | Perguntas frequentes | Material completo: Legislação Federal Base para Concursos Municipais | Mais conteúdo grátis
@@ -4642,7 +4730,7 @@ R: 30 dias, prorrogáveis uma única vez, de forma justificada, por igual perío
 
 ## O que cai da LGPD (Lei 13.709/2018) em concursos de câmaras e prefeituras?
 URL: https://araujo19con.github.io/questaodiaria/legislacao-federal-concursos-municipais/lei-13709-2018-lgpd-no-servico-publico/
-Atualizado em: 2026-12-10
+Atualizado em: 2026-12-11
 LGPD (Lei 13.709/2018) para concursos municipais: princípios, dado pessoal e sensível, controlador, operador, encarregado, direitos do titular e Poder Público.
 
 Seções: Regras mais cobradas, com o artigo | Perguntas frequentes | Material completo: Legislação Federal Base para Concursos Municipais | Mais conteúdo grátis
@@ -4655,7 +4743,7 @@ R: Sim. O art. 23 exige que o ente informe as hipóteses de tratamento e indique
 
 ## O que cai da Lei 14.133/2021, a Lei de Licitações e Contratos, em concursos municipais?
 URL: https://araujo19con.github.io/questaodiaria/legislacao-federal-concursos-municipais/lei-14133-2021-licitacoes-e-contratos/
-Atualizado em: 2026-12-10
+Atualizado em: 2026-12-11
 Lei 14.133/2021 para concursos municipais: princípios, fases, modalidades, dispensa por valor, aditivos de 25%, sanções e as três linhas de defesa.
 
 Seções: Regras mais cobradas, com o artigo | Perguntas frequentes | Material completo: Legislação Federal Base para Concursos Municipais | Mais conteúdo grátis
@@ -4668,7 +4756,7 @@ R: 25% do valor inicial atualizado, e 50% em reforma de edifício ou de equipame
 
 ## O que cai da Lei 4.320/1964, de normas gerais de Direito Financeiro, em concursos municipais?
 URL: https://araujo19con.github.io/questaodiaria/legislacao-federal-concursos-municipais/lei-4320-1964-normas-gerais-de-direito-financeiro/
-Atualizado em: 2026-12-10
+Atualizado em: 2026-12-11
 Lei 4.320/1964 para concursos municipais: princípios orçamentários, receitas e despesas, exercício financeiro, empenho, liquidação e pagamento.
 
 Seções: Regras mais cobradas, com o artigo | Perguntas frequentes | Material completo: Legislação Federal Base para Concursos Municipais | Mais conteúdo grátis
@@ -4681,7 +4769,7 @@ R: Unidade, universalidade e anualidade.
 
 ## O que cai da Lei 8.159/1991, a Política Nacional de Arquivos, e o que está revogado?
 URL: https://araujo19con.github.io/questaodiaria/legislacao-federal-concursos-municipais/lei-8159-1991-politica-nacional-de-arquivos/
-Atualizado em: 2026-12-10
+Atualizado em: 2026-12-11
 Lei 8.159/1991 para concursos municipais: gestão documental, arquivos correntes, intermediários e permanentes, eliminação, CONARQ e o art. 22 revogado.
 
 Seções: Regras mais cobradas, com o artigo | O que está revogado | Perguntas frequentes | Material completo: Legislação Federal Base para Concursos Municipais | Mais conteúdo grátis
@@ -4694,7 +4782,7 @@ R: Não. São inalienáveis e imprescritíveis (art. 10).
 
 ## O que cai da Lei de Responsabilidade Fiscal (LC 101/2000) em concursos de câmaras e prefeituras?
 URL: https://araujo19con.github.io/questaodiaria/legislacao-federal-concursos-municipais/lei-complementar-101-2000-lei-de-responsabilidade-fiscal/
-Atualizado em: 2026-12-10
+Atualizado em: 2026-12-11
 Lei de Responsabilidade Fiscal (LC 101/2000) para concursos municipais: limites de pessoal, limite prudencial, fim de mandato, relatórios e transparência.
 
 Seções: Regras mais cobradas, com o artigo | Perguntas frequentes | Material completo: Legislação Federal Base para Concursos Municipais | Mais conteúdo grátis
@@ -4707,7 +4795,7 @@ R: 95% do limite legal de despesa com pessoal; ultrapassado, ficam vedados reaju
 
 ## Qual o limite de despesa com pessoal da Câmara Municipal pela Lei de Responsabilidade Fiscal?
 URL: https://araujo19con.github.io/questaodiaria/legislacao-federal-concursos-municipais/limite-despesa-pessoal-camara-municipal-lrf/
-Atualizado em: 2026-12-10
+Atualizado em: 2026-12-11
 Qual o limite de despesa com pessoal do Legislativo municipal pela LRF: 60% da RCL no Município, 6% para a Câmara, 54% para o Executivo e limite prudencial.
 
 Seções: Os números, com o artigo | Perguntas frequentes | Material completo: Legislação Federal Base para Concursos Municipais | Mais conteúdo grátis
@@ -4720,7 +4808,7 @@ R: Entra o limite prudencial do art. 22, com vedações como reajuste, criação
 
 ## Quais trechos de legislação federal estão desatualizados em muito material de estudo?
 URL: https://araujo19con.github.io/questaodiaria/legislacao-federal-concursos-municipais/redacao-desatualizada-em-material-de-legislacao/
-Atualizado em: 2026-12-10
+Atualizado em: 2026-12-11
 Três trechos de legislação federal que material desatualizado ainda cobra errado: art. 37, XVI, b da CF, art. 25 da Lei 13.460/2017 e art. 22 da Lei 8.159/1991.
 
 Seções: O que mudou, trecho a trecho | Como conferir qualquer dispositivo | Perguntas frequentes | Material completo: Legislação Federal Base para Concursos Municipais | Mais conteúdo grátis
@@ -4733,7 +4821,7 @@ R: Não. São 360, 540 e 720 dias.
 
 ## Existe simulado de legislação federal para concurso de câmara ou prefeitura?
 URL: https://araujo19con.github.io/questaodiaria/legislacao-federal-concursos-municipais/simulados-finais/
-Atualizado em: 2026-12-10
+Atualizado em: 2026-12-11
 Simulados Finais Legislação Federal Base: 50 itens Certo/Errado sobre Lei 14.133, 4.320, LRF, LAI, LGPD, 13.460 e 8.159, por R$ 14,90.
 
 Seções: Perguntas frequentes
@@ -5304,7 +5392,7 @@ Seções: Escolha o concurso | Provas por data | Por banca | Páginas de apoio (
 
 ## Com quantos pontos a CNH é suspensa e por quanto tempo?
 URL: https://araujo19con.github.io/questaodiaria/pontos-cnh-suspensao/
-Atualizado em: 2026-12-10
+Atualizado em: 2026-12-11
 Pontos na CNH: com quantos pontos há suspensão (20, 30 ou 40 em 12 meses), prazos de 6 meses a 1 ano e o que muda para motorista profissional. Com fonte.
 
 Seções: Resumo | Perguntas frequentes | Para a prova teórica | Fontes e conferência
@@ -5988,7 +6076,7 @@ Seções: Como funciona | Exemplos do tipo de resposta | Assinatura
 
 ## Como é a prova teórica da ANAC para piloto de drone e quem precisa fazer?
 URL: https://araujo19con.github.io/questaodiaria/prova-anac-drone/
-Atualizado em: 2026-12-10
+Atualizado em: 2026-12-11
 Prova teórica da ANAC para piloto de drone: obrigatória a partir de 01/01/2027 (RBAC 100), com consulta e nota mínima de 70%. Resumo, números e questões grátis.
 
 Seções: Quem precisa fazer a prova da ANAC de drone a partir de 2027? | Como é a avaliação teórica da ANAC? | Números que mais confundem | Teste-se com questões comentadas | Resumo de consulta rápida: para abrir ao lado da prova | Leia também | Perguntas frequentes | Perguntas frequentes sobre este tema | A virada de 2027: dúvidas de quem voa drone
@@ -6009,7 +6097,7 @@ R: Não. É material independente, sem vínculo com a ANAC, o DECEA ou qualquer 
 
 ## Qual a altura máxima para voar drone e a distância mínima de pessoas?
 URL: https://araujo19con.github.io/questaodiaria/prova-anac-drone/altura-maxima-e-distancia/
-Atualizado em: 2026-12-10
+Atualizado em: 2026-12-11
 Limites do drone pela ANAC: 120 m de altura, 30 m horizontais de pessoas não envolvidas, categoria aberta até 25 kg e avaliação de risco.
 
 Seções: Perguntas frequentes | Veja também
@@ -6022,7 +6110,7 @@ R: É quem tem presença dispensável na operação, mas concorda expressamente,
 
 ## Drone de até 250 g precisa de prova, cadastro ou seguro?
 URL: https://araujo19con.github.io/questaodiaria/prova-anac-drone/ate-250-gramas/
-Atualizado em: 2026-12-10
+Atualizado em: 2026-12-11
 O que a ANAC exige de drone de até 250 g: sem prova teórica do RBAC 100, sem seguro, limite de 120 m e regras da Resolução 806/2026.
 
 Seções: Perguntas frequentes | Veja também | A virada de 2027: dúvidas de quem voa drone
@@ -6035,7 +6123,7 @@ R: Sim, desde que acompanhado por piloto maior de 18 anos (Res. 806, art. 7º).
 
 ## Até quando posso pilotar drone sem a prova da ANAC?
 URL: https://araujo19con.github.io/questaodiaria/prova-anac-drone/ate-quando-sem-a-prova/
-Atualizado em: 2026-12-10
+Atualizado em: 2026-12-11
 Prazo da dispensa da prova teórica da ANAC para piloto de drone: vale até 31/12/2026, o que diz a Resolução 805/2026 e quem continua fora do exame.
 
 Seções: Perguntas frequentes | Veja também
@@ -6048,7 +6136,7 @@ R: Nos textos oficiais consultados em 10/12/2026 não há prorrogação. Confira
 
 ## Preciso cadastrar o drone na ANAC e por quanto tempo vale?
 URL: https://araujo19con.github.io/questaodiaria/prova-anac-drone/cadastro-da-aeronave/
-Atualizado em: 2026-12-10
+Atualizado em: 2026-12-11
 Cadastro do drone na ANAC (SISANT): quem precisa, validade de 24 meses, prazo de 6 meses para revalidar e como fica o drone de até 250 g.
 
 Seções: Perguntas frequentes | Veja também | A virada de 2027: dúvidas de quem voa drone
@@ -6063,7 +6151,7 @@ R: O sistema de cadastro da ANAC é o SISANT.
 
 ## Como me inscrevo na prova da ANAC para piloto de drone?
 URL: https://araujo19con.github.io/questaodiaria/prova-anac-drone/como-se-inscrever/
-Atualizado em: 2026-12-10
+Atualizado em: 2026-12-11
 Passo a passo para se inscrever na avaliação teórica da ANAC para piloto de drone no Portal de Capacitação: conta, nome e CPF corretos e nota mínima de 70%.
 
 Seções: Perguntas frequentes | Veja também
@@ -6078,7 +6166,7 @@ R: A página oficial consultada não informa o número de questões.
 
 ## A prova da ANAC para piloto de drone é com consulta e qual a nota mínima?
 URL: https://araujo19con.github.io/questaodiaria/prova-anac-drone/consulta-e-nota-minima/
-Atualizado em: 2026-12-10
+Atualizado em: 2026-12-11
 A prova teórica da ANAC para piloto de drone permite consulta a material próprio e exige 70% de acerto. Onde fazer e como usar a consulta a seu favor.
 
 Seções: O que diz a página oficial da avaliação | Como usar a consulta a seu favor | Depois de aprovado: documentos à mão | Resumo de consulta rápida: para abrir ao lado da prova | Leia também | Perguntas frequentes | A virada de 2027: dúvidas de quem voa drone
@@ -6095,7 +6183,7 @@ R: Na categoria aberta, a ANAC recomenda ter à mão o comprovante de cadastro d
 
 ## Que documentos preciso ter ao voar drone em 2027?
 URL: https://araujo19con.github.io/questaodiaria/prova-anac-drone/documentos-para-voar/
-Atualizado em: 2026-12-10
+Atualizado em: 2026-12-11
 Documentos que a ANAC recomenda ter ao operar drone: cadastro, avaliação de risco, seguro e comprovante da prova teórica, na categoria aberta e na específica.
 
 Seções: Perguntas frequentes | Veja também
@@ -6108,7 +6196,7 @@ R: Sim: autorização operacional quando aplicável, COE quando exigido e regist
 
 ## Que material posso consultar durante a prova da ANAC para drone?
 URL: https://araujo19con.github.io/questaodiaria/prova-anac-drone/material-de-consulta/
-Atualizado em: 2026-12-10
+Atualizado em: 2026-12-11
 Que material consultar durante a avaliação teórica da ANAC para piloto de drone: o que a ANAC permite, as normas-base e como um resumo de consulta ajuda.
 
 Seções: Perguntas frequentes | Veja também
@@ -6121,7 +6209,7 @@ R: A página diz que o material de referência deve ser providenciado pelo próp
 
 ## Menor de 18 anos pode pilotar drone pelo RBAC 100?
 URL: https://araujo19con.github.io/questaodiaria/prova-anac-drone/menor-de-18-anos/
-Atualizado em: 2026-12-10
+Atualizado em: 2026-12-11
 Menor de 18 anos pode pilotar drone pelo RBAC 100? A regra do item 100.13(c): acompanhamento por piloto maior de 18 anos e o que vale para drone de até 250 g.
 
 Seções: Perguntas frequentes | Veja também
@@ -6132,7 +6220,7 @@ R: O piloto remoto maior de 18 anos que o acompanha é o responsável pela opera
 
 ## O que acontece se eu voar drone sem a prova da ANAC?
 URL: https://araujo19con.github.io/questaodiaria/prova-anac-drone/o-que-acontece-sem-a-prova/
-Atualizado em: 2026-12-10
+Atualizado em: 2026-12-11
 O que a norma prevê para quem voa drone sem o exame teórico da ANAC a partir de 2027: o item 100.13(b), o 100.601 e o art. 33 da Lei das Contravenções.
 
 Seções: Perguntas frequentes | Veja também
@@ -6145,7 +6233,7 @@ R: Não. A ANAC informa que a aprovação é requisito necessário, mas não suf
 
 ## O que cai na prova teórica da ANAC para piloto de drone?
 URL: https://araujo19con.github.io/questaodiaria/prova-anac-drone/o-que-cai/
-Atualizado em: 2026-12-10
+Atualizado em: 2026-12-11
 O que cai na prova teórica da ANAC para piloto de drone: RBAC 100 (categorias, definições, seguro, cadastro), Resolução 806/2026 e regras do DECEA (ICA 100-40).
 
 Seções: Temas do RBAC nº 100 | Temas do DECEA (ICA 100-40/2026) | Resumo de consulta rápida: para abrir ao lado da prova | Leia também | Perguntas frequentes | A virada de 2027: dúvidas de quem voa drone
@@ -6162,7 +6250,7 @@ R: Sim. Para o DECEA, quem usa óculos FPV precisa de observador para manter o V
 
 ## O que muda para quem voa drone em 1º de janeiro de 2027?
 URL: https://araujo19con.github.io/questaodiaria/prova-anac-drone/o-que-muda-em-2027/
-Atualizado em: 2026-12-10
+Atualizado em: 2026-12-11
 O que muda em 1º de janeiro de 2027 para quem voa drone: fim da dispensa do exame teórico da ANAC, prazos da Resolução 805/2026 e o que continua igual.
 
 Seções: Perguntas frequentes | Veja também
@@ -6175,7 +6263,7 @@ R: A Resolução 805/2026 diz que os atos emitidos sob o RBAC-E 94 permanecem v�
 
 ## A prova da ANAC para piloto de drone tem taxa?
 URL: https://araujo19con.github.io/questaodiaria/prova-anac-drone/quanto-custa/
-Atualizado em: 2026-12-10
+Atualizado em: 2026-12-11
 A prova teórica da ANAC para piloto de drone tem taxa? O que a página oficial informa, o que o RBAC 100 exige e o que é opcional, como material de consulta.
 
 Seções: Perguntas frequentes | Veja também
@@ -6188,7 +6276,7 @@ R: Não: a ANAC diz que o candidato providencia o material de referência que qu
 
 ## Quem já voa drone há anos precisa fazer a prova da ANAC em 2027?
 URL: https://araujo19con.github.io/questaodiaria/prova-anac-drone/quem-ja-voa-precisa-da-prova/
-Atualizado em: 2026-12-10
+Atualizado em: 2026-12-11
 Quem já pilota drone há anos precisa do exame teórico da ANAC em 2027? O que diz o item 100.13(b), a dispensa até 31/12/2026 e quem fica fora.
 
 Seções: Perguntas frequentes | Veja também
@@ -6201,7 +6289,7 @@ R: Não: essas operações ficam fora do RBAC 100 (100.1, e) quando até 120 m e
 
 ## Quem precisa fazer a prova da ANAC para pilotar drone em 2027?
 URL: https://araujo19con.github.io/questaodiaria/prova-anac-drone/quem-precisa/
-Atualizado em: 2026-12-10
+Atualizado em: 2026-12-11
 Quem precisa da prova teórica da ANAC para drone em 2027: pilotos sob o RBAC 100. Até 250 g e aeromodelo até 120 m ficam fora. Regras da Res. 805 e 806/2026.
 
 Seções: Precisa fazer a prova | Não precisa (pelo RBAC nº 100) | A partir de quando? | Resumo de consulta rápida: para abrir ao lado da prova | Leia também | Perguntas frequentes | A virada de 2027: dúvidas de quem voa drone
@@ -6218,7 +6306,7 @@ R: Até 31/12/2026, pelo art. 2º, parágrafo único, da Resolução ANAC nº 80
 
 ## Drone precisa de seguro?
 URL: https://araujo19con.github.io/questaodiaria/prova-anac-drone/seguro-obrigatorio/
-Atualizado em: 2026-12-10
+Atualizado em: 2026-12-11
 Seguro de drone: quando o RBAC 100 exige cobertura de danos a terceiros, as exceções previstas e a dispensa para drones de até 250 g e aeromodelos.
 
 Seções: Perguntas frequentes | Veja também | A virada de 2027: dúvidas de quem voa drone
@@ -6231,7 +6319,7 @@ R: UAS de entidades controladas pelo Estado e operações VLOS ou EVLOS até 120
 
 ## Tem simulado grátis da prova da ANAC de drone com gabarito comentado?
 URL: https://araujo19con.github.io/questaodiaria/prova-anac-drone/simulado/
-Atualizado em: 2026-12-10
+Atualizado em: 2026-12-11
 Simulado da prova da ANAC para piloto de drone com gabarito comentado: 10 questões do RBAC nº 100, cada uma com o dispositivo que decide a resposta.
 
 Seções: Como usar este simulado | Simulado: 10 questões com gabarito comentado | Para estudar o que errou | Amostra grátis e material completo | Leia também | Perguntas frequentes
@@ -6244,10 +6332,10 @@ R: Veja as regras da avaliação na página sobre consulta e nota mínima, com a
 
 ## Prova teórica da CNH 2026: quantas questões, quantos acertos e como passar
 URL: https://araujo19con.github.io/questaodiaria/prova-teorica-cnh/
-Atualizado em: 2026-12-10
+Atualizado em: 2026-12-11
 Prova teórica da CNH 2026: 30 questões, 20 acertos, uma hora e tentativas sem limite pela Resolução Contran 1.020/2025. Questões grátis do CTB comentadas.
 
-Seções: Quantas questões e quantos acertos tem a prova teórica da CNH? | A prova teórica da CNH pode ser feita de casa? | Quantas vezes posso refazer a prova teórica? | Como estudar para a prova teórica em poucos dias? | 10 regras do CTB para memorizar | Teste-se com questões do CTB | Leia também | Amostra grátis e material completo | Perguntas frequentes | Perguntas frequentes sobre este tema
+Seções: Quantas questões e quantos acertos tem a prova teórica da CNH? | A prova teórica da CNH pode ser feita de casa? | Quantas vezes posso refazer a prova teórica? | Como estudar para a prova teórica em poucos dias? | 10 regras do CTB para memorizar | Teste-se com questões do CTB | Leia também | Amostra grátis e material completo | Perguntas frequentes | Artigos do CTB que caem na prova | Perguntas frequentes sobre este tema
 P: Quantas questões tem a prova teórica da CNH?
 R: A Resolução Contran 1.020/2025 prevê 30 questões objetivas, com quatro alternativas e uma correta (arts. 31 e 33, § 1º).
 P: Quantos acertos são necessários para passar?
@@ -6265,7 +6353,7 @@ R: Legislação de trânsito (CTB), sinalização, direção defensiva, primeiro
 
 ## O que é o Banco Nacional de Questões da prova teórica da CNH?
 URL: https://araujo19con.github.io/questaodiaria/prova-teorica-cnh/banco-nacional-de-questoes/
-Atualizado em: 2026-12-10
+Atualizado em: 2026-12-11
 O que é o Banco Nacional de Questões da CNH, quem o mantém, como entra na prova de 30 questões e onde a norma manda que ele seja público.
 
 Seções: Perguntas frequentes | Veja também
@@ -6278,7 +6366,7 @@ R: As questões vêm do mesmo banco nacional. O que cada estado define é o form
 
 ## Quais são as categorias da CNH e o que cada uma permite dirigir?
 URL: https://araujo19con.github.io/questaodiaria/prova-teorica-cnh/categorias-da-cnh/
-Atualizado em: 2026-12-10
+Atualizado em: 2026-12-11
 Categorias A, B, C, D e E da CNH segundo o art. 143 do CTB: peso, lotação e tipo de veículo de cada uma, com reboque e a regra dos elétricos de 2026.
 
 Seções: Perguntas frequentes | Veja também
@@ -6293,7 +6381,7 @@ R: A C cobre carga acima de 3.500 kg; a D cobre também transporte de passageiro
 
 ## CNH sem autoescola: o que mudou para tirar a primeira habilitação
 URL: https://araujo19con.github.io/questaodiaria/prova-teorica-cnh/cnh-sem-autoescola/
-Atualizado em: 2026-12-10
+Atualizado em: 2026-12-11
 CNH sem autoescola obrigatória: curso teórico sem carga mínima, 2 horas de aula prática, carro próprio no exame. O que a Resolução Contran 1.020/2025 diz.
 
 Seções: Curso teórico: onde fazer | Aulas práticas: mínimo de duas horas | Provas | Leia também | Amostra grátis e material completo | Perguntas frequentes
@@ -6306,7 +6394,7 @@ R: Sim. O veículo do exame pode ser do Detran ou do candidato, inclusive de ter
 
 ## O que acontece depois que passo na prova teórica da CNH?
 URL: https://araujo19con.github.io/questaodiaria/prova-teorica-cnh/depois-da-prova-teorica/
-Atualizado em: 2026-12-10
+Atualizado em: 2026-12-11
 Passou na teórica da CNH? Veja a Licença de Aprendizagem digital, o mínimo de 2 horas de aulas práticas e quando liberar o exame de direção veicular.
 
 Seções: Perguntas frequentes | Veja também
@@ -6321,7 +6409,7 @@ R: A Resolução prevê instrutores autônomos, vinculados a autoescolas, a esco
 
 ## Exame prático da CNH: como funciona a pontuação
 URL: https://araujo19con.github.io/questaodiaria/prova-teorica-cnh/exame-pratico-pontuacao/
-Atualizado em: 2026-12-10
+Atualizado em: 2026-12-11
 No exame de direção da CNH, o candidato começa com zero e reprova acima de 10 pontos. Pesos por infração e regras da Resolução Contran 1.020/2025.
 
 Seções: Peso de cada infração no exame | Como o exame é conduzido | Se reprovar | Leia também | Amostra grátis e material completo | Perguntas frequentes
@@ -6332,9 +6420,42 @@ R: Leve vale 1, média 2, grave 4 e gravíssima 6 pontos (art. 45, § 1º).
 P: Posso refazer o exame prático no mesmo dia?
 R: Sim, se houver disponibilidade operacional (art. 47, § 3º). A segunda tentativa pode ser agendada sem taxa adicional (art. 47, § 2º).
 
+## Qual é a multa por excesso de velocidade no art. 218 do CTB?
+URL: https://araujo19con.github.io/questaodiaria/prova-teorica-cnh/multa-excesso-de-velocidade-art-218-ctb/
+Atualizado em: 2026-12-11
+As três faixas do art. 218 do Código de Trânsito, com a natureza da infração, o valor da multa e quando há suspensão da CNH.
+
+Seções: As três faixas do art. 218 | Perguntas frequentes | Treine para a prova teórica | Leia também
+P: Passar mais de 50% do limite suspende a CNH?
+R: O art. 218, III, prevê multa três vezes maior e suspensão do direito de dirigir. A aplicação depende de processo administrativo do órgão de trânsito.
+P: Quantos pontos vale passar até 20% do limite?
+R: É infração média, que soma 4 pontos (arts. 218, I, e 259, III).
+
+## Qual é a multa por estar sem cinto de segurança no art. 167 do CTB?
+URL: https://araujo19con.github.io/questaodiaria/prova-teorica-cnh/multa-sem-cinto-de-seguranca-art-167-ctb/
+Atualizado em: 2026-12-11
+O que o art. 167 do Código de Trânsito prevê para condutor ou passageiro sem cinto: natureza, valor, pontos e retenção do veículo.
+
+Seções: O que dizem os arts. 65 e 167 | E a criança? | Perguntas frequentes | Treine para a prova teórica | Leia também
+P: Passageiro do banco de trás precisa usar cinto?
+R: Sim. O art. 65 obriga o cinto para condutor e passageiros em todas as vias, salvo situações regulamentadas pelo Contran.
+P: O veículo pode ser retido por falta de cinto?
+R: Sim. A medida administrativa do art. 167 é a retenção do veículo até a colocação do cinto pelo infrator.
+
+## Onde é proibido ultrapassar pelo Código de Trânsito Brasileiro?
+URL: https://araujo19con.github.io/questaodiaria/prova-teorica-cnh/onde-e-proibido-ultrapassar-art-32-33-ctb/
+Atualizado em: 2026-12-11
+Curvas, aclives, pontes, faixas de pedestre, interseções e linha amarela contínua: os trechos em que o CTB proíbe a ultrapassagem.
+
+Seções: As proibições | Quanto custa descumprir | Perguntas frequentes | Treine para a prova teórica | Leia também
+P: Qual a multa por ultrapassar pelo acostamento?
+R: R$ 1.467,35: infração gravíssima com multa cinco vezes (arts. 202, I, e 258, I).
+P: Pode ultrapassar em ponte se houver sinalização permitindo?
+R: O art. 32 ressalva os trechos em que a sinalização permite a ultrapassagem. Já o art. 203 pune a ultrapassagem pela contramão em pontes.
+
 ## Prova teórica da CNH no Paraná: duração, reteste e o que mudou
 URL: https://araujo19con.github.io/questaodiaria/prova-teorica-cnh/parana/
-Atualizado em: 2026-12-10
+Atualizado em: 2026-12-11
 Prova teórica da CNH no Paraná: 30 questões, 20 acertos, 60 minutos e como está o reteste gratuito na transição da Resolução Contran 1.020/2025.
 
 Seções: Como funciona a prova teórica da CNH no Paraná? | O que estudar | Amostra grátis e material completo | Perguntas frequentes
@@ -6349,7 +6470,7 @@ R: Segundo o Detran-PR, as questões da prova ainda não estão sincronizadas co
 
 ## Primeira habilitação em 2026: o passo a passo oficial
 URL: https://araujo19con.github.io/questaodiaria/prova-teorica-cnh/passo-a-passo-primeira-habilitacao/
-Atualizado em: 2026-12-10
+Atualizado em: 2026-12-11
 Primeira habilitação passo a passo pela Resolução Contran 1.020/2025: requisitos, curso, biometria, provas, aulas práticas e Permissão.
 
 Seções: Requisitos | As etapas, na ordem | Onde a maioria tropeça | Leia também | Amostra grátis e material completo | Perguntas frequentes
@@ -6362,7 +6483,7 @@ R: Depois de um ano de Permissão para Dirigir sem infração grave ou gravíssi
 
 ## O que é a Permissão para Dirigir (PPD) e o que acontece se eu cometer infração?
 URL: https://araujo19con.github.io/questaodiaria/prova-teorica-cnh/permissao-para-dirigir/
-Atualizado em: 2026-12-10
+Atualizado em: 2026-12-11
 Permissão para Dirigir da primeira habilitação: validade de um ano, quando vira CNH e o que acontece com infração grave, gravíssima ou média reincidente.
 
 Seções: Perguntas frequentes | Veja também
@@ -6377,10 +6498,10 @@ R: Não. A Licença de Aprendizagem permite as aulas práticas antes do exame de
 
 ## Pontos na CNH: quanto vale cada infração e quando a carteira é suspensa
 URL: https://araujo19con.github.io/questaodiaria/prova-teorica-cnh/pontos-na-cnh/
-Atualizado em: 2026-12-10
+Atualizado em: 2026-12-11
 Gravíssima 7, grave 5, média 4, leve 3 pontos. Suspensão com 20, 30 ou 40 pontos em 12 meses. Regras do CTB que caem na prova teórica da CNH.
 
-Seções: Pontos por infração (CTB, art. 259) | Quando o direito de dirigir é suspenso (CTB, art. 261, I) | E quem está na Permissão para Dirigir? | Não confunda com a nota do exame prático | Leia também | Amostra grátis e material completo | Perguntas frequentes
+Seções: Pontos por infração (CTB, art. 259) | Quando o direito de dirigir é suspenso (CTB, art. 261, I) | E quem está na Permissão para Dirigir? | Não confunda com a nota do exame prático | Leia também | Amostra grátis e material completo | Perguntas frequentes | Artigos do CTB que caem na prova
 P: Quantos pontos vale uma infração gravíssima?
 R: Sete pontos (CTB, art. 259, I).
 P: Com quantos pontos a CNH é suspensa?
@@ -6390,7 +6511,7 @@ R: Não recebe a CNH definitiva ao fim do ano e precisa reiniciar o processo de 
 
 ## Dá para fazer a prova teórica da CNH de casa?
 URL: https://araujo19con.github.io/questaodiaria/prova-teorica-cnh/prova-teorica-de-casa/
-Atualizado em: 2026-12-10
+Atualizado em: 2026-12-11
 A Resolução Contran 1.020/2025 permite prova teórica da CNH remota, com monitoramento eletrônico. Veja quem decide o formato e as regras da prova.
 
 Seções: Os três jeitos de aplicar a prova | Quem decide se a minha prova será remota? | Regras que valem em qualquer formato | Leia também | Amostra grátis e material completo | Perguntas frequentes
@@ -6403,7 +6524,7 @@ R: Por validação biométrica com os dados coletados na abertura do processo (a
 
 ## Quantas questões de cada matéria caem na prova teórica da CNH?
 URL: https://araujo19con.github.io/questaodiaria/prova-teorica-cnh/quantas-questoes-de-cada-materia/
-Atualizado em: 2026-12-10
+Atualizado em: 2026-12-11
 A prova teórica da CNH tem 30 questões do Banco Nacional de Questões. Veja o que a Resolução Contran 1.020/2025 diz sobre a divisão por matéria e o que estudar.
 
 Seções: O que a regra oficial diz sobre a prova | Então quantas questões são de legislação, sinalização e direção defensiva? | Como dividir o estudo sem a tabela oficial | Leia também | Amostra grátis e material completo | Perguntas frequentes
@@ -6416,7 +6537,7 @@ R: Sim. O art. 33, § 6º, determina que o Banco Nacional de Questões fique dis
 
 ## Quantas questões posso errar na prova teórica da CNH?
 URL: https://araujo19con.github.io/questaodiaria/prova-teorica-cnh/quantos-erros-pode-ter/
-Atualizado em: 2026-12-10
+Atualizado em: 2026-12-11
 Prova teórica da CNH: 30 questões, mínimo de 20 acertos, até 10 erros, 1 hora de duração mínima e sem limite de tentativas. Com a fonte oficial.
 
 Seções: Perguntas frequentes | Veja também
@@ -6431,7 +6552,7 @@ R: O número de questões e o mínimo de acertos são federais. Formato e forma 
 
 ## Reprovei na prova teórica da CNH: e agora?
 URL: https://araujo19con.github.io/questaodiaria/prova-teorica-cnh/reprovei-na-prova-teorica/
-Atualizado em: 2026-12-10
+Atualizado em: 2026-12-11
 Reprovou na prova teórica do Detran? Pela Resolução Contran 1.020/2025 não há limite de tentativas e a segunda é sem taxa adicional.
 
 Seções: O que diz a regra nacional | E no meu estado? | Como estudar para a próxima tentativa | Leia também | Amostra grátis e material completo | Perguntas frequentes
@@ -6444,7 +6565,7 @@ R: Vinte acertos em trinta questões (art. 34).
 
 ## Quais os requisitos para tirar a primeira CNH?
 URL: https://araujo19con.github.io/questaodiaria/prova-teorica-cnh/requisitos-para-tirar-a-cnh/
-Atualizado em: 2026-12-10
+Atualizado em: 2026-12-11
 Requisitos legais da primeira habilitação: idade, saber ler e escrever, identidade e a lista de exames do Código de Trânsito, com os artigos.
 
 Seções: Requisitos do candidato (art. 140) | Exames da habilitação (art. 147) | Perguntas frequentes | Veja também
@@ -6459,7 +6580,7 @@ R: A ordem prática do processo foi reorganizada pela Resolução Contran 1.020/
 
 ## O que diz a Resolução Contran 1.020/2025 sobre a prova teórica da CNH?
 URL: https://araujo19con.github.io/questaodiaria/prova-teorica-cnh/resolucao-contran-1020-2025/
-Atualizado em: 2026-12-10
+Atualizado em: 2026-12-11
 Resolução Contran nº 1.020/2025: nome oficial, o que normatiza e o que ela diz sobre a prova teórica, a Licença de Aprendizagem e o exame de direção.
 
 Seções: Perguntas frequentes | Veja também
@@ -6472,7 +6593,7 @@ R: Esta página trata da prova teórica. Para as regras sobre autoescola, veja a
 
 ## Prova teórica da CNH no Rio Grande do Sul: taxa, duração e reteste
 URL: https://araujo19con.github.io/questaodiaria/prova-teorica-cnh/rio-grande-do-sul/
-Atualizado em: 2026-12-10
+Atualizado em: 2026-12-11
 Prova teórica da CNH no Rio Grande do Sul: taxa de R$ 55,93, 60 minutos, prova eletrônica no CFC e reteste no dia seguinte, conforme o Detran-RS.
 
 Seções: Como funciona a prova teórica da CNH no Rio Grande do Sul? | O que estudar | Amostra grátis e material completo | Perguntas frequentes
@@ -6487,10 +6608,10 @@ R: O Detran-RS informa que o reteste pode ser feito no dia seguinte. O primeiro 
 
 ## Tem simulado grátis da prova teórica da CNH com gabarito comentado?
 URL: https://araujo19con.github.io/questaodiaria/prova-teorica-cnh/simulado-detran/
-Atualizado em: 2026-12-10
+Atualizado em: 2026-12-11
 Simulado da prova teórica da CNH com gabarito comentado: 10 questões de CTB, sinalização e direção defensiva. A prova real tem 30 questões e exige 20 acertos.
 
-Seções: Como usar este simulado | Simulado: 10 questões com gabarito comentado | Quantos acertos você fez? | Amostra grátis e material completo | Leia também | Perguntas frequentes
+Seções: Como usar este simulado | Simulado: 10 questões com gabarito comentado | Quantos acertos você fez? | Amostra grátis e material completo | Leia também | Perguntas frequentes | Artigos do CTB que caem na prova
 P: Quantas questões tem a prova teórica da CNH?
 R: A Resolução Contran 1.020/2025 prevê 30 questões objetivas, com quatro alternativas e uma correta (arts. 31 e 33, § 1º).
 P: Quantos acertos são necessários para passar?
@@ -6502,7 +6623,7 @@ R: A resolução não fixa limite de tentativas, e a segunda pode ocorrer sem ta
 
 ## Quanto tempo de CNH preciso ter para tirar a categoria C, D ou E?
 URL: https://araujo19con.github.io/questaodiaria/prova-teorica-cnh/tempo-para-categoria-c-d-e/
-Atualizado em: 2026-12-10
+Atualizado em: 2026-12-11
 Requisitos do CTB para mudar para as categorias C, D e E: anos de habilitação, idade mínima de 21 anos, infrações gravíssimas e cursos exigidos.
 
 Seções: Perguntas frequentes | Veja também
@@ -6515,9 +6636,20 @@ R: Sim, desde que tenha ao menos 2 anos de habilitação na categoria B (ou 1 an
 P: A categoria E exige a D?
 R: O art. 145, II, b, exige 1 ano de habilitação na categoria C, não na D.
 
+## Pode ultrapassar pela direita, segundo o art. 199 do CTB?
+URL: https://araujo19con.github.io/questaodiaria/prova-teorica-cnh/ultrapassagem-pela-direita-art-199-ctb/
+Atualizado em: 2026-12-11
+A regra é ultrapassar pela esquerda. Veja a exceção do Código de Trânsito, a multa, os pontos e o caso do ônibus parado.
+
+Seções: A regra e a exceção | Ônibus ou escolar parado | Antes de qualquer ultrapassagem | Perguntas frequentes | Treine para a prova teórica | Leia também
+P: Quantos pontos vale ultrapassar pela direita?
+R: São 4 pontos, por ser infração média (arts. 199 e 259, III).
+P: Ultrapassar pela direita um ônibus parado é grave?
+R: É gravíssima (art. 200), salvo quando houver refúgio de segurança para o pedestre.
+
 ## Qual a validade da CNH?
 URL: https://araujo19con.github.io/questaodiaria/prova-teorica-cnh/validade-da-cnh/
-Atualizado em: 2026-12-10
+Atualizado em: 2026-12-11
 Validade da CNH pelo Código de Trânsito: 10 anos até 49 anos, 5 anos de 50 a 69 e 3 anos a partir de 70, com a regra da avaliação psicológica.
 
 Seções: Perguntas frequentes | Veja também
@@ -6529,6 +6661,17 @@ P: Motorista profissional tem prazo diferente?
 R: A periodicidade do exame é a mesma por idade, mas quem exerce atividade remunerada ao veículo faz avaliação psicológica em cada exame (art. 147, § 3º), e as categorias C, D e E têm regras próprias de exame toxicológico (art. 148-A).
 P: A CNH vencida pode ser renovada com multas em aberto?
 R: Não. O art. 159, § 8º, diz que a renovação só é realizada depois da quitação dos débitos do prontuário.
+
+## Qual é a velocidade máxima onde não há placa, segundo o art. 61 do CTB?
+URL: https://araujo19con.github.io/questaodiaria/prova-teorica-cnh/velocidade-maxima-sem-placa-art-61-ctb/
+Atualizado em: 2026-12-11
+Limites do art. 61 do Código de Trânsito para vias sem sinalização: ruas urbanas, rodovias de pista dupla e simples e estradas.
+
+Seções: O que diz o art. 61 | Perguntas frequentes | Treine para a prova teórica | Leia também
+P: A placa pode mudar os limites do art. 61?
+R: Sim. O órgão com circunscrição sobre a via pode regulamentar, por sinalização, velocidades superiores ou inferiores (art. 61, § 2º).
+P: Existe velocidade mínima na via?
+R: Sim. Ela não pode ser inferior à metade da velocidade máxima estabelecida, respeitadas as condições do trânsito e da via (art. 62).
 
 ## O que é o psicotécnico do Detran e o que ele avalia?
 URL: https://araujo19con.github.io/questaodiaria/psicotecnico-detran/
@@ -6673,7 +6816,7 @@ Seções: Questões grátis e amostras por concurso | Escolha o concurso | Outra
 
 ## O que é a reciclagem do vigilante e o que a lei exige hoje?
 URL: https://araujo19con.github.io/questaodiaria/reciclagem-vigilante/
-Atualizado em: 2026-12-10
+Atualizado em: 2026-12-11
 Reciclagem de vigilante na Lei 14.967/2024 e no Decreto 13.012/2026: curso de atualização, escola autorizada pela PF e certificado. Resumo e questões grátis.
 
 Seções: O que a "reciclagem" é na lei de hoje | Por que manter o curso válido | Teste-se com questões comentadas | Material de estudo e revisão sobre a lei do vigilante | Leia também | Perguntas frequentes | Perguntas frequentes sobre este tema
@@ -6692,7 +6835,7 @@ R: Não. A Lei nº 14.967/2024 revogou a Lei nº 7.102/1983 e a Lei nº 8.863/19
 
 ## A jornada 12x36 vale para o vigilante?
 URL: https://araujo19con.github.io/questaodiaria/reciclagem-vigilante/jornada-12x36/
-Atualizado em: 2026-12-10
+Atualizado em: 2026-12-11
 A jornada 12x36 do vigilante na Lei 14.967/2024: exige convenção ou acordo coletivo, prevalece sobre a lei e trata dos intervalos de repouso.
 
 Seções: Perguntas frequentes | Veja também
@@ -6705,7 +6848,7 @@ R: Os direitos do art. 29 devem ser providenciados a expensas do empregador (art
 
 ## Qual lei rege o vigilante hoje: a 7.102/1983 ou a 14.967/2024?
 URL: https://araujo19con.github.io/questaodiaria/reciclagem-vigilante/lei-14967-2024-estatuto/
-Atualizado em: 2026-12-10
+Atualizado em: 2026-12-11
 A Lei 14.967/2024 é o Estatuto da Segurança Privada: nome oficial, o que revogou (Leis 7.102 e 8.863) e como o Decreto 13.012/2026 a regulamenta.
 
 Seções: Perguntas frequentes | Veja também
@@ -6718,7 +6861,7 @@ R: Não. É prazo de adequação de empresas, serviços orgânicos e instituiç�
 
 ## Qual lei vale hoje para o vigilante e a Lei 7.102/1983 foi revogada?
 URL: https://araujo19con.github.io/questaodiaria/reciclagem-vigilante/lei-que-vale-hoje/
-Atualizado em: 2026-12-10
+Atualizado em: 2026-12-11
 A Lei 7.102/1983 foi revogada pela Lei 14.967/2024, regulamentada pelo Decreto 13.012/2026. Veja o que vale hoje para o vigilante e o que a lei mudou.
 
 Seções: As normas em vigor | O que foi revogado | O que a lei diz sobre o vigilante | Material de estudo e revisão sobre a lei do vigilante | Leia também | Perguntas frequentes
@@ -6733,7 +6876,7 @@ R: Na data da publicação, em setembro de 2024 (art. 72). O Decreto nº 13.012/
 
 ## Qual é o prazo de setembro de 2027 da Lei 14.967 e quem ele alcança?
 URL: https://araujo19con.github.io/questaodiaria/reciclagem-vigilante/prazo-setembro-2027/
-Atualizado em: 2026-12-10
+Atualizado em: 2026-12-11
 O prazo de setembro de 2027 da Lei 14.967/2024 é de adequação das empresas e instituições (art. 60), não de reciclagem individual do vigilante.
 
 Seções: O que o prazo de 3 anos alcança | O que isso muda para o vigilante | Material de estudo e revisão sobre a lei do vigilante | Leia também | Perguntas frequentes
@@ -6748,7 +6891,7 @@ R: Por dois anos, a contar da publicação do Decreto nº 13.012/2026, que é de
 
 ## A reciclagem de vigilante pode ser feita online (EAD)?
 URL: https://araujo19con.github.io/questaodiaria/reciclagem-vigilante/reciclagem-online-ead/
-Atualizado em: 2026-12-10
+Atualizado em: 2026-12-11
 A reciclagem do vigilante é presencial pelo Decreto 13.012/2026; aulas a distância só em casos excepcionais autorizados pela PF. Veja certificado e carga.
 
 Seções: O que o Decreto nº 13.012/2026 diz sobre aulas a distância | Certificado, carga horária e pré-requisito | Na prática | Amostra grátis e material completo | Leia também | Perguntas frequentes
@@ -6765,7 +6908,7 @@ R: Sim. Cada formação ou aperfeiçoamento é pré-requisito da atualização c
 
 ## Quais os requisitos para ser vigilante?
 URL: https://araujo19con.github.io/questaodiaria/reciclagem-vigilante/requisitos-para-ser-vigilante/
-Atualizado em: 2026-12-10
+Atualizado em: 2026-12-11
 Requisitos legais para ser vigilante pela Lei 14.967/2024: idade mínima de 21 anos, escolaridade, curso de formação, antecedentes e certidões da matrícula.
 
 Seções: Perguntas frequentes | Veja também
@@ -6780,7 +6923,7 @@ R: Não pode quem tem registro por crime doloso ou cumpre pena sem reabilitaçã
 
 ## Tem simulado grátis de reciclagem de vigilante com gabarito comentado?
 URL: https://araujo19con.github.io/questaodiaria/reciclagem-vigilante/simulado/
-Atualizado em: 2026-12-10
+Atualizado em: 2026-12-11
 Simulado de legislação para o vigilante com gabarito comentado: 8 questões da Lei 14.967/2024 e do Decreto 13.012/2026, com o artigo de cada resposta.
 
 Seções: Como usar este simulado | Simulado: 8 questões com gabarito comentado | Para estudar o que errou | Amostra grátis e material completo | Leia também | Perguntas frequentes
@@ -6793,7 +6936,7 @@ R: 200 horas na formação e 50 horas no aperfeiçoamento e na atualização (Le
 
 ## Qual a validade do documento de identificação do vigilante?
 URL: https://araujo19con.github.io/questaodiaria/reciclagem-vigilante/validade-do-documento-do-vigilante/
-Atualizado em: 2026-12-10
+Atualizado em: 2026-12-11
 Validade do documento de identificação profissional do vigilante: dois anos, expedição eletrônica pela Polícia Federal e curso válido como condição.
 
 Seções: Perguntas frequentes | Veja também
@@ -6813,7 +6956,7 @@ Seções: Antes de tudo: o que você pode fazer e em que ordem | Quando o auto d
 
 ## Como funciona a renovação automática da CNH e quem tem direito?
 URL: https://araujo19con.github.io/questaodiaria/renovacao-automatica-cnh/
-Atualizado em: 2026-12-10
+Atualizado em: 2026-12-11
 Renovação automática da CNH pela Lei 15.428/2026: quem tem direito, prazos de validade (10, 5 e 3 anos), exceções e o que ainda não está regulamentado.
 
 Seções: Resumo | Perguntas frequentes | Para a prova teórica | Fontes e conferência

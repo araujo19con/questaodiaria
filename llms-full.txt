@@ -471,7 +471,7 @@ Seções: Escolha o concurso | Provas por data | Páginas de apoio (resumos e ar
 
 ## Provas da Comperve: legislação e questões por concurso
 URL: https://araujo19con.github.io/questaodiaria/bancas/comperve/
-Atualizado em: 2026-12-09
+Atualizado em: 2026-12-10
 Materiais de legislação para provas da Comperve (Câmara de Goianinha, Câmara de Mossoró): resumos, questões inéditas no estilo da banca e a data de cada prova.
 
 Seções: Escolha o concurso | Provas por data | Páginas de apoio (resumos e artigos grátis) | Outros temas
@@ -2898,7 +2898,7 @@ Seções: Escolha o concurso | Provas por data | Páginas de apoio (resumos e ar
 
 ## Concursos de Câmara Municipal em Rio Grande do Norte: legislação e questões
 URL: https://araujo19con.github.io/questaodiaria/camaras-municipais/rn/
-Atualizado em: 2026-12-09
+Atualizado em: 2026-12-10
 Concursos de Câmara Municipal em Rio Grande do Norte: Goianinha, Mossoró. Regimento Interno e Lei Orgânica em resumos e questões inéditas no estilo da banca.
 
 Seções: Escolha o concurso | Provas por data | Páginas de apoio (resumos e artigos grátis)
@@ -4927,7 +4927,7 @@ Seções: Cronograma semana a semana | Como encaixar na sua rotina | Quer o mate
 
 ## Plano de estudos de legislação para a Câmara de Mossoró: 7 semanas até 06/12
 URL: https://araujo19con.github.io/questaodiaria/plano-de-estudos/camara-mossoro/
-Atualizado em: 2026-11-08
+Atualizado em: 2026-12-10
 Cronograma semana a semana do Regimento Interno (Res. 25/2025), da Lei Orgânica de Mossoró e da Lei de Improbidade até a prova da Comperve em 06/12/2026.
 
 Seções: Cronograma semana a semana | Como encaixar na sua rotina | Quer o material pronto para seguir este plano?

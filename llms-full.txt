@@ -464,7 +464,7 @@ Seções: Escolha o concurso | Provas por data | Páginas de apoio (resumos e ar
 
 ## Provas da Cebraspe: legislação e questões por concurso
 URL: https://araujo19con.github.io/questaodiaria/bancas/cebraspe/
-Atualizado em: 2026-12-10
+Atualizado em: 2026-12-11
 Materiais de legislação para provas da Cebraspe (PMAL e CBMAL, PC-PE): resumos, questões inéditas no estilo da banca e a data de cada prova.
 
 Seções: Escolha o concurso | Provas por data | Páginas de apoio (resumos e artigos grátis) | Outros temas
@@ -4984,7 +4984,7 @@ Seções: Escolha o concurso | Provas por data | Por banca | Páginas de apoio (
 
 ## Como é o concurso da Polícia Civil de Pernambuco 2027?
 URL: https://araujo19con.github.io/questaodiaria/pcpe-2027/
-Atualizado em: 2026-12-10
+Atualizado em: 2026-12-11
 Guia do concurso da Polícia Civil de Pernambuco 2027: vagas, taxa, datas da prova, requisitos, conteúdo e a Lei 6.425/1972, com fonte no edital.
 
 Seções: Perguntas frequentes | Perguntas deste guia
@@ -5102,6 +5102,27 @@ P: Existe simulado grátis da Lei 6.425/1972?
 R: Sim. Esta página traz 12 questões comentadas, de elaboração própria, com o artigo e o trecho da lei em cada resposta.
 P: As questões são de prova do Cebraspe?
 R: Não. São inéditas, escritas a partir do texto da lei, e não reproduzem prova de banca nem de concurso anterior.
+
+## Existe simulado de legislação para a PC-PE 2027?
+URL: https://araujo19con.github.io/questaodiaria/pcpe-2027/simulados-finais/
+Atualizado em: 2026-12-11
+Simulados Finais da PC-PE 2027: 50 itens Certo ou Errado sobre a legislação estadual da Polícia Civil, com gabarito comentado, por R$ 14,90.
+
+Seções: Perguntas frequentes
+P: Existe simulado de legislação para a PC-PE 2027?
+R: Sim. O Simulados Finais da PC-PE reúne 2 simulados de 25 itens no formato Certo ou Errado sobre o Estatuto do Policial Civil (Lei 6.425/1972), o Estatuto dos Funcionários (Lei 6.123/1968), a LC 137/2008 e a Constituição de Pernambuco, arts. 101 a 105-B, com gabarito comentado e o trecho da norma em cada resposta. Custa R$ 14,90.
+P: Quais normas o simulado cobra?
+R: São quatro: o Estatuto do Policial Civil (Lei 6.425/1972), o Estatuto dos Funcionários (Lei 6.123/1968), a LC 137/2008 e a Constituição de Pernambuco, arts. 101 a 105-B.
+P: Quantos itens tem e qual o formato?
+R: 50 itens inéditos no formato Certo ou Errado, divididos em 2 simulados de 25, com gabarito comentado e o texto literal da norma que sustenta cada resposta.
+P: Quanto custa e tem garantia?
+R: O Simulados Finais custa R$ 14,90, com 7 dias de garantia pela Hotmart.
+P: Qual a diferença para o material da PC-PE?
+R: O material traz o resumo das normas e 128 questões comentadas. O simulado traz 50 itens novos, de outros dispositivos, para treinar no formato Certo ou Errado perto da prova.
+P: Quando é a prova?
+R: A prova está prevista para 07/03/2027, com o Cebraspe como banca. Confira sempre o edital e eventuais retificações.
+P: Este material é oficial?
+R: Não. É um material independente, sem vínculo com a Polícia Civil de Pernambuco, com o Governo do Estado ou com a banca, e não garante aprovação.
 
 ## Como montar um ciclo de estudos para concurso com revisões?
 URL: https://araujo19con.github.io/questaodiaria/planilha-ciclo-de-estudos-concursos/

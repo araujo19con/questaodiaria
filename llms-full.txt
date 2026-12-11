@@ -1649,7 +1649,7 @@ R: Em 15 dias da convocação, salvo justo motivo aceito pela Câmara (Regimento
 
 ## Quando é a prova do concurso da Câmara de Osasco 2027, qual a banca e qual legislação cai?
 URL: https://araujo19con.github.io/questaodiaria/camara-osasco/
-Atualizado em: 2026-12-10
+Atualizado em: 2026-12-11
 Concurso da Câmara de Osasco/SP 2027 (AVANÇASP): prova em 14/02/2027, cargos que cobram Lei Orgânica, Regimento e Estatuto, e 5 questões grátis comentadas.
 
 Seções: O que o edital diz | As três normas pelo nome oficial | 5 questões grátis de Legislação da Câmara de Osasco | Perguntas frequentes | Material completo: Legislação Câmara de Osasco 2027 | Mais conteúdo grátis
@@ -1724,6 +1724,27 @@ P: Quando são as sessões ordinárias da Câmara de Osasco?
 R: Às terças e quintas, às 15 horas (Regimento Interno, art. 140).
 P: Quantas Comissões Permanentes tem a Câmara de Osasco?
 R: Nove, com cinco membros cada (art. 38).
+
+## Existe simulado para o concurso da Câmara de Osasco?
+URL: https://araujo19con.github.io/questaodiaria/camara-osasco/simulados-finais/
+Atualizado em: 2026-12-11
+Simulados Finais da Câmara de Osasco: 50 questões de múltipla escolha sobre Lei Orgânica, Regimento Interno e Estatuto dos Funcionários, por R$ 14,90.
+
+Seções: Perguntas frequentes
+P: Existe simulado para o concurso da Câmara de Osasco?
+R: Sim. O Simulados Finais da Câmara de Osasco reúne 2 simulados de 25 questões de múltipla escolha sobre a Lei Orgânica do Município, o Regimento Interno da Câmara e o Estatuto dos Funcionários (Lei 836/1969), com gabarito comentado e o trecho da norma em cada resposta. Custa R$ 14,90.
+P: Quais normas o simulado cobra?
+R: A Lei Orgânica do Município de Osasco (texto consolidado até a Emenda nº 39/2024), o Regimento Interno da Câmara Municipal (Resolução nº 1/1994) e o Estatuto dos Funcionários Públicos (Lei nº 836/1969).
+P: Quantas questões tem e qual o formato?
+R: 50 questões de múltipla escolha com alternativas de A a D, divididas em 2 simulados de 25, com gabarito comentado e o texto literal da norma que sustenta cada resposta.
+P: Quanto custa e tem garantia?
+R: O Simulados Finais custa R$ 14,90, com 7 dias de garantia pela Hotmart.
+P: Qual a diferença para o material da Câmara de Osasco?
+R: O material traz o resumo das três normas e 80 questões comentadas. O simulado traz 50 questões novas, de outros dispositivos, para treinar em volume perto da prova.
+P: Quando é a prova?
+R: A prova do concurso da Câmara de Osasco está prevista para 14/02/2027 (Edital 01/2026, banca AVANÇASP). Confira sempre o edital e eventuais retificações.
+P: Este material é oficial?
+R: Não. É um material independente, sem vínculo com a Câmara Municipal de Osasco, com a Prefeitura ou com a banca, e não garante aprovação.
 
 ## Legislação Câmara de Petrolina 2026: Lei Orgânica e Regimento Interno
 URL: https://araujo19con.github.io/questaodiaria/camara-petrolina/
@@ -2877,7 +2898,7 @@ R: Não. É um material independente, sem vínculo com o órgão ou com a banca,
 
 ## Concursos de Câmara Municipal: legislação e questões
 URL: https://araujo19con.github.io/questaodiaria/camaras-municipais/
-Atualizado em: 2026-12-10
+Atualizado em: 2026-12-11
 Concursos de Câmara Municipal: Regimento Interno, Lei Orgânica e Estatuto em resumos e questões inéditas no estilo da banca. Veja por cidade, banca e data da prova.
 
 Seções: Escolha o concurso | Provas por data | Por estado | Por banca | Páginas de apoio (resumos e artigos grátis) | Outros temas

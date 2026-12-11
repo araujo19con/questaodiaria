@@ -1727,10 +1727,10 @@ R: Nove, com cinco membros cada (art. 38).
 
 ## Legislação Câmara de Petrolina 2026: Lei Orgânica e Regimento Interno
 URL: https://araujo19con.github.io/questaodiaria/camara-petrolina/
-Atualizado em: 2026-12-09
+Atualizado em: 2026-12-10
 Legislação da Câmara de Petrolina/PE 2026 (IDECAN): Lei Orgânica e Regimento Interno, com quadro de divergências entre as normas. 10 questões grátis comentadas e amostra em PDF.
 
-Seções: O que vem no material | Concurso Câmara de Petrolina 2026: o bloco de Legislação | As duas normas e o que mais cai | Material: Legislação Câmara de Petrolina 2026 (IDECAN) | Como funciona a compra | 10 questões grátis da Lei Orgânica e do Regimento Interno de Petrolina | Amostra grátis em PDF | Quer treinar com simulados? | Conteúdo grátis de Câmara de Petrolina | E o Português da prova? | Perguntas frequentes | Outros materiais de legislação | Salve esta imagem no Pinterest | Busque a norma pelo nome oficial
+Seções: O que vem no material | Concurso Câmara de Petrolina 2026: o bloco de Legislação | As duas normas e o que mais cai | Material: Legislação Câmara de Petrolina 2026 (IDECAN) | Como funciona a compra | 10 questões grátis da Lei Orgânica e do Regimento Interno de Petrolina | Amostra grátis em PDF | Quer treinar com simulados? | Conteúdo grátis de Câmara de Petrolina | E o Português da prova? | Perguntas frequentes | Outros materiais de legislação | Salve esta imagem no Pinterest | Busque a norma pelo nome oficial | Situações de busca deste concurso
 P: Serve para o meu cargo?
 R: O material cobre a Lei Orgânica e o Regimento Interno da Câmara. Confira no edital se esses itens aparecem no conteúdo do seu cargo.
 P: As questões são de provas anteriores?
@@ -1781,12 +1781,38 @@ R: Se a questão citar a norma, responda pela norma citada. Se não citar, vale 
 P: Em que dias e horário ocorrem as sessões ordinárias?
 R: Terça e quinta-feira, às 09:00 (Regimento Interno, art. 86, § 1º).
 
+## Como é a prova da Câmara de Petrolina: quantas questões e quais disciplinas?
+URL: https://araujo19con.github.io/questaodiaria/camara-petrolina/estrutura-da-prova/
+Atualizado em: 2026-12-10
+Estrutura da prova objetiva da Câmara de Petrolina (IDECAN) para Técnico Legislativo, Analista e Procurador, com pesos e prova de títulos.
+
+Seções: Prova objetiva por cargo | Perguntas frequentes | Veja também
+P: Como é a prova da Câmara de Petrolina: quantas questões e quais disciplinas?
+R: A objetiva é de múltipla escolha, com cinco alternativas. Técnico Legislativo tem 40 questões, com 5 de Legislação e Ética e 20 específicas (peso 2). Exige 50% da pontuação e mínimo por disciplina. Analista e Procurador têm prova de títulos.
+P: Quantas questões tem a prova de Técnico Legislativo?
+R: 40 questões.
+P: Qual a nota mínima?
+R: 50% da pontuação total, com mínimo por disciplina, segundo o noticiário.
+
 ## Impedimentos, incompatibilidades e perda do mandato de vereador em Petrolina: resumo
 URL: https://araujo19con.github.io/questaodiaria/camara-petrolina/impedimentos-incompatibilidades-perda-mandato-vereador-petrolina-resumo/
 Atualizado em: 2026-11-26
 Resumo do que o vereador de Petrolina/PE não pode fazer (LOM, art. 20, e RI, art. 76), com as hipóteses de perda do mandato, para a prova do IDECAN, com os artigos.
 
 Seções: 11. Impedimentos, incompatibilidades e perda do mandato | Quer o resumo completo e as questões comentadas? | Mais conteúdo grátis de Câmara de Petrolina
+
+## Quanto custa e até quando foi a inscrição do concurso da Câmara de Petrolina?
+URL: https://araujo19con.github.io/questaodiaria/camara-petrolina/inscricao-e-taxa/
+Atualizado em: 2026-12-10
+Taxas de R$ 120 e R$ 140, prazos de inscrição e de pagamento do concurso da Câmara Municipal de Petrolina/PE, banca IDECAN.
+
+Seções: Dados da inscrição | Perguntas frequentes | Veja também
+P: Quanto custa e até quando foi a inscrição do concurso da Câmara de Petrolina?
+R: A taxa é de R$ 120,00 para nível médio e R$ 140,00 para nível superior. As inscrições foram de 06/11/2026 a 05/12/2026, pelo site do IDECAN, e a taxa podia ser paga até 07/12/2026, por boleto, Pix ou cartão.
+P: Qual a banca do concurso da Câmara de Petrolina?
+R: O IDECAN.
+P: As inscrições ainda estão abertas?
+R: Não. Terminaram em 05/12/2026.
 
 ## O que diz a Lei Orgânica do Município de Petrolina/PE, atualizada até 2024, para o concurso da Câmara (IDECAN)?
 URL: https://araujo19con.github.io/questaodiaria/camara-petrolina/lei-organica-do-municipio-de-petrolina-pe/
@@ -1800,6 +1826,19 @@ P: Qual o prazo do Prefeito de Petrolina para vetar um projeto?
 R: 10 dias úteis do recebimento, comunicando os motivos em 48 horas ao Presidente da Câmara (art. 46, § 1º).
 P: Qual o mandato da Mesa da Câmara de Petrolina?
 R: 2 anos, sendo proibida a reeleição de qualquer membro para o mesmo cargo (art. 26).
+
+## A que horas é a prova da Câmara de Petrolina e quando fecham os portões?
+URL: https://araujo19con.github.io/questaodiaria/camara-petrolina/local-e-horario-da-prova/
+Atualizado em: 2026-12-10
+Turnos, horários e fechamento dos portões da prova da Câmara de Petrolina (IDECAN), marcada para 17/01/2027 em Petrolina/PE.
+
+Seções: Turnos | Perguntas frequentes | Veja também
+P: A que horas é a prova da Câmara de Petrolina e quando fecham os portões?
+R: A prova é em 17/01/2027, em Petrolina/PE, com 4 horas. Técnico Legislativo e Procurador fazem de manhã, das 8h às 12h, com portões fechando às 8h. Analista Legislativo faz à tarde, das 14h às 18h, com portões fechando às 14h.
+P: Em que cidade é a prova?
+R: Em Petrolina/PE.
+P: Quanto tempo dura a prova?
+R: Quatro horas.
 
 ## Mesa, sessões e comissões da Câmara de Petrolina (Regimento Interno): resumo
 URL: https://araujo19con.github.io/questaodiaria/camara-petrolina/mesa-sessoes-comissoes-camara-petrolina-regimento-resumo/
@@ -2242,10 +2281,10 @@ R: Sim. O programa do Assistente Administrativo cita a Lei de Improbidade Admini
 
 ## Legislação Câmara de São Francisco do Sul 2027: Lei Orgânica, Regimento Interno e Estatuto
 URL: https://araujo19con.github.io/questaodiaria/camara-sao-francisco-do-sul/
-Atualizado em: 2026-12-08
+Atualizado em: 2026-12-10
 Legislação Municipal da Câmara de São Francisco do Sul/SC (FURB, prova 24/01/2027): Lei Orgânica com as Emendas até 2/2026, Regimento Interno (Res. 05/1992) e Estatuto (LC 8/2003). 10 questões grátis comentadas e amostra em PDF.
 
-Seções: O que vem no material | Concurso Câmara de São Francisco do Sul: o peso da Legislação Municipal | Lei Orgânica, Regimento Interno e Estatuto de São Francisco do Sul | Material: Legislação Câmara de São Francisco do Sul 2027 (FURB) | Como funciona a compra | 10 questões grátis de legislação da Câmara de São Francisco do Sul, comentadas | Amostra grátis em PDF | Quer treinar com simulados? | Conteúdo grátis de Câmara de São Francisco do Sul | E o Português da prova? | Perguntas frequentes | Outros materiais de legislação | Salve esta imagem no Pinterest
+Seções: O que vem no material | Concurso Câmara de São Francisco do Sul: o peso da Legislação Municipal | Lei Orgânica, Regimento Interno e Estatuto de São Francisco do Sul | Material: Legislação Câmara de São Francisco do Sul 2027 (FURB) | Como funciona a compra | 10 questões grátis de legislação da Câmara de São Francisco do Sul, comentadas | Amostra grátis em PDF | Quer treinar com simulados? | Conteúdo grátis de Câmara de São Francisco do Sul | E o Português da prova? | Perguntas frequentes | Outros materiais de legislação | Salve esta imagem no Pinterest | Situações de busca deste concurso
 P: Serve para o meu cargo?
 R: Sim. O edital cobra Lei Orgânica, Estatuto dos Servidores e Regimento Interno como Legislação Municipal para todos os cargos. Confira no edital os itens do seu cargo.
 P: As questões são de provas anteriores?
@@ -2311,6 +2350,60 @@ Atualizado em: 2026-10-17
 Estatuto dos Servidores de São Francisco do Sul/SC (LC 8/2003) para a prova da FURB: requisitos de ingresso, prazos de posse e exercício, estabilidade em 3 anos e formas de provimento.
 
 Seções: 3.1 Ingresso, posse e estágio probatório (arts. 7º a 30) | Quer o resumo completo e as questões comentadas? | Mais conteúdo grátis de Câmara de São Francisco do Sul
+
+## Como é a prova da Câmara de São Francisco do Sul: quantas questões de legislação municipal?
+URL: https://araujo19con.github.io/questaodiaria/camara-sao-francisco-do-sul/estrutura-da-prova/
+Atualizado em: 2026-12-10
+Estrutura da prova da Câmara de São Francisco do Sul (FURB): 50 questões, 10 de Legislação Municipal, nota mínima 6,00 e outras etapas.
+
+Seções: Prova objetiva (item 7.1) | Outras etapas | Perguntas frequentes | Veja também
+P: Como é a prova da Câmara de São Francisco do Sul: quantas questões de legislação municipal?
+R: A prova objetiva tem 50 questões de múltipla escolha, com 5 alternativas: Português 10, Raciocínio Lógico e Matemático 5, Legislação Municipal 10 e Conhecimentos Específicos 25. A nota vai de 0 a 10 e a aprovação exige 6,00.
+P: Quantas questões de Legislação Municipal tem a prova?
+R: 10 questões.
+P: Qual a nota para aprovação?
+R: 6,00, em uma escala de 0 a 10.
+
+## Quando sai o gabarito da Câmara de São Francisco do Sul e qual o prazo do recurso?
+URL: https://araujo19con.github.io/questaodiaria/camara-sao-francisco-do-sul/gabarito-e-recurso/
+Atualizado em: 2026-12-10
+Gabarito preliminar em 25/01/2027, recurso em 26 e 27/01 e resultado em 11/02/2027 do concurso da Câmara de São Francisco do Sul (FURB).
+
+Seções: Datas | Perguntas frequentes | Veja também
+P: Quando sai o gabarito da Câmara de São Francisco do Sul e qual o prazo do recurso?
+R: O gabarito preliminar e o caderno de questões saem até as 20h de 25/01/2027. O recurso é de 26/01 a 27/01/2027, em 2 dias corridos, pela Área do Candidato (item 18.2). O resultado da objetiva é de 11/02/2027.
+P: Qual o prazo do recurso do gabarito?
+R: 2 dias corridos: 26 e 27/01/2027, pela Área do Candidato.
+P: Quando sai o resultado da prova?
+R: Em 11/02/2027.
+
+## Quanto custou e até quando foi a inscrição do concurso da Câmara de São Francisco do Sul?
+URL: https://araujo19con.github.io/questaodiaria/camara-sao-francisco-do-sul/inscricao-e-taxa/
+Atualizado em: 2026-12-10
+Taxas de R$ 70, R$ 120 e R$ 150, prazos de inscrição e cargos do concurso da Câmara de São Francisco do Sul/SC, banca FURB, Edital 001/2026.
+
+Seções: Dados da inscrição | Cargos | Perguntas frequentes | Veja também
+P: Quanto custou e até quando foi a inscrição do concurso da Câmara de São Francisco do Sul?
+R: A taxa foi de R$ 70,00 (fundamental), R$ 120,00 (médio) e R$ 150,00 (superior). As inscrições foram de 06/11/2026 a 07/12/2026, com pagamento até 08/12/2026. A banca é a FURB.
+P: Qual a banca do concurso da Câmara de São Francisco do Sul?
+R: A FURB.
+P: As inscrições ainda estão abertas?
+R: Não. Terminaram em 07/12/2026.
+P: Quantos cargos tem o edital?
+R: 11 cargos, de nível fundamental, médio e superior.
+
+## Onde e a que horas é a prova da Câmara de São Francisco do Sul?
+URL: https://araujo19con.github.io/questaodiaria/camara-sao-francisco-do-sul/local-e-horario-da-prova/
+Atualizado em: 2026-12-10
+Data, turnos, horários dos portões e quando sai o local da prova da Câmara de São Francisco do Sul (FURB), marcada para 24/01/2027.
+
+Seções: Horários | Perguntas frequentes | Veja também
+P: Onde e a que horas é a prova da Câmara de São Francisco do Sul?
+R: A prova é em 24/01/2027, em São Francisco do Sul/SC: nível superior de manhã (portões abrem 7h15 e fecham 8h) e níveis fundamental e médio à tarde (abrem 14h15 e fecham 15h). Os locais e salas saem em 13/01/2027.
+P: A que horas fecham os portões?
+R: Às 8h para nível superior e às 15h para níveis fundamental e médio.
+P: Quando sai o local da prova?
+R: Em 13/01/2027.
 
 ## Mesa da Câmara de São Francisco do Sul: mandato, eleição e destituição
 URL: https://araujo19con.github.io/questaodiaria/camara-sao-francisco-do-sul/mesa-diretora-eleicao-camara-sao-francisco-do-sul/
@@ -3604,7 +3697,7 @@ URL: https://araujo19con.github.io/questaodiaria/gcm-maraba/
 Atualizado em: 2026-12-10
 Legislação Extravagante da Guarda Municipal de Marabá/PA (Fadesp, prova 24/01/2027): Lei 17.361/2009, Estatuto da Guarda (Lei 17.431/2010), Ouvidoria e Corregedoria (Lei 17.811/2017), Lei 18.165/2022 e Lei 13.022/2014. 10 questões grátis e amostra.
 
-Seções: O que vem no material | Concurso Guarda Municipal de Marabá: o peso da legislação | Leis da Guarda Municipal de Marabá e o Estatuto Geral das Guardas | Material: Legislação GCM Marabá 2027 (Fadesp) | Como funciona a compra | 10 questões grátis de legislação da GCM Marabá, comentadas | Amostra grátis em PDF | Quer treinar com simulados? | Conteúdo grátis de GCM Marabá | E o Português da prova? | Perguntas frequentes | Outros materiais de legislação | Salve esta imagem no Pinterest | O que mudou na segurança pública (EC 142/2026)
+Seções: O que vem no material | Concurso Guarda Municipal de Marabá: o peso da legislação | Leis da Guarda Municipal de Marabá e o Estatuto Geral das Guardas | Material: Legislação GCM Marabá 2027 (Fadesp) | Como funciona a compra | 10 questões grátis de legislação da GCM Marabá, comentadas | Amostra grátis em PDF | Quer treinar com simulados? | Conteúdo grátis de GCM Marabá | E o Português da prova? | Perguntas frequentes | Outros materiais de legislação | Salve esta imagem no Pinterest | O que mudou na segurança pública (EC 142/2026) | Situações de busca deste concurso
 P: O material cobre as leis penais do edital?
 R: Não. Ele cobre as leis municipais da Guarda (17.361, 17.384, 17.431, 17.811, 18.163 e 18.165) e a Lei 13.022/2014. Lei de Drogas, ECA, Estatuto do Desarmamento, Maria da Penha, Abuso de Autoridade e Lei 13.675/2018 não estão incluídos.
 P: As questões são de provas anteriores?
@@ -3673,6 +3766,19 @@ Lei 13.022/2014 para o concurso da Guarda de Marabá (Fadesp): princípios, comp
 
 Seções: 4.1 Natureza, princípios e competências (L13.022, arts. 1º a 5º) | 4.2 Criação, efetivo e investidura (L13.022, arts. 6º a 12) | 4.3 Controle, prerrogativas e vedações (L13.022, arts. 13 a 22) | 5. COMPARAÇÕES QUE A BANCA EXPLORA | 6. TOP 20 DISPOSITIVOS | 7. FONTES | Quer o resumo completo e as questões comentadas? | Mais conteúdo grátis de GCM Marabá
 
+## Como é a prova da GCM de Marabá: quantas questões e qual a nota mínima?
+URL: https://araujo19con.github.io/questaodiaria/gcm-maraba/estrutura-da-prova/
+Atualizado em: 2026-12-10
+Estrutura da prova da GCM de Marabá (Fadesp): 40 questões, pesos por disciplina, nota mínima de 60 e 5 questões de Legislação Extravagante.
+
+Seções: Distribuição | Dentro de Conhecimentos Específicos | Perguntas frequentes | Veja também
+P: Como é a prova da GCM de Marabá: quantas questões e qual a nota mínima?
+R: A prova objetiva tem 40 questões de múltipla escolha e vale 100 pontos, com mínimo de 60. Conhecimentos Específicos tem 15 questões de peso 4, com 5 de Legislação Extravagante, e Conhecimentos do Município de Marabá tem 10 questões.
+P: Qual a nota mínima?
+R: 60 pontos, em um total de 100.
+P: Quantas questões de Legislação Extravagante?
+R: 5 questões, dentro de Conhecimentos Específicos.
+
 ## Guarda Municipal de Marabá: natureza, competências e ingresso (Lei 17.361/2009)
 URL: https://araujo19con.github.io/questaodiaria/gcm-maraba/guarda-municipal-maraba-competencias-ingresso-lei-17361/
 Atualizado em: 2026-10-17
@@ -3692,6 +3798,19 @@ P: Em quanto tempo o guarda de Marabá fica estável?
 R: Após 36 meses de efetivo exercício (art. 24), com aprovação na avaliação de desempenho pela média de 75% dos pontos das três avaliações (art. 25, § 1º).
 P: Quantos dias de licença tem o pai na Guarda de Marabá?
 R: Oito dias consecutivos pelo nascimento do filho, sem prejuízo (art. 112, II, b).
+
+## Quanto custa e até quando vai a inscrição do concurso da GCM de Marabá?
+URL: https://araujo19con.github.io/questaodiaria/gcm-maraba/inscricao-e-taxa/
+Atualizado em: 2026-12-10
+Taxa de R$ 115, período de inscrição até 28/12/2026 e datas do concurso da Guarda Municipal de Marabá/PA, banca Fadesp.
+
+Seções: Dados da inscrição | Perguntas frequentes | Veja também
+P: Quanto custa e até quando vai a inscrição do concurso da GCM de Marabá?
+R: A taxa é de R$ 115,00. As inscrições vão de 17/11/2026 a 28/12/2026, até as 17h (horário de Marabá), só pela internet, no site da Fadesp, com boleto vencendo em 28/12/2026.
+P: Qual a banca da GCM de Marabá?
+R: A Fadesp.
+P: Qual o valor da taxa?
+R: R$ 115,00.
 
 ## Lei 13.022/2014 e a Guarda de Marabá: o que a lei federal exige
 URL: https://araujo19con.github.io/questaodiaria/gcm-maraba/lei-13022-guarda-municipal-maraba-o-que-a-lei-federal-exige/
@@ -3718,6 +3837,19 @@ P: A Guarda Municipal de Marabá usa arma?
 R: O porte pode ser autorizado pelo Chefe do Executivo, por decreto, e exige curso específico de capacitação e aprovação em avaliação sócio-psicológica, renovada a cada 24 meses (Lei 17.361/2009, art. 5º).
 P: Qual o percentual mínimo de mulheres na Guarda de Marabá?
 R: No mínimo 10% dos cargos ocupados; se não houver candidatas aprovadas, as vagas podem ser ocupadas por homens (art. 4º, § 5º, incluído pela Lei 18.165/2022).
+
+## A que horas é a prova da GCM de Marabá e quando sai o local?
+URL: https://araujo19con.github.io/questaodiaria/gcm-maraba/local-e-horario-da-prova/
+Atualizado em: 2026-12-10
+Data, horários de ingresso e início e quando sai o local da prova da Guarda Municipal de Marabá/PA (Fadesp), em 24/01/2027.
+
+Seções: Prova objetiva | Perguntas frequentes | Veja também
+P: A que horas é a prova da GCM de Marabá e quando sai o local?
+R: A prova é em 24/01/2027, de manhã, em Marabá/PA, com ingresso das 7h às 8h, início às 8h30 e término previsto às 12h30. A divulgação dos locais está prevista para 18/01/2027.
+P: Em que dia é a prova?
+R: Em 24/01/2027.
+P: A que horas começa a prova?
+R: Às 8h30, com ingresso das 7h às 8h.
 
 ## Penalidades e prescrição na Guarda de Marabá: prazos do Estatuto
 URL: https://araujo19con.github.io/questaodiaria/gcm-maraba/penalidades-prescricao-estatuto-guarda-municipal-maraba/
@@ -4019,7 +4151,7 @@ URL: https://araujo19con.github.io/questaodiaria/gcm-sao-goncalo/
 Atualizado em: 2026-12-10
 Legislação específica da GCM de São Gonçalo/RJ (Selecon): Estatuto da Guarda Municipal (Lei 1.625/2026), Lei 1.416/2022, Lei 13.022/2014 e Lei 13.675/2018. 10 questões grátis comentadas e amostra em PDF.
 
-Seções: O que vem no material | Concurso GCM São Gonçalo: a legislação específica na prova | Lei 1.625/2026 de São Gonçalo e as outras normas que caem | Material: Legislação GCM São Gonçalo 2026 (Selecon) | Como funciona a compra | 10 questões grátis de legislação específica da GCM de São Gonçalo, comentadas | Amostra grátis em PDF | Conteúdo grátis de GCM São Gonçalo | E o Português da prova? | Perguntas frequentes | Outros materiais de legislação | Salve esta imagem no Pinterest | O que mudou na segurança pública (EC 142/2026)
+Seções: O que vem no material | Concurso GCM São Gonçalo: a legislação específica na prova | Lei 1.625/2026 de São Gonçalo e as outras normas que caem | Material: Legislação GCM São Gonçalo 2026 (Selecon) | Como funciona a compra | 10 questões grátis de legislação específica da GCM de São Gonçalo, comentadas | Amostra grátis em PDF | Conteúdo grátis de GCM São Gonçalo | E o Português da prova? | Perguntas frequentes | Outros materiais de legislação | Salve esta imagem no Pinterest | O que mudou na segurança pública (EC 142/2026) | Situações de busca deste concurso
 P: As questões são de provas anteriores?
 R: Não. São inéditas, no estilo da Selecon, e comentadas.
 P: O material usa o Estatuto novo da Guarda?
@@ -4066,12 +4198,64 @@ Resumo da Lei 1.625/2026 de São Gonçalo/RJ para a Selecon: estrutura, competê
 
 Seções: 1.1 Estrutura e competência (L25, arts. 1º a 7º) | 1.2 Grupamentos Armados (L25, arts. 7º a 15) | 1.3 Provimento e concurso (L25, arts. 16 a 30) | Quer o resumo completo e as questões comentadas? | Mais conteúdo grátis de GCM São Gonçalo
 
+## Como é a prova da GCM de São Gonçalo: quantas questões e quais disciplinas?
+URL: https://araujo19con.github.io/questaodiaria/gcm-sao-goncalo/estrutura-da-prova/
+Atualizado em: 2026-12-10
+Estrutura da prova da Guarda Municipal de São Gonçalo (Selecon): 80 questões, disciplinas e etapas do concurso do Nível II.
+
+Seções: Prova objetiva, Nível II | Etapas do concurso | Perguntas frequentes | Veja também
+P: Como é a prova da GCM de São Gonçalo: quantas questões e quais disciplinas?
+R: A prova objetiva do Nível II tem 80 questões de múltipla escolha, em 4 horas. As disciplinas são Língua Portuguesa, Noções de Direito, Legislação Extravagante, Legislação da Guarda Municipal de São Gonçalo e Informática, e não pode zerar nenhuma.
+P: Quantas questões tem a prova?
+R: 80 questões, para o Nível II.
+P: Quais são as etapas?
+R: Prova objetiva, capacidade física, avaliação médica, avaliação psicológica, pesquisa social e curso de formação.
+
+## Quando sai o gabarito da GCM de São Gonçalo e qual o prazo do recurso?
+URL: https://araujo19con.github.io/questaodiaria/gcm-sao-goncalo/gabarito-e-recurso/
+Atualizado em: 2026-12-10
+Gabarito preliminar em 25/01/2027, recursos em 26 e 27/01 e resultado em 19/02/2027 do concurso da GCM de São Gonçalo (Selecon).
+
+Seções: Datas previstas | Perguntas frequentes | Veja também
+P: Quando sai o gabarito da GCM de São Gonçalo e qual o prazo do recurso?
+R: O gabarito preliminar está previsto para 25/01/2027 e o recurso para 26 e 27/01/2027. O resultado definitivo das provas e a convocação para o TAF estão previstos para 19/02/2027.
+P: Quando é o recurso do gabarito?
+R: Em 26 e 27/01/2027, segundo o cronograma noticiado.
+P: Quando é o TAF?
+R: Em 27 e 28/02/2027, previsto.
+
+## Quanto custa e até quando vai a inscrição do concurso da GCM de São Gonçalo?
+URL: https://araujo19con.github.io/questaodiaria/gcm-sao-goncalo/inscricao-e-taxa/
+Atualizado em: 2026-12-10
+Taxa de R$ 95,18, inscrições prorrogadas até 15/12/2026 e etapas do concurso da Guarda Municipal de São Gonçalo/RJ, banca Selecon.
+
+Seções: Dados da inscrição | Perguntas frequentes | Veja também
+P: Quanto custa e até quando vai a inscrição do concurso da GCM de São Gonçalo?
+R: A taxa é de R$ 95,18 para Guarda Municipal Nível II. As inscrições foram prorrogadas até as 23h59 de 15/12/2026, só pela internet, e a taxa pode ser paga até 16/12/2026. A banca é o Instituto Selecon.
+P: Qual a banca da GCM de São Gonçalo?
+R: O Instituto Selecon.
+P: Qual o valor da taxa do Guarda Municipal Nível II?
+R: R$ 95,18.
+
 ## Jornada, estabilidade e vantagens da Guarda de São Gonçalo (Lei 1.625/2026)
 URL: https://araujo19con.github.io/questaodiaria/gcm-sao-goncalo/jornada-estabilidade-vantagens-guarda-sao-goncalo-lei-1625/
 Atualizado em: 2026-11-26
 Resumo da jornada, estabilidade, readaptação, vantagens, férias, deveres e penalidades do Estatuto da Guarda Municipal de São Gonçalo/RJ (Lei 1.625/2026).
 
 Seções: 1.4 Jornada, estabilidade e readaptação (L25, arts. 31 a 34) | 1.5 Vantagens e férias (L25, arts. 35 a 125) | 1.6 Deveres, proibições e penalidades (L25, arts. 128 a 131) | 1.7 Quadro e disposições finais (L25, arts. 141 a 161) | 2. LEI MUNICIPAL Nº 1.416/2022: REGIME JURÍDICO DOS SERVIDORES | Quer o resumo completo e as questões comentadas? | Mais conteúdo grátis de GCM São Gonçalo
+
+## Onde e quando é a prova da GCM de São Gonçalo e quando sai o local?
+URL: https://araujo19con.github.io/questaodiaria/gcm-sao-goncalo/local-e-horario-da-prova/
+Atualizado em: 2026-12-10
+Data, turno, cidades possíveis e quando sai o local da prova da Guarda Municipal de São Gonçalo/RJ (Selecon), marcada para 24/01/2027.
+
+Seções: O que se sabe | Perguntas frequentes | Veja também
+P: Onde e quando é a prova da GCM de São Gonçalo e quando sai o local?
+R: A prova é em 24/01/2027, de manhã, e o candidato escolhe na inscrição entre São Gonçalo, Niterói ou Rio de Janeiro. A divulgação dos locais está prevista para 20/01/2027. O horário exato não consta nas fontes lidas.
+P: Em que cidades pode ser a prova?
+R: São Gonçalo, Niterói ou Rio de Janeiro, conforme a opção da inscrição.
+P: Quando saem os locais?
+R: A previsão é 20/01/2027.
 
 ## Deveres, penalidades e processo disciplinar em São Gonçalo (Lei 1.416/2022)
 URL: https://araujo19con.github.io/questaodiaria/gcm-sao-goncalo/processo-disciplinar-servidores-sao-goncalo-lei-1416/

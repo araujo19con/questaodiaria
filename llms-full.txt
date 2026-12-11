@@ -7246,10 +7246,10 @@ R: Não. É um material independente, sem vínculo com o órgão ou com a banca,
 
 ## Which US licensing exams does Questão Diária cover?
 URL: https://araujo19con.github.io/questaodiaria/us/
-Atualizado em: 2026-12-10
+Atualizado em: 2026-12-11
 Independent study guides in English for US state licensing exams, written from the official law texts. First guide: the New York notary public exam.
 
-Seções: Available guides | New York notary questions answered | Frequently asked questions
+Seções: Available guides | New York notary questions answered | More New York notary questions | Frequently asked questions
 P: Are these guides official?
 R: No. They are independent study materials, not affiliated with or endorsed by any state agency or exam provider. They are not courses and issue no certificate.
 P: What do the guides contain?
@@ -7257,10 +7257,10 @@ R: A summary by topic, a table of numbers, common traps and original practice qu
 
 ## How do you become a notary public in New York?
 URL: https://araujo19con.github.io/questaodiaria/us/how-to-become-a-notary-public-in-new-york/
-Atualizado em: 2026-12-10
+Atualizado em: 2026-12-11
 New York notary requirements from the Department of State: residence or office, the $15 written exam, the $60 application and the 4-year term.
 
-Seções: The steps | Costs | Study for the exam | Frequently asked questions | Related questions
+Seções: The steps | Costs | Study for the exam | Frequently asked questions | Related questions | More New York notary questions
 P: Who does not have to take the exam?
 R: New York attorneys and court clerks of the Unified Court System are exempt from the examination.
 P: Do I have to live in New York?
@@ -7268,34 +7268,155 @@ R: You must be a resident of New York State or have an office or place of busine
 P: How long does the commission last?
 R: The appointment is for a term of 4 years (Executive Law § 130).
 
+## What must a New York notary say in an ad in another language?
+URL: https://araujo19con.github.io/questaodiaria/us/new-york-notary-advertising-rules/
+Atualizado em: 2026-12-11
+A New York notary who advertises in a language other than English must post a no-legal-advice notice. Executive Law section 135-b and the penalties.
+
+Seções: Other rules in § 135-b | Penalties | Study for the exam | Frequently asked questions | Related questions
+P: Does the notice have to be in the same language as the ad?
+R: Yes. Executive Law § 135-b(2) says the statement is posted in such other language.
+P: Does the rule apply to a website?
+R: The section defines advertisement to include material in print or electronic form, such as business cards, brochures and notices (§ 135-b(4)).
+
+## Do New York attorneys have to take the notary exam?
+URL: https://araujo19con.github.io/questaodiaria/us/new-york-notary-attorney-exempt/
+Atualizado em: 2026-12-11
+Attorneys admitted in New York and court clerks of the Unified Court System are exempt from the notary exam. How attorney notaries differ.
+
+Seções: How an attorney notary differs | Study for the exam | Frequently asked questions | Related questions
+P: Do court clerks need the exam?
+R: No. The Department of State says court clerks of the Unified Court System are exempt. Executive Law § 130(1) describes them as clerks appointed after a Civil Service promotional examination in the court clerk series.
+P: Can an attorney live outside New York and be a notary?
+R: Yes, if admitted in New York with an office for the practice of law within the State: the attorney may live in an adjoining state and is deemed a resident of the county of the office (Executive Law § 130(2)).
+
+## What is a New York notary not allowed to do?
+URL: https://araujo19con.github.io/questaodiaria/us/new-york-notary-cannot-do/
+Atualizado em: 2026-12-11
+Limits on New York notaries: no legal advice, no drafting legal papers unless a lawyer, no marriages, no notarizing without appearance.
+
+Seções: Prohibited activities listed in the booklet | Other limits in the Executive Law and regulations | Study for the exam | Frequently asked questions | Related questions
+P: What is the penalty for acting as a notary without an appointment?
+R: Executive Law § 135-a makes it a misdemeanor to hold yourself out as entitled to act as a notary public without having been appointed.
+P: Can a notary be removed from office?
+R: Yes. The booklet says that prohibited practice of law subjects a notary to removal from office by the Secretary of State and possible imprisonment, fine or both.
+
+## How do you change your name or address as a New York notary?
+URL: https://araujo19con.github.io/questaodiaria/us/new-york-notary-change-of-name-or-address/
+Atualizado em: 2026-12-11
+A New York notary must report a change of name, address or e-mail within five days. The $10 fee and the marital-status exception.
+
+Seções: Study for the exam | Frequently asked questions | Related questions
+P: Do I report a new e-mail address too?
+R: Yes. 19 NYCRR 182.3(a)(8) lists a change of name, address or e-mail address.
+P: What if I move out of New York?
+R: A resident notary who moves out of the state but keeps an office or place of business in New York does not vacate the office; one who keeps neither does (Executive Law § 130(1)).
+
+## How long does a New York notary commission last?
+URL: https://araujo19con.github.io/questaodiaria/us/new-york-notary-commission-term/
+Atualizado em: 2026-12-11
+A New York notary appointment lasts four years under Executive Law section 130. Where the expiration date appears and what ends a commission early.
+
+Seções: Where you see the term | What can end a commission early | Study for the exam | Frequently asked questions | Related questions
+P: Is the term the same for attorneys?
+R: The sources read for this page state one term of 4 years for the appointment of a notary public and no different term for attorneys.
+P: Can a commission be renewed?
+R: Yes. A notary applies for reappointment with a new oath of office and the $60 fee (Executive Law § 131(7) and (9)).
+
+## Can you become a notary in New York with a criminal record?
+URL: https://araujo19con.github.io/questaodiaria/us/new-york-notary-criminal-record/
+Atualizado em: 2026-12-11
+What Executive Law section 130 says about a conviction and a New York notary appointment: the Secretary of State finding.
+
+Seções: What this means, and what it does not | Study for the exam | Frequently asked questions | Related questions
+P: Does the law say good moral character is required?
+R: Yes. Executive Law § 130(1) says the Secretary of State shall satisfy himself or herself that the applicant is of good moral character.
+P: Can a notary be removed for misconduct?
+R: Yes. The Secretary of State may suspend or remove a notary for misconduct after the notary has been served with the charges and had an opportunity of being heard (Executive Law § 130(1)).
+
+## How much does it cost to become a notary in New York?
+URL: https://araujo19con.github.io/questaodiaria/us/new-york-notary-exam-cost/
+Atualizado em: 2026-12-11
+New York notary fees: $15 exam, $60 application, $60 renewal, $10 name or address change. The total for a first-time applicant.
+
+Seções: State fees | How to pay | Study for the exam | Frequently asked questions | Related questions
+P: Is the application fee refundable?
+R: No. Executive Law § 131(3) calls the $60 application fee non-refundable.
+P: Do New York attorneys pay the exam fee?
+R: No exam is required of attorneys admitted in New York, so there is no exam fee for them.
+
+## Is the New York notary exam offered in Spanish?
+URL: https://araujo19con.github.io/questaodiaria/us/new-york-notary-exam-in-spanish/
+Atualizado em: 2026-12-11
+The New York notary exam is offered in Spanish, Haitian-Creole, Italian, Korean, Russian and Chinese. How to ask for it and which forms have translations.
+
+Seções: Translations of the application | Before you go | Study for the exam | Frequently asked questions | Related questions
+P: Is the notary study material on this site available in Spanish?
+R: No. The study guide and these pages are in English only.
+P: Does the exam cost more in another language?
+R: The official notice lists one $15 examination fee and does not mention a different fee for another language.
+
+## How long is the New York notary exam?
+URL: https://araujo19con.github.io/questaodiaria/us/new-york-notary-exam-length/
+Atualizado em: 2026-12-11
+The New York notary exam is multiple choice and lasts 1 hour from the end of the instructions. Arrival rules and special testing arrangements.
+
+Seções: Timing rules from the exam notice | Special testing arrangements | Study for the exam | Frequently asked questions | Related questions
+P: Is the notary exam multiple choice?
+R: Yes. The official notice says the exam is multiple choice.
+P: Can I take the exam in another language?
+R: Yes. The notice lists Spanish, Haitian-Creole, Italian, Korean, Russian and Chinese. Tell a proctor when you report to the exam center.
+
 ## Where is the New York notary public exam given?
 URL: https://araujo19con.github.io/questaodiaria/us/new-york-notary-exam-locations/
-Atualizado em: 2026-12-10
+Atualizado em: 2026-12-11
 Walk-in test sites for the New York notary public exam, from Albany and Buffalo to Long Island, Westchester and New York City.
 
-Seções: Test sites listed for July to December 2026 | Study for the exam | Frequently asked questions | Related questions
+Seções: Test sites listed for July to December 2026 | Study for the exam | Frequently asked questions | Related questions | More New York notary questions
 P: Do I need to register in advance?
 R: Outside New York City no pre-registration is required and seats are first come, first served. For New York City you must be pre-registered.
 P: What if the weather is bad?
 R: Exams may be canceled for weather or emergencies. Check the Division of Licensing Services website or call 518-474-4429.
 
+## What score do you need to pass the New York notary exam?
+URL: https://araujo19con.github.io/questaodiaria/us/new-york-notary-exam-passing-score/
+Atualizado em: 2026-12-11
+The New York notary exam reports only pass or fail. What the Department of State says about scoring, number of questions and how long a pass is valid.
+
+Seções: What the Department of State says | What the notice does not say | Study for the exam | Frequently asked questions | Related questions
+P: How many questions are on the New York notary exam?
+R: The official notice does not state the number of questions. It says the exam is multiple choice and that applicants have 1 hour.
+P: How will I find out if I passed?
+R: The Department of State notifies you by mail as soon as results are available. A passing notice is what you need to apply for the commission.
+
 ## Where can I take a free New York notary practice test?
 URL: https://araujo19con.github.io/questaodiaria/us/new-york-notary-exam-practice-test/
-Atualizado em: 2026-12-10
+Atualizado em: 2026-12-11
 Eight free practice questions for the New York notary public exam, with answers and the exact words of the law behind each one.
 
-Seções: Eight practice questions | Study for the exam | Frequently asked questions | Related questions
+Seções: Eight practice questions | Study for the exam | Frequently asked questions | Related questions | More New York notary questions
 P: Are these real exam questions?
 R: No. They are original practice questions written from the official booklet. The Department of State does not provide them.
 P: What is the passing score on the New York notary exam?
 R: The official exam notice reports results only as passed or failed and does not state a passing percentage or the number of questions.
 
+## Can you retake the New York notary exam if you fail?
+URL: https://araujo19con.github.io/questaodiaria/us/new-york-notary-exam-retake/
+Atualizado em: 2026-12-11
+If you fail the New York notary exam you may retake it on another date and time. The $15 fee and how long a passing result stays valid.
+
+Seções: Related rules | Study for the exam | Frequently asked questions | Related questions
+P: How long do I wait to retake it?
+R: The official notice states no waiting period. It says you may retake the exam on another date and time of your choice.
+P: Do I pay the $15 again?
+R: Yes. 19 NYCRR 182.11(d) sets the fee for each examination taken, payable on the date of the examination.
+
 ## What do you need to bring to the New York notary exam?
 URL: https://araujo19con.github.io/questaodiaria/us/new-york-notary-exam-what-to-bring/
-Atualizado em: 2026-12-10
+Atualizado em: 2026-12-11
 What to bring to the New York notary public exam: current photo ID with signature, the $15 fee (no cash) and two #2 pencils. Exam center rules.
 
-Seções: Accepted IDs include | Exam center rules | Study for the exam | Frequently asked questions | Related questions
+Seções: Accepted IDs include | Exam center rules | Study for the exam | Frequently asked questions | Related questions | More New York notary questions
 P: Can I pay the exam fee in cash?
 R: No. Cash is not accepted. The fee is non-refundable.
 P: Is the notary exam offered in other languages?
@@ -7305,10 +7426,10 @@ R: You receive a notice by mail and may retake the exam on another date and time
 
 ## New York Notary Public Exam: what does the Notary Public License Law actually ask?
 URL: https://araujo19con.github.io/questaodiaria/us/new-york-notary-exam/
-Atualizado em: 2026-12-10
+Atualizado em: 2026-12-11
 What the New York notary public exam covers, per the official License Law booklet: fees, term, acknowledgments, oaths, identity and e-notarization.
 
-Seções: What the official booklet covers | Numbers candidates mix up | Try five practice questions | The study guide | More on the New York notary exam | Frequently asked questions
+Seções: What the official booklet covers | Numbers candidates mix up | Try five practice questions | The study guide | More on the New York notary exam | Frequently asked questions | More New York notary questions
 P: What is on the New York notary public exam?
 R: The Department of State says the exam is multiple choice and its topics include license law, general terms and the duties and functions of a notary public, as outlined in the "Notary Public License Law" booklet. Applicants have 1 hour, counted from the end of the instructions.
 P: How much does the New York notary exam cost?
@@ -7324,12 +7445,23 @@ R: New York attorneys and court clerks of the Unified Court System are exempt fr
 P: Is this study guide official?
 R: No. It is independent study material, not affiliated with or endorsed by the New York Department of State. It is not a course and issues no certificate.
 
+## Can a New York notary notarize a document for a family member?
+URL: https://araujo19con.github.io/questaodiaria/us/new-york-notary-family-member/
+Atualizado em: 2026-12-11
+What the New York rules say about notarizing for a relative: a notary must disqualify when a party or directly interested, 19 NYCRR 182.3.
+
+Seções: How to apply the rule | Study for the exam | Frequently asked questions | Related questions
+P: Can a notary notarize their own signature?
+R: No. A notary who is a party to the transaction must disqualify from the notarial act (19 NYCRR 182.3(a)(5)).
+P: Can a notary refuse a request?
+R: Yes. The regulation requires refusal when the requirements are not met, and allows refusal if the notary is not satisfied that the principal is competent or that the signature is knowingly and voluntarily made (19 NYCRR 182.3(a)(6) and (b)).
+
 ## How much can a notary public charge in New York?
 URL: https://araujo19con.github.io/questaodiaria/us/new-york-notary-fees/
-Atualizado em: 2026-12-10
+Atualizado em: 2026-12-11
 Maximum notary fees in New York: $2 per oath or acknowledgment and $2 per additional person, $25 per electronic notarial act.
 
-Seções: Maximum fees | Study for the exam | Frequently asked questions | Related questions
+Seções: Maximum fees | Study for the exam | Frequently asked questions | Related questions | More New York notary questions
 P: Can a notary charge more for travel or for the visit?
 R: The booklet sets the notarial fees above and Public Officers Law § 67 forbids an officer from charging more than the law allows. The page does not cover separate travel arrangements; read the law or ask the Department of State.
 P: What happens if a notary overcharges?
@@ -7337,21 +7469,98 @@ R: The person may sue for treble damages, and there can be criminal prosecution 
 
 ## What ID can a New York notary accept from a signer?
 URL: https://araujo19con.github.io/questaodiaria/us/new-york-notary-id-requirements/
-Atualizado em: 2026-12-10
+Atualizado em: 2026-12-11
 Five ways a New York notary may identify a signer in person under 19 NYCRR 182.5, and what changes for remote signers.
 
-Seções: In person: any one of these | Remote signers | Study for the exam | Frequently asked questions | Related questions
+Seções: In person: any one of these | Remote signers | Study for the exam | Frequently asked questions | Related questions | More New York notary questions
 P: Can the notary refuse to notarize?
 R: Yes. The notary must refuse when the requirements are not met, and may refuse if not satisfied that the signature is knowing and voluntary.
 P: Does the signer have to sign in front of the notary for an acknowledgment?
 R: No. The person must personally appear and be identified, but need not sign in the notary’s presence.
 
+## What is the New York Notary Public License Law?
+URL: https://araujo19con.github.io/questaodiaria/us/new-york-notary-license-law/
+Atualizado em: 2026-12-11
+The New York Notary Public License Law booklet: which Executive Law sections and Part 182 regulations it collects. September 2026 edition.
+
+Seções: What the booklet collects | Where the main rules sit | Study for the exam | Frequently asked questions | Related questions
+P: Is the License Law the same as the Executive Law?
+R: No. The Executive Law is one of the statutes the booklet prints. The booklet also reprints sections of other laws and the Part 182 regulations of Title 19 NYCRR.
+P: Where can I read the booklet?
+R: The New York Department of State publishes it at dos.ny.gov under the Notary Public License Law page.
+
+## Can you be a notary in New York if you live in another state?
+URL: https://araujo19con.github.io/questaodiaria/us/new-york-notary-out-of-state/
+Atualizado em: 2026-12-11
+A person who lives outside New York may be a notary if they have an office or place of business in the state. Executive Law section 130 on moving out of state.
+
+Seções: Moving out of New York after you are appointed | Attorneys | Study for the exam | Frequently asked questions | Related questions
+P: Which county clerk do I file with if I live out of state?
+R: The county clerk of the county in which your office or place of business is located, according to the booklet introduction.
+P: Can I notarize outside New York?
+R: The booklet describes the notary's jurisdiction as co-extensive with the boundaries of the state (Executive Law § 130(1)). For acts for use in another jurisdiction see Executive Law § 135.
+
+## Can a New York notary notarize a document over the phone?
+URL: https://araujo19con.github.io/questaodiaria/us/new-york-notary-phone-notarization/
+Atualizado em: 2026-12-11
+Taking an acknowledgment or oath by telephone is illegal in New York. The only lawful remote method is electronic notarization.
+
+Seções: What is allowed instead | Study for the exam | Frequently asked questions | Related questions
+P: Is a video call enough?
+R: Only a video session that meets Executive Law § 135-c and 19 NYCRR Part 182 counts, including registration of the notary and, when video is used to check identity, a recording kept for at least ten years (19 NYCRR 182.9).
+P: Does the signer have to sign in front of the notary for an acknowledgment?
+R: No. The person must personally appear and be identified, but need not sign in the notary's presence.
+
+## What can a notary public do in New York?
+URL: https://araujo19con.github.io/questaodiaria/us/new-york-notary-powers/
+Atualizado em: 2026-12-11
+Powers of a New York notary under Executive Law section 135: oaths, affidavits, depositions, acknowledgments and proofs, plus related powers in other statutes.
+
+Seções: Other powers named in the booklet | Study for the exam | Frequently asked questions | Related questions
+P: Can a notary perform a wedding?
+R: No. The booklet says a notary public has no authority to solemnize marriages (Domestic Relations Law § 11).
+P: Can a notary act anywhere in New York?
+R: Yes. Executive Law § 135 empowers a notary within and throughout the State, and § 130(1) says the jurisdiction is co-extensive with the boundaries of the state.
+
+## How do you renew a New York notary commission?
+URL: https://araujo19con.github.io/questaodiaria/us/new-york-notary-renewal/
+Atualizado em: 2026-12-11
+Renew a New York notary commission: new oath of office, the $60 fee and the 90-day window in 19 NYCRR 182.10. What the statute says about waiving the exam.
+
+Seções: The steps in the statute | Two texts that do not match exactly | Study for the exam | Frequently asked questions | Related questions
+P: Do I retake the exam to renew?
+R: Executive Law § 130(1) says the qualifying requirements may be waived for a notary who applies for reappointment before expiration or within 6 months after, in the discretion of the Secretary of State.
+P: How much does renewal cost?
+R: $60, non-refundable (Executive Law § 131(9) and 19 NYCRR 182.11(c)).
+
+## What are the requirements to be a notary public in New York?
+URL: https://araujo19con.github.io/questaodiaria/us/new-york-notary-requirements/
+Atualizado em: 2026-12-11
+Who may be appointed a notary public in New York: residence or office, good moral character, the exam and the conviction rule in Executive Law 130.
+
+Seções: The requirements in the law | Study for the exam | Frequently asked questions | Related questions
+P: Do I have to be a U.S. citizen to be a New York notary?
+R: The sources read for this page do not mention citizenship. The listed requirements are residence or a place of business in New York, the exam and the application. Check the application on the Department of State website.
+P: Who decides the appointment?
+R: The Secretary of State. Executive Law § 130(1) says that in any case the appointment or reappointment of any applicant is in the discretion of the Secretary of State.
+
+## Does a New York notary have to use a stamp or seal?
+URL: https://araujo19con.github.io/questaodiaria/us/new-york-notary-stamp-requirements/
+Atualizado em: 2026-12-11
+New York does not require a notary seal, but the signature block must show name, county and expiration date in black ink under Executive Law section 137.
+
+Seções: What Executive Law § 137 requires beneath the signature | New York City counties | Study for the exam | Frequently asked questions | Related questions
+P: Can an attorney use a different title?
+R: Yes. A notary who is a licensed attorney in New York may substitute the words "Attorney and Counselor at Law" for "Notary Public" (Executive Law § 137).
+P: What if I forget to add the expiration date?
+R: The act is not held invalid for that reason, but willful failure to comply is grounds for disciplinary action (Executive Law § 137).
+
 ## What are the requirements for a remote online notary in New York?
 URL: https://araujo19con.github.io/questaodiaria/us/new-york-remote-online-notary/
-Atualizado em: 2026-12-10
+Atualizado em: 2026-12-11
 Rules for electronic notarization in New York: register first ($60), be physically in the state, record the session and keep it for ten years.
 
-Seções: Core rules | Study for the exam | Frequently asked questions | Related questions
+Seções: Core rules | Study for the exam | Frequently asked questions | Related questions | More New York notary questions
 P: Can the signer be outside the United States?
 R: Yes, if the record relates to a matter before a US public official, court or entity, or involves property in the US or a transaction substantially connected with it.
 P: Is a phone call enough?

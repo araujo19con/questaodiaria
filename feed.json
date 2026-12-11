@@ -6,6 +6,87 @@
  "feed_url": "https://araujo19con.github.io/questaodiaria/feed.json",
  "items": [
   {
+   "id": "https://araujo19con.github.io/questaodiaria/planilha-ciclo-de-estudos-concursos/",
+   "url": "https://araujo19con.github.io/questaodiaria/planilha-ciclo-de-estudos-concursos/",
+   "title": "Planilha de ciclo de estudos para concurso (Excel)",
+   "summary": "Como montar um ciclo de estudos para concurso por peso e dificuldade, com revisões em 24 horas, 7 e 30 dias, e a planilha Planner Aprovação em Excel.",
+   "date_published": "2026-12-11T12:00:00Z",
+   "date_modified": "2026-12-11T12:00:00Z",
+   "image": "https://araujo19con.github.io/questaodiaria/img/pins-auto/planilha-ciclo-de-estudos-concursos.jpg"
+  },
+  {
+   "id": "https://araujo19con.github.io/questaodiaria/ldb-lei-9394/incumbencias-uniao-estados-municipios/",
+   "url": "https://araujo19con.github.io/questaodiaria/ldb-lei-9394/incumbencias-uniao-estados-municipios/",
+   "title": "Incumbências da União, Estados e Municípios na LDB",
+   "summary": "Arts. 9º a 11 da LDB: Plano Nacional de Educação, ensino médio, educação infantil e transporte escolar, com o inciso de cada competência e questões.",
+   "date_published": "2026-12-11T12:00:00Z",
+   "date_modified": "2026-12-11T12:00:00Z",
+   "image": "https://araujo19con.github.io/questaodiaria/img/pins-auto/ldb-lei-9394-incumbencias-uniao-estados-municipios.jpg"
+  },
+  {
+   "id": "https://araujo19con.github.io/questaodiaria/ldb-lei-9394/incumbencias-escola-e-docente/",
+   "url": "https://araujo19con.github.io/questaodiaria/ldb-lei-9394/incumbencias-escola-e-docente/",
+   "title": "Escola e docente: quem faz a proposta pedagógica (LDB)",
+   "summary": "Arts. 12 e 13 da LDB: a escola elabora e executa a proposta pedagógica, o docente participa e cumpre o plano de trabalho; Conselho Tutelar.",
+   "date_published": "2026-12-11T12:00:00Z",
+   "date_modified": "2026-12-11T12:00:00Z",
+   "image": "https://araujo19con.github.io/questaodiaria/img/pins-auto/ldb-lei-9394-incumbencias-escola-e-docente.jpg"
+  },
+  {
+   "id": "https://araujo19con.github.io/questaodiaria/ldb-lei-9394/idade-obrigatoria-educacao-basica-4-a-17-anos/",
+   "url": "https://araujo19con.github.io/questaodiaria/ldb-lei-9394/idade-obrigatoria-educacao-basica-4-a-17-anos/",
+   "title": "Educação básica obrigatória: 4 a 17 anos (LDB)",
+   "summary": "Art. 4º, I, da LDB: educação básica obrigatória e gratuita dos 4 aos 17 anos, matrícula a partir dos 4 anos e vaga perto de casa, com questões.",
+   "date_published": "2026-12-11T12:00:00Z",
+   "date_modified": "2026-12-11T12:00:00Z",
+   "image": "https://araujo19con.github.io/questaodiaria/img/pins-auto/ldb-lei-9394-idade-obrigatoria-educacao-basica-4-a-17-anos.jpg"
+  },
+  {
+   "id": "https://araujo19con.github.io/questaodiaria/ldb-lei-9394/gestao-democratica-conselho-escolar/",
+   "url": "https://araujo19con.github.io/questaodiaria/ldb-lei-9394/gestao-democratica-conselho-escolar/",
+   "title": "Gestão democrática e Conselho Escolar na LDB (art. 14)",
+   "summary": "Art. 14 da LDB: dois princípios da gestão democrática, composição do Conselho Escolar, Fórum dos Conselhos Escolares e autonomia da escola, com questões.",
+   "date_published": "2026-12-11T12:00:00Z",
+   "date_modified": "2026-12-11T12:00:00Z",
+   "image": "https://araujo19con.github.io/questaodiaria/img/pins-auto/ldb-lei-9394-gestao-democratica-conselho-escolar.jpg"
+  },
+  {
+   "id": "https://araujo19con.github.io/questaodiaria/ldb-lei-9394/escola-privada-sistema-estadual-ou-municipal/",
+   "url": "https://araujo19con.github.io/questaodiaria/ldb-lei-9394/escola-privada-sistema-estadual-ou-municipal/",
+   "title": "Escola privada: sistema estadual ou municipal? (LDB)",
+   "summary": "Arts. 16 a 18 da LDB: a escola privada de ensino fundamental e médio é do sistema estadual; creche e pré-escola privadas são do municipal. Com questões.",
+   "date_published": "2026-12-11T12:00:00Z",
+   "date_modified": "2026-12-11T12:00:00Z",
+   "image": "https://araujo19con.github.io/questaodiaria/img/pins-auto/ldb-lei-9394-escola-privada-sistema-estadual-ou-municipal.jpg"
+  },
+  {
+   "id": "https://araujo19con.github.io/questaodiaria/ldb-lei-9394/direito-publico-subjetivo-educacao-basica/",
+   "url": "https://araujo19con.github.io/questaodiaria/ldb-lei-9394/direito-publico-subjetivo-educacao-basica/",
+   "title": "Direito público subjetivo à educação na LDB (art. 5º)",
+   "summary": "Art. 5º da LDB: acesso à educação básica obrigatória como direito público subjetivo, quem pode acionar, ação gratuita de rito sumário e responsabilidade.",
+   "date_published": "2026-12-11T12:00:00Z",
+   "date_modified": "2026-12-11T12:00:00Z",
+   "image": "https://araujo19con.github.io/questaodiaria/img/pins-auto/ldb-lei-9394-direito-publico-subjetivo-educacao-basica.jpg"
+  },
+  {
+   "id": "https://araujo19con.github.io/questaodiaria/ldb-lei-9394/",
+   "url": "https://araujo19con.github.io/questaodiaria/ldb-lei-9394/",
+   "title": "LDB (Lei 9.394/1996): resumo e questões de concurso",
+   "summary": "Lei de Diretrizes e Bases da Educação Nacional: resumo por artigo, o que muda na obrigatoriedade dos 4 aos 17 anos, incumbências e questões comentadas grátis.",
+   "date_published": "2026-12-11T12:00:00Z",
+   "date_modified": "2026-12-11T12:00:00Z",
+   "image": "https://araujo19con.github.io/questaodiaria/img/pins-auto/ldb-lei-9394.jpg"
+  },
+  {
+   "id": "https://araujo19con.github.io/questaodiaria/curriculo-estagio-direito/",
+   "url": "https://araujo19con.github.io/questaodiaria/curriculo-estagio-direito/",
+   "title": "Currículo para estágio em Direito: modelo em Word",
+   "summary": "Como montar o currículo de estágio em Direito: o que incluir, como ajustar à área da vaga, e-mail de apresentação e checklist, com modelo em Word.",
+   "date_published": "2026-12-11T12:00:00Z",
+   "date_modified": "2026-12-11T12:00:00Z",
+   "image": "https://araujo19con.github.io/questaodiaria/img/pins-auto/curriculo-estagio-direito.jpg"
+  },
+  {
    "id": "https://araujo19con.github.io/questaodiaria/us/new-york-remote-online-notary/",
    "url": "https://araujo19con.github.io/questaodiaria/us/new-york-remote-online-notary/",
    "title": "New York Remote Online Notary: Requirements",
@@ -460,87 +541,6 @@
    "url": "https://araujo19con.github.io/questaodiaria/pmal-cbmal/inscricao-e-taxa/",
    "title": "Inscrição PMAL e CBMAL: taxa de R$ 150 e prazos",
    "summary": "Taxa, prazos de inscrição e de pagamento dos concursos da PMAL (530 vagas) e do CBMAL (172 vagas), banca Cebraspe, conforme os editais.",
-   "date_published": "2026-12-10T12:00:00Z",
-   "date_modified": "2026-12-10T12:00:00Z",
-   "image": "https://araujo19con.github.io/questaodiaria/img/logo.png"
-  },
-  {
-   "id": "https://araujo19con.github.io/questaodiaria/pmal-cbmal/gabarito-e-recurso/",
-   "url": "https://araujo19con.github.io/questaodiaria/pmal-cbmal/gabarito-e-recurso/",
-   "title": "Gabarito e recurso PMAL e CBMAL: datas e regras",
-   "summary": "Datas previstas do gabarito preliminar e do recurso da PMAL (prova em 17/01/2027) e do CBMAL (24/01/2027), com as regras de recurso do edital.",
-   "date_published": "2026-12-10T12:00:00Z",
-   "date_modified": "2026-12-10T12:00:00Z",
-   "image": "https://araujo19con.github.io/questaodiaria/img/logo.png"
-  },
-  {
-   "id": "https://araujo19con.github.io/questaodiaria/pmal-cbmal/conteudo-programatico/",
-   "url": "https://araujo19con.github.io/questaodiaria/pmal-cbmal/conteudo-programatico/",
-   "title": "O que cai na prova da PMAL: conteúdo programático",
-   "summary": "Conteúdo programático da PMAL (Cebraspe): estrutura da prova de Certo ou Errado e as 18 leis de Legislação do Soldado, conforme o edital.",
-   "date_published": "2026-12-10T12:00:00Z",
-   "date_modified": "2026-12-10T12:00:00Z",
-   "image": "https://araujo19con.github.io/questaodiaria/img/logo.png"
-  },
-  {
-   "id": "https://araujo19con.github.io/questaodiaria/pcpe-2027/simulado-gratis-estatuto-policial-civil-pernambuco/",
-   "url": "https://araujo19con.github.io/questaodiaria/pcpe-2027/simulado-gratis-estatuto-policial-civil-pernambuco/",
-   "title": "Simulado grátis do Estatuto do Policial Civil de PE",
-   "summary": "Simulado gratuito com 12 questões comentadas da Lei nº 6.425/1972, o Estatuto do Policial Civil de Pernambuco, com o artigo e o trecho legal de cada resposta.",
-   "date_published": "2026-12-10T12:00:00Z",
-   "date_modified": "2026-12-10T12:00:00Z",
-   "image": "https://araujo19con.github.io/questaodiaria/img/logo.png"
-  },
-  {
-   "id": "https://araujo19con.github.io/questaodiaria/pcpe-2027/resultado-e-etapas-da-policia-civil-de-pernambuco/",
-   "url": "https://araujo19con.github.io/questaodiaria/pcpe-2027/resultado-e-etapas-da-policia-civil-de-pernambuco/",
-   "title": "Etapas e resultado da Polícia Civil de Pernambuco",
-   "summary": "Etapas depois da prova objetiva da Polícia Civil de Pernambuco: investigação social, exames médicos, capacidade física, digitação, prova oral e psicológica.",
-   "date_published": "2026-12-10T12:00:00Z",
-   "date_modified": "2026-12-10T12:00:00Z",
-   "image": "https://araujo19con.github.io/questaodiaria/img/logo.png"
-  },
-  {
-   "id": "https://araujo19con.github.io/questaodiaria/pcpe-2027/requisitos-agente-e-escrivao-policia-civil-pernambuco/",
-   "url": "https://araujo19con.github.io/questaodiaria/pcpe-2027/requisitos-agente-e-escrivao-policia-civil-pernambuco/",
-   "title": "Requisitos para Agente e Escrivão da PC de Pernambuco",
-   "summary": "Escolaridade e CNH exigidas de Agente e Escrivão de Polícia em Pernambuco, com a exigência de Direito e tempo de atividade para Delegado, segundo o edital.",
-   "date_published": "2026-12-10T12:00:00Z",
-   "date_modified": "2026-12-10T12:00:00Z",
-   "image": "https://araujo19con.github.io/questaodiaria/img/logo.png"
-  },
-  {
-   "id": "https://araujo19con.github.io/questaodiaria/pcpe-2027/quantas-vagas-e-salario-policia-civil-pernambuco/",
-   "url": "https://araujo19con.github.io/questaodiaria/pcpe-2027/quantas-vagas-e-salario-policia-civil-pernambuco/",
-   "title": "Vagas e salário da Polícia Civil de Pernambuco",
-   "summary": "Quantas vagas tem o concurso da Polícia Civil de Pernambuco para Agente, Escrivão e Delegado, a remuneração de cada cargo e a validade do concurso.",
-   "date_published": "2026-12-10T12:00:00Z",
-   "date_modified": "2026-12-10T12:00:00Z",
-   "image": "https://araujo19con.github.io/questaodiaria/img/logo.png"
-  },
-  {
-   "id": "https://araujo19con.github.io/questaodiaria/pcpe-2027/quando-e-a-prova-da-policia-civil-de-pernambuco/",
-   "url": "https://araujo19con.github.io/questaodiaria/pcpe-2027/quando-e-a-prova-da-policia-civil-de-pernambuco/",
-   "title": "Quando é a prova da Polícia Civil de Pernambuco?",
-   "summary": "Datas previstas das provas objetivas e discursiva do concurso da Polícia Civil de Pernambuco: Escrivão e Agente em 7 de março de 2027, Delegado em 14 de março.",
-   "date_published": "2026-12-10T12:00:00Z",
-   "date_modified": "2026-12-10T12:00:00Z",
-   "image": "https://araujo19con.github.io/questaodiaria/img/logo.png"
-  },
-  {
-   "id": "https://araujo19con.github.io/questaodiaria/pcpe-2027/local-de-prova-da-policia-civil-de-pernambuco/",
-   "url": "https://araujo19con.github.io/questaodiaria/pcpe-2027/local-de-prova-da-policia-civil-de-pernambuco/",
-   "title": "Local de prova da Polícia Civil de Pernambuco",
-   "summary": "Quando saem os locais de prova do concurso da Polícia Civil de Pernambuco e onde consultar o cartão de confirmação e o endereço da sua sala.",
-   "date_published": "2026-12-10T12:00:00Z",
-   "date_modified": "2026-12-10T12:00:00Z",
-   "image": "https://araujo19con.github.io/questaodiaria/img/logo.png"
-  },
-  {
-   "id": "https://araujo19con.github.io/questaodiaria/pcpe-2027/lei-6425-1972-estatuto-do-policial-civil-de-pernambuco/",
-   "url": "https://araujo19con.github.io/questaodiaria/pcpe-2027/lei-6425-1972-estatuto-do-policial-civil-de-pernambuco/",
-   "title": "Lei 6.425/1972: Estatuto do Policial Civil de PE",
-   "summary": "Nome oficial da Lei nº 6.425, de 29 de setembro de 1972, o Estatuto dos Funcionários Policiais Civis de Pernambuco, e o que ela trata, artigo por artigo.",
    "date_published": "2026-12-10T12:00:00Z",
    "date_modified": "2026-12-10T12:00:00Z",
    "image": "https://araujo19con.github.io/questaodiaria/img/logo.png"

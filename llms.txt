@@ -2,7 +2,7 @@
 
 > Materiais independentes de legislação para concursos (Câmaras Municipais, guardas municipais, polícias militares, assembleias legislativas, tribunais e OAB): resumos esquematizados com o artigo de cada regra e questões inéditas no estilo da banca. Sem vínculo com os órgãos ou as bancas. Não garante aprovação.
 
-Autoria: Gabriel Araujo de Lima (https://araujo19con.github.io/questaodiaria/sobre/). Atualizado em 2026-12-11. Erro encontrado? Avise pelo TikTok @questaododia.concursos; a página é corrigida e a data da conferência muda. Resumos são conferidos com o texto oficial da norma; preços e datas de prova valem na data de cada página. Texto completo por página (com perguntas e respostas): https://araujo19con.github.io/questaodiaria/llms-full.txt
+Autoria: Gabriel Araujo de Lima (https://araujo19con.github.io/questaodiaria/sobre/). Atualizado em 2026-12-12. Erro encontrado? Avise pelo TikTok @questaododia.concursos; a página é corrigida e a data da conferência muda. Resumos são conferidos com o texto oficial da norma; preços e datas de prova valem na data de cada página. Texto completo por página (com perguntas e respostas): https://araujo19con.github.io/questaodiaria/llms-full.txt
 
 
 Cada página traz o concurso, a banca e a data da prova; os artigos citados são conferidos com o texto oficial da norma e a página informa a data da conferência.

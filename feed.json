@@ -375,6 +375,15 @@
    "image": "https://araujo19con.github.io/questaodiaria/img/pins-auto/camara-cristalina-cartao-de-confirmacao-e-local-da-prova.jpg"
   },
   {
+   "id": "https://araujo19con.github.io/questaodiaria/alepa/local-e-horario-da-prova/",
+   "url": "https://araujo19con.github.io/questaodiaria/alepa/local-e-horario-da-prova/",
+   "title": "Prova da ALEPA 13/12: horário, local e o que levar",
+   "summary": "Horário de fechamento dos portões, documentos aceitos e material permitido na prova objetiva da ALEPA (Cetap), conforme o edital de homologação.",
+   "date_published": "2026-12-10T12:00:00Z",
+   "date_modified": "2026-12-14T12:00:00Z",
+   "image": "https://araujo19con.github.io/questaodiaria/img/pins-auto/alepa-local-e-horario-da-prova.jpg"
+  },
+  {
    "id": "https://araujo19con.github.io/questaodiaria/us/new-york-remote-online-notary/",
    "url": "https://araujo19con.github.io/questaodiaria/us/new-york-remote-online-notary/",
    "title": "New York Remote Online Notary: Requirements",
@@ -535,15 +544,6 @@
    "date_published": "2026-12-10T12:00:00Z",
    "date_modified": "2026-12-11T12:00:00Z",
    "image": "https://araujo19con.github.io/questaodiaria/img/pins-auto/prova-teorica-cnh-categorias-da-cnh.jpg"
-  },
-  {
-   "id": "https://araujo19con.github.io/questaodiaria/prova-teorica-cnh/banco-nacional-de-questoes/",
-   "url": "https://araujo19con.github.io/questaodiaria/prova-teorica-cnh/banco-nacional-de-questoes/",
-   "title": "Banco Nacional de Questões da prova teórica da CNH",
-   "summary": "O que é o Banco Nacional de Questões da CNH, quem o mantém, como entra na prova de 30 questões e onde a norma manda que ele seja público.",
-   "date_published": "2026-12-10T12:00:00Z",
-   "date_modified": "2026-12-11T12:00:00Z",
-   "image": "https://araujo19con.github.io/questaodiaria/img/pins-auto/prova-teorica-cnh-banco-nacional-de-questoes.jpg"
   }
  ]
 }

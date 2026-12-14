@@ -2,7 +2,7 @@
 
 > Materiais independentes de legislação para concursos (Câmaras Municipais, guardas municipais, polícias militares, assembleias legislativas, tribunais e OAB): resumos esquematizados com o artigo de cada regra e questões inéditas no estilo da banca. Sem vínculo com os órgãos ou as bancas. Não garante aprovação.
 
-Autoria: Gabriel Araujo de Lima (https://araujo19con.github.io/questaodiaria/sobre/). Atualizado em 2026-12-13. Erro encontrado? Avise pelo TikTok @questaododia.concursos; a página é corrigida e a data da conferência muda. Resumos são conferidos com o texto oficial da norma; preços e datas de prova valem na data de cada página. Texto completo por página (com perguntas e respostas): https://araujo19con.github.io/questaodiaria/llms-full.txt
+Autoria: Gabriel Araujo de Lima (https://araujo19con.github.io/questaodiaria/sobre/). Atualizado em 2026-12-14. Erro encontrado? Avise pelo TikTok @questaododia.concursos; a página é corrigida e a data da conferência muda. Resumos são conferidos com o texto oficial da norma; preços e datas de prova valem na data de cada página. Texto completo por página (com perguntas e respostas): https://araujo19con.github.io/questaodiaria/llms-full.txt
 
 
 Cada página traz o concurso, a banca e a data da prova; os artigos citados são conferidos com o texto oficial da norma e a página informa a data da conferência.
@@ -326,7 +326,7 @@ Cada página traz o concurso, a banca e a data da prova; os artigos citados são
   - [Comissões da ALEPA: permanentes, temporárias, composição e mandato (Regimento)](https://araujo19con.github.io/questaodiaria/alepa/comissoes-permanentes-composicao-mandato-alepa-regimento/): Comissões da ALEPA para a Cetap: permanentes e temporárias, proporcionalidade com membro da Oposição, mandato de 2 anos e as 19 comissões permanentes do art. 54.
   - [Constituição do Estado do Pará para a ALEPA: resumo dos artigos do edital](https://araujo19con.github.io/questaodiaria/alepa/constituicao-do-para-resumo-alepa/): Resumo da Constituição do Estado do Pará nos artigos cobrados no concurso da ALEPA (Cetap): Poderes, Assembleia Legislativa, competência exclusiva e convocações.
   - [O que cai na prova da ALEPA: conteúdo programático](https://araujo19con.github.io/questaodiaria/alepa/conteudo-programatico/): Conteúdo programático do concurso da ALEPA (Fundação Cetap): estrutura da prova objetiva e normas de Legislação listadas no edital.
-  - [Prova da ALEPA: 13/12/2026, banca Cetap](https://araujo19con.github.io/questaodiaria/alepa/data-da-prova/): Data, banca e legislação da prova da ALEPA (13/12/2026, Cetap). Veja o conteúdo grátis e o resumo do material.
+  - [Prova da ALEPA: realizada em 13/12/2026, banca Cetap](https://araujo19con.github.io/questaodiaria/alepa/data-da-prova/): A prova da ALEPA já foi realizada em 13/12/2026 (banca Cetap). Veja o conteúdo grátis e os próximos concursos do calendário.
   - [Deputados da ALEPA: imunidades, vedações e licenças (Regimento)](https://araujo19con.github.io/questaodiaria/alepa/deputados-imunidades-vedacoes-licencas-alepa-regimento/): Deputados estaduais na ALEPA para a Cetap: mandato, imunidades, vedações desde a diplomação e a posse, e licenças, com o artigo de cada regra.
   - [Regimento da ALEPA x Constituição do Pará: divergências](https://araujo19con.github.io/questaodiaria/alepa/divergencias-regimento-alepa/): Onde o Regimento Interno da ALEPA, a Constituição do Pará e outras normas dizem coisas diferentes, e qual regra a prova costuma cobrar.
   - [Gabarito e recurso ALEPA: datas](https://araujo19con.github.io/questaodiaria/alepa/gabarito-e-recurso/): Gabarito preliminar, prazo de recurso e regras para recorrer no concurso da ALEPA (Fundação Cetap), conforme o cronograma do edital.
@@ -345,7 +345,6 @@ Cada página traz o concurso, a banca e a data da prova; os artigos citados são
   - [Resultado ALEPA: datas, nomeação e posse](https://araujo19con.github.io/questaodiaria/alepa/resultado-e-posse/): Datas de resultado do concurso da ALEPA (Fundação Cetap) e regras de nomeação e posse previstas no edital.
   - [Sanção, veto e promulgação no Regimento Interno da ALEPA](https://araujo19con.github.io/questaodiaria/alepa/sancao-veto-promulgacao-alepa/): Sanção e veto do Governador (15 dias úteis), motivos em 48 horas, apreciação em 30 dias e promulgação no Regimento Interno da ALEPA.
   - [Sessões da ALEPA: partes, tempos e quórum de abertura (Regimento)](https://araujo19con.github.io/questaodiaria/alepa/sessoes-ordem-do-dia-quorum-alepa-regimento/): Sessões da ALEPA para a prova da Cetap: partes da sessão ordinária (3h30), tempo de cada orador, quórum de abertura de 1/10 e prorrogação.
-  - [Simulados Finais ALEPA (Cetap): R$ 14,90](https://araujo19con.github.io/questaodiaria/alepa/simulados-finais/): Simulado de legislação para a prova da ALEPA (Cetap), com formato, preço de R$ 14,90 e como se compara ao material completo.
   - [Top 20 dispositivos da ALEPA para a prova (Cetap)](https://araujo19con.github.io/questaodiaria/alepa/top-20-dispositivos-alepa/): Os 20 dispositivos do Regimento Interno da ALEPA, da Constituição do Pará e da LC 95 com mais chance de cair na prova da Cetap.
 
 ## Tribunais
@@ -450,7 +449,7 @@ Cada página traz o concurso, a banca e a data da prova; os artigos citados são
 - [Provas da Selecon: legislação e questões por concurso](https://araujo19con.github.io/questaodiaria/bancas/selecon/)
 
 ## Calendário de provas e questões por banca
-- [Calendário de provas de concursos 2027: Câmaras, Guardas e Tribunais](https://araujo19con.github.io/questaodiaria/calendario-de-provas-concursos-2027/): Datas das provas de 22 concursos de dezembro de 2026 a abril de 2027 (Câmaras Municipais, Guardas, Tribunais, PM): banca, cidade e questões grátis de legislação.
+- [Calendário de provas de concursos 2027: Câmaras, Guardas e Tribunais](https://araujo19con.github.io/questaodiaria/calendario-de-provas-concursos-2027/): Datas das provas de 21 concursos de dezembro de 2026 a abril de 2027 (Câmaras Municipais, Guardas, Tribunais, PM): banca, cidade e questões grátis de legislação.
 - [Questões no estilo Consulplan grátis: legislação específica comentada](https://araujo19con.github.io/questaodiaria/questoes-banca-consulplan/): 15 questões grátis comentadas no estilo Consulplan para 2 concursos com prova prevista, com gabarito, trecho da lei e amostra em PDF.
 - [Questões no estilo FCC grátis: legislação específica comentada](https://araujo19con.github.io/questaodiaria/questoes-banca-fcc/): 20 questões grátis comentadas no estilo FCC para 2 concursos com prova prevista, com gabarito, trecho da lei e amostra em PDF.
 - [Questões no estilo FGV grátis: legislação específica comentada](https://araujo19con.github.io/questaodiaria/questoes-banca-fgv/): 20 questões grátis comentadas no estilo FGV para 2 concursos com prova prevista, com gabarito, trecho da lei e amostra em PDF.

@@ -6,6 +6,60 @@
  "feed_url": "https://araujo19con.github.io/questaodiaria/feed.json",
  "items": [
   {
+   "id": "https://araujo19con.github.io/questaodiaria/prova-teorica-cnh/multa-moto-sem-capacete-art-244-ctb/",
+   "url": "https://araujo19con.github.io/questaodiaria/prova-teorica-cnh/multa-moto-sem-capacete-art-244-ctb/",
+   "title": "Multa por moto sem capacete: art. 244 do CTB",
+   "summary": "Art. 244 do Código de Trânsito: sem capacete, passageiro sem capacete e criança menor de 10 anos na moto são infrações gravíssimas.",
+   "date_published": "2026-12-14T12:00:00Z",
+   "date_modified": "2026-12-14T12:00:00Z",
+   "image": "https://araujo19con.github.io/questaodiaria/img/pins-auto/prova-teorica-cnh-multa-moto-sem-capacete-art-244-ctb.jpg"
+  },
+  {
+   "id": "https://araujo19con.github.io/questaodiaria/prova-teorica-cnh/multa-dirigir-sem-cnh-art-162-ctb/",
+   "url": "https://araujo19con.github.io/questaodiaria/prova-teorica-cnh/multa-dirigir-sem-cnh-art-162-ctb/",
+   "title": "Multa por dirigir sem CNH: art. 162 do CTB",
+   "summary": "Art. 162 do Código de Trânsito: sem habilitação, com CNH cassada ou suspensa, categoria diferente ou vencida há mais de 30 dias.",
+   "date_published": "2026-12-14T12:00:00Z",
+   "date_modified": "2026-12-14T12:00:00Z",
+   "image": "https://araujo19con.github.io/questaodiaria/img/pins-auto/prova-teorica-cnh-multa-dirigir-sem-cnh-art-162-ctb.jpg"
+  },
+  {
+   "id": "https://araujo19con.github.io/questaodiaria/prova-teorica-cnh/multa-dirigir-bebado-art-165-ctb/",
+   "url": "https://araujo19con.github.io/questaodiaria/prova-teorica-cnh/multa-dirigir-bebado-art-165-ctb/",
+   "title": "Multa por dirigir sob efeito de álcool: art. 165 CTB",
+   "summary": "Art. 165 e art. 165-A do Código de Trânsito: infração gravíssima, multa de dez vezes, suspensão por 12 meses e o caso de quem recusa o teste.",
+   "date_published": "2026-12-14T12:00:00Z",
+   "date_modified": "2026-12-14T12:00:00Z",
+   "image": "https://araujo19con.github.io/questaodiaria/img/pins-auto/prova-teorica-cnh-multa-dirigir-bebado-art-165-ctb.jpg"
+  },
+  {
+   "id": "https://araujo19con.github.io/questaodiaria/prova-teorica-cnh/multa-crianca-sem-cadeirinha-art-168-ctb/",
+   "url": "https://araujo19con.github.io/questaodiaria/prova-teorica-cnh/multa-crianca-sem-cadeirinha-art-168-ctb/",
+   "title": "Multa por criança sem cadeirinha: art. 168 do CTB",
+   "summary": "Art. 168 do Código de Trânsito: transportar criança sem observar as normas de segurança é infração gravíssima, com retenção do veículo.",
+   "date_published": "2026-12-14T12:00:00Z",
+   "date_modified": "2026-12-14T12:00:00Z",
+   "image": "https://araujo19con.github.io/questaodiaria/img/pins-auto/prova-teorica-cnh-multa-crianca-sem-cadeirinha-art-168-ctb.jpg"
+  },
+  {
+   "id": "https://araujo19con.github.io/questaodiaria/prova-teorica-cnh/multa-celular-ao-dirigir-art-252-ctb/",
+   "url": "https://araujo19con.github.io/questaodiaria/prova-teorica-cnh/multa-celular-ao-dirigir-art-252-ctb/",
+   "title": "Multa por celular ao dirigir: art. 252 do CTB",
+   "summary": "Art. 252 do Código de Trânsito: fones de ouvido conectados ao celular são infração média; segurar ou manusear o celular é gravíssima.",
+   "date_published": "2026-12-14T12:00:00Z",
+   "date_modified": "2026-12-14T12:00:00Z",
+   "image": "https://araujo19con.github.io/questaodiaria/img/pins-auto/prova-teorica-cnh-multa-celular-ao-dirigir-art-252-ctb.jpg"
+  },
+  {
+   "id": "https://araujo19con.github.io/questaodiaria/prova-teorica-cnh/multa-avancar-sinal-vermelho-art-208-ctb/",
+   "url": "https://araujo19con.github.io/questaodiaria/prova-teorica-cnh/multa-avancar-sinal-vermelho-art-208-ctb/",
+   "title": "Multa por avançar sinal vermelho: art. 208 do CTB",
+   "summary": "Art. 208 do Código de Trânsito: avançar o sinal vermelho ou a parada obrigatória é infração gravíssima, multa de R$ 293,47 e sete pontos.",
+   "date_published": "2026-12-14T12:00:00Z",
+   "date_modified": "2026-12-14T12:00:00Z",
+   "image": "https://araujo19con.github.io/questaodiaria/img/pins-auto/prova-teorica-cnh-multa-avancar-sinal-vermelho-art-208-ctb.jpg"
+  },
+  {
    "id": "https://araujo19con.github.io/questaodiaria/camara-cuiaba/local-e-horario-da-prova/",
    "url": "https://araujo19con.github.io/questaodiaria/camara-cuiaba/local-e-horario-da-prova/",
    "title": "Prova da Câmara de Cuiabá 20/12: horário e o que levar",
@@ -490,60 +544,6 @@
    "date_published": "2026-12-10T12:00:00Z",
    "date_modified": "2026-12-14T12:00:00Z",
    "image": "https://araujo19con.github.io/questaodiaria/img/pins-auto/gcm-maraba-estrutura-da-prova.jpg"
-  },
-  {
-   "id": "https://araujo19con.github.io/questaodiaria/alepa/local-e-horario-da-prova/",
-   "url": "https://araujo19con.github.io/questaodiaria/alepa/local-e-horario-da-prova/",
-   "title": "Prova da ALEPA 13/12: horário, local e o que levar",
-   "summary": "Horário de fechamento dos portões, documentos aceitos e material permitido na prova objetiva da ALEPA (Cetap), conforme o edital de homologação.",
-   "date_published": "2026-12-10T12:00:00Z",
-   "date_modified": "2026-12-14T12:00:00Z",
-   "image": "https://araujo19con.github.io/questaodiaria/img/pins-auto/alepa-local-e-horario-da-prova.jpg"
-  },
-  {
-   "id": "https://araujo19con.github.io/questaodiaria/us/new-york-remote-online-notary/",
-   "url": "https://araujo19con.github.io/questaodiaria/us/new-york-remote-online-notary/",
-   "title": "New York Remote Online Notary: Requirements",
-   "summary": "Rules for electronic notarization in New York: register first ($60), be physically in the state, record the session and keep it for ten years.",
-   "date_published": "2026-12-10T12:00:00Z",
-   "date_modified": "2026-12-11T12:00:00Z",
-   "image": "https://araujo19con.github.io/questaodiaria/img/capa-new-york-notary-exam.png"
-  },
-  {
-   "id": "https://araujo19con.github.io/questaodiaria/us/new-york-notary-id-requirements/",
-   "url": "https://araujo19con.github.io/questaodiaria/us/new-york-notary-id-requirements/",
-   "title": "New York Notary ID Requirements for Signers",
-   "summary": "Five ways a New York notary may identify a signer in person under 19 NYCRR 182.5, and what changes for remote signers.",
-   "date_published": "2026-12-10T12:00:00Z",
-   "date_modified": "2026-12-11T12:00:00Z",
-   "image": "https://araujo19con.github.io/questaodiaria/img/capa-new-york-notary-exam.png"
-  },
-  {
-   "id": "https://araujo19con.github.io/questaodiaria/us/new-york-notary-fees/",
-   "url": "https://araujo19con.github.io/questaodiaria/us/new-york-notary-fees/",
-   "title": "How Much Can a Notary Charge in New York?",
-   "summary": "Maximum notary fees in New York: $2 per oath or acknowledgment and $2 per additional person, $25 per electronic notarial act.",
-   "date_published": "2026-12-10T12:00:00Z",
-   "date_modified": "2026-12-11T12:00:00Z",
-   "image": "https://araujo19con.github.io/questaodiaria/img/capa-new-york-notary-exam.png"
-  },
-  {
-   "id": "https://araujo19con.github.io/questaodiaria/us/new-york-notary-exam-what-to-bring/",
-   "url": "https://araujo19con.github.io/questaodiaria/us/new-york-notary-exam-what-to-bring/",
-   "title": "NY Notary Exam: What to Bring and Exam Rules",
-   "summary": "What to bring to the New York notary public exam: current photo ID with signature, the $15 fee (no cash) and two #2 pencils. Exam center rules.",
-   "date_published": "2026-12-10T12:00:00Z",
-   "date_modified": "2026-12-11T12:00:00Z",
-   "image": "https://araujo19con.github.io/questaodiaria/img/capa-new-york-notary-exam.png"
-  },
-  {
-   "id": "https://araujo19con.github.io/questaodiaria/us/new-york-notary-exam-practice-test/",
-   "url": "https://araujo19con.github.io/questaodiaria/us/new-york-notary-exam-practice-test/",
-   "title": "Free NY Notary Practice Test with Answers",
-   "summary": "Eight free practice questions for the New York notary public exam, with answers and the exact words of the law behind each one.",
-   "date_published": "2026-12-10T12:00:00Z",
-   "date_modified": "2026-12-11T12:00:00Z",
-   "image": "https://araujo19con.github.io/questaodiaria/img/capa-new-york-notary-exam.png"
   }
  ]
 }

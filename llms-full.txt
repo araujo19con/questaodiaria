@@ -6366,10 +6366,10 @@ R: Veja as regras da avaliação na página sobre consulta e nota mínima, com a
 
 ## Prova teórica da CNH 2026: quantas questões, quantos acertos e como passar
 URL: https://araujo19con.github.io/questaodiaria/prova-teorica-cnh/
-Atualizado em: 2026-12-11
+Atualizado em: 2026-12-14
 Prova teórica da CNH 2026: 30 questões, 20 acertos, uma hora e tentativas sem limite pela Resolução Contran 1.020/2025. Questões grátis do CTB comentadas.
 
-Seções: Quantas questões e quantos acertos tem a prova teórica da CNH? | A prova teórica da CNH pode ser feita de casa? | Quantas vezes posso refazer a prova teórica? | Como estudar para a prova teórica em poucos dias? | 10 regras do CTB para memorizar | Teste-se com questões do CTB | Leia também | Amostra grátis e material completo | Perguntas frequentes | Artigos do CTB que caem na prova | Perguntas frequentes sobre este tema
+Seções: Quantas questões e quantos acertos tem a prova teórica da CNH? | A prova teórica da CNH pode ser feita de casa? | Quantas vezes posso refazer a prova teórica? | Como estudar para a prova teórica em poucos dias? | 10 regras do CTB para memorizar | Teste-se com questões do CTB | Leia também | Amostra grátis e material completo | Perguntas frequentes | Artigos do CTB que caem na prova | Multas e infrações do CTB que caem na prova | Perguntas frequentes sobre este tema
 P: Quantas questões tem a prova teórica da CNH?
 R: A Resolução Contran 1.020/2025 prevê 30 questões objetivas, com quatro alternativas e uma correta (arts. 31 e 33, § 1º).
 P: Quantos acertos são necessários para passar?
@@ -6454,6 +6454,63 @@ R: Leve vale 1, média 2, grave 4 e gravíssima 6 pontos (art. 45, § 1º).
 P: Posso refazer o exame prático no mesmo dia?
 R: Sim, se houver disponibilidade operacional (art. 47, § 3º). A segunda tentativa pode ser agendada sem taxa adicional (art. 47, § 2º).
 
+## Qual é a multa por avançar o sinal vermelho, segundo o art. 208 do CTB?
+URL: https://araujo19con.github.io/questaodiaria/prova-teorica-cnh/multa-avancar-sinal-vermelho-art-208-ctb/
+Atualizado em: 2026-12-14
+Art. 208 do Código de Trânsito: avançar o sinal vermelho ou a parada obrigatória é infração gravíssima, multa de R$ 293,47 e sete pontos.
+
+Seções: O que diz o art. 208 | Perguntas frequentes | Treine para a prova teórica | Leia também
+P: Quantos pontos perde quem avança o sinal vermelho?
+R: Sete pontos, porque a infração do art. 208 é gravíssima (art. 259, I).
+P: Parar na faixa de pedestres também é parada obrigatória?
+R: O art. 208 cita "o de parada obrigatória" como o sinal que obriga a parar; a infração é a mesma, gravíssima.
+
+## Qual é a multa por usar o celular ao dirigir, segundo o art. 252 do CTB?
+URL: https://araujo19con.github.io/questaodiaria/prova-teorica-cnh/multa-celular-ao-dirigir-art-252-ctb/
+Atualizado em: 2026-12-14
+Art. 252 do Código de Trânsito: fones de ouvido conectados ao celular são infração média; segurar ou manusear o celular é gravíssima.
+
+Seções: O que diz o art. 252 | Perguntas frequentes | Treine para a prova teórica | Leia também
+P: Usar o celular no suporte também é multa?
+R: O parágrafo único do art. 252 fala em segurar ou manusear o aparelho. O texto não trata do uso em suporte; o que ele pune com a infração média são os fones nos ouvidos (inciso VI).
+P: Quantos pontos vale segurar o celular?
+R: Sete, porque a infração é gravíssima (art. 259, I).
+
+## Qual é a multa por transportar criança sem cadeirinha, segundo o art. 168 do CTB?
+URL: https://araujo19con.github.io/questaodiaria/prova-teorica-cnh/multa-crianca-sem-cadeirinha-art-168-ctb/
+Atualizado em: 2026-12-14
+Art. 168 do Código de Trânsito: transportar criança sem observar as normas de segurança é infração gravíssima, com retenção do veículo.
+
+Seções: O que diz o art. 168 | Perguntas frequentes | Treine para a prova teórica | Leia também
+P: O art. 168 diz qual cadeirinha usar em cada idade?
+R: Não. O artigo pune a falta de observância das normas de segurança especiais; o dispositivo para cada idade e peso fica na regulamentação do Contran.
+P: O veículo fica retido?
+R: Sim. A medida administrativa prevista é a retenção do veículo até que a irregularidade seja sanada.
+
+## Qual é a multa por dirigir sob efeito de álcool, segundo o art. 165 do CTB?
+URL: https://araujo19con.github.io/questaodiaria/prova-teorica-cnh/multa-dirigir-bebado-art-165-ctb/
+Atualizado em: 2026-12-14
+Art. 165 e art. 165-A do Código de Trânsito: infração gravíssima, multa de dez vezes, suspensão por 12 meses e o caso de quem recusa o teste.
+
+Seções: O que dizem os arts. 165 e 165-A | Perguntas frequentes | Treine para a prova teórica | Leia também
+P: Quantos pontos tem a infração do art. 165?
+R: A infração é gravíssima, e o art. 259, I, atribui sete pontos às gravíssimas.
+P: A multa dobra se a pessoa for pega de novo?
+R: Sim. O parágrafo único do art. 165 manda aplicar a multa em dobro em caso de reincidência no período de até 12 meses.
+P: Recusar o bafômetro dá a mesma penalidade?
+R: O art. 165-A prevê infração gravíssima, multa de dez vezes e suspensão do direito de dirigir por 12 meses, a mesma do art. 165.
+
+## Qual é a multa por dirigir sem CNH, segundo o art. 162 do CTB?
+URL: https://araujo19con.github.io/questaodiaria/prova-teorica-cnh/multa-dirigir-sem-cnh-art-162-ctb/
+Atualizado em: 2026-12-14
+Art. 162 do Código de Trânsito: sem habilitação, com CNH cassada ou suspensa, categoria diferente ou vencida há mais de 30 dias.
+
+Seções: As hipóteses do art. 162 | Perguntas frequentes | Treine para a prova teórica | Leia também
+P: Dirigir com a CNH vencida há menos de 30 dias é infração do art. 162?
+R: O inciso V do art. 162 exige a CNH vencida há mais de 30 dias. O texto do artigo não trata do prazo menor.
+P: Dirigir carro com CNH de moto é infração?
+R: Sim. O inciso III pune dirigir com habilitação de categoria diferente da do veículo: gravíssima, multa de duas vezes.
+
 ## Qual é a multa por excesso de velocidade no art. 218 do CTB?
 URL: https://araujo19con.github.io/questaodiaria/prova-teorica-cnh/multa-excesso-de-velocidade-art-218-ctb/
 Atualizado em: 2026-12-11
@@ -6464,6 +6521,17 @@ P: Passar mais de 50% do limite suspende a CNH?
 R: O art. 218, III, prevê multa três vezes maior e suspensão do direito de dirigir. A aplicação depende de processo administrativo do órgão de trânsito.
 P: Quantos pontos vale passar até 20% do limite?
 R: É infração média, que soma 4 pontos (arts. 218, I, e 259, III).
+
+## Qual é a multa por andar de moto sem capacete, segundo o art. 244 do CTB?
+URL: https://araujo19con.github.io/questaodiaria/prova-teorica-cnh/multa-moto-sem-capacete-art-244-ctb/
+Atualizado em: 2026-12-14
+Art. 244 do Código de Trânsito: sem capacete, passageiro sem capacete e criança menor de 10 anos na moto são infrações gravíssimas.
+
+Seções: O que diz o art. 244 | Perguntas frequentes | Treine para a prova teórica | Leia também
+P: O art. 244 prevê suspensão para quem anda sem capacete?
+R: Sim. Os incisos I, II, III e V são infração gravíssima com multa e suspensão do direito de dirigir.
+P: Viseira levantada ou sem óculos é a mesma infração?
+R: Não. O inciso X, de capacete sem viseira ou óculos de proteção, é infração média.
 
 ## Qual é a multa por estar sem cinto de segurança no art. 167 do CTB?
 URL: https://araujo19con.github.io/questaodiaria/prova-teorica-cnh/multa-sem-cinto-de-seguranca-art-167-ctb/
@@ -6532,10 +6600,10 @@ R: Não. A Licença de Aprendizagem permite as aulas práticas antes do exame de
 
 ## Pontos na CNH: quanto vale cada infração e quando a carteira é suspensa
 URL: https://araujo19con.github.io/questaodiaria/prova-teorica-cnh/pontos-na-cnh/
-Atualizado em: 2026-12-11
+Atualizado em: 2026-12-14
 Gravíssima 7, grave 5, média 4, leve 3 pontos. Suspensão com 20, 30 ou 40 pontos em 12 meses. Regras do CTB que caem na prova teórica da CNH.
 
-Seções: Pontos por infração (CTB, art. 259) | Quando o direito de dirigir é suspenso (CTB, art. 261, I) | E quem está na Permissão para Dirigir? | Não confunda com a nota do exame prático | Leia também | Amostra grátis e material completo | Perguntas frequentes | Artigos do CTB que caem na prova
+Seções: Pontos por infração (CTB, art. 259) | Quando o direito de dirigir é suspenso (CTB, art. 261, I) | E quem está na Permissão para Dirigir? | Não confunda com a nota do exame prático | Leia também | Amostra grátis e material completo | Perguntas frequentes | Artigos do CTB que caem na prova | Multas e infrações do CTB que caem na prova
 P: Quantos pontos vale uma infração gravíssima?
 R: Sete pontos (CTB, art. 259, I).
 P: Com quantos pontos a CNH é suspensa?
@@ -6642,10 +6710,10 @@ R: O Detran-RS informa que o reteste pode ser feito no dia seguinte. O primeiro 
 
 ## Tem simulado grátis da prova teórica da CNH com gabarito comentado?
 URL: https://araujo19con.github.io/questaodiaria/prova-teorica-cnh/simulado-detran/
-Atualizado em: 2026-12-11
+Atualizado em: 2026-12-14
 Simulado da prova teórica da CNH com gabarito comentado: 10 questões de CTB, sinalização e direção defensiva. A prova real tem 30 questões e exige 20 acertos.
 
-Seções: Como usar este simulado | Simulado: 10 questões com gabarito comentado | Quantos acertos você fez? | Amostra grátis e material completo | Leia também | Perguntas frequentes | Artigos do CTB que caem na prova
+Seções: Como usar este simulado | Simulado: 10 questões com gabarito comentado | Quantos acertos você fez? | Amostra grátis e material completo | Leia também | Perguntas frequentes | Artigos do CTB que caem na prova | Multas e infrações do CTB que caem na prova
 P: Quantas questões tem a prova teórica da CNH?
 R: A Resolução Contran 1.020/2025 prevê 30 questões objetivas, com quatro alternativas e uma correta (arts. 31 e 33, § 1º).
 P: Quantos acertos são necessários para passar?

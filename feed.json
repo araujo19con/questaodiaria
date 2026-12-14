@@ -6,6 +6,69 @@
  "feed_url": "https://araujo19con.github.io/questaodiaria/feed.json",
  "items": [
   {
+   "id": "https://araujo19con.github.io/questaodiaria/camara-cuiaba/local-e-horario-da-prova/",
+   "url": "https://araujo19con.github.io/questaodiaria/camara-cuiaba/local-e-horario-da-prova/",
+   "title": "Prova da Câmara de Cuiabá 20/12: horário e o que levar",
+   "summary": "Turno por cargo, chegada com 1 hora de antecedência, documentos aceitos e o que é proibido na prova da Câmara de Cuiabá (Selecon), conforme o edital.",
+   "date_published": "2026-12-14T12:00:00Z",
+   "date_modified": "2026-12-14T12:00:00Z",
+   "image": "https://araujo19con.github.io/questaodiaria/img/pins-auto/camara-cuiaba-local-e-horario-da-prova.jpg"
+  },
+  {
+   "id": "https://araujo19con.github.io/questaodiaria/camara-cuiaba/cartao-de-confirmacao/",
+   "url": "https://araujo19con.github.io/questaodiaria/camara-cuiaba/cartao-de-confirmacao/",
+   "title": "Cartão de confirmação Câmara de Cuiabá: quando sai",
+   "summary": "Data de divulgação do cartão de confirmação (CCI) e do local de prova do concurso da Câmara de Cuiabá (Selecon), alterada pela Retificação nº 03/2026.",
+   "date_published": "2026-12-14T12:00:00Z",
+   "date_modified": "2026-12-14T12:00:00Z",
+   "image": "https://araujo19con.github.io/questaodiaria/img/pins-auto/camara-cuiaba-cartao-de-confirmacao.jpg"
+  },
+  {
+   "id": "https://araujo19con.github.io/questaodiaria/camara-cristalina/inscricao-e-taxa/",
+   "url": "https://araujo19con.github.io/questaodiaria/camara-cristalina/inscricao-e-taxa/",
+   "title": "Inscrição Câmara de Cristalina: taxa, prazos e vagas",
+   "summary": "Taxas de R$ 80, R$ 100 e R$ 120, prazos de inscrição e vagas por cargo do concurso da Câmara de Cristalina/GO, Consulplan, Edital 1/2026.",
+   "date_published": "2026-12-11T12:00:00Z",
+   "date_modified": "2026-12-14T12:00:00Z",
+   "image": "https://araujo19con.github.io/questaodiaria/img/pins-auto/camara-cristalina-inscricao-e-taxa.jpg"
+  },
+  {
+   "id": "https://araujo19con.github.io/questaodiaria/camara-cristalina/gabarito-e-recurso/",
+   "url": "https://araujo19con.github.io/questaodiaria/camara-cristalina/gabarito-e-recurso/",
+   "title": "Gabarito da Câmara de Cristalina: data e prazo do recurso",
+   "summary": "Quando sai o gabarito preliminar da Câmara de Cristalina/GO (Consulplan, prova 20/12/2026), prazo de 2 dias úteis e como fazer o recurso.",
+   "date_published": "2026-12-11T12:00:00Z",
+   "date_modified": "2026-12-14T12:00:00Z",
+   "image": "https://araujo19con.github.io/questaodiaria/img/pins-auto/camara-cristalina-gabarito-e-recurso.jpg"
+  },
+  {
+   "id": "https://araujo19con.github.io/questaodiaria/camara-cristalina/estrutura-da-prova/",
+   "url": "https://araujo19con.github.io/questaodiaria/camara-cristalina/estrutura-da-prova/",
+   "title": "Prova da Câmara de Cristalina: 40 ou 50 questões",
+   "summary": "Estrutura da prova da Câmara de Cristalina/GO (Consulplan): 40 e 50 questões, 10 de Legislação Específica, nota mínima de 50% e discursiva.",
+   "date_published": "2026-12-11T12:00:00Z",
+   "date_modified": "2026-12-14T12:00:00Z",
+   "image": "https://araujo19con.github.io/questaodiaria/img/pins-auto/camara-cristalina-estrutura-da-prova.jpg"
+  },
+  {
+   "id": "https://araujo19con.github.io/questaodiaria/camara-cristalina/conteudo-programatico/",
+   "url": "https://araujo19con.github.io/questaodiaria/camara-cristalina/conteudo-programatico/",
+   "title": "Conteúdo programático da Câmara de Cristalina por cargo",
+   "summary": "Conteúdo programático da Câmara de Cristalina/GO (Consulplan): Legislação Específica, normas por cargo e o que muda no nível fundamental.",
+   "date_published": "2026-12-11T12:00:00Z",
+   "date_modified": "2026-12-14T12:00:00Z",
+   "image": "https://araujo19con.github.io/questaodiaria/img/pins-auto/camara-cristalina-conteudo-programatico.jpg"
+  },
+  {
+   "id": "https://araujo19con.github.io/questaodiaria/camara-cristalina/cartao-de-confirmacao-e-local-da-prova/",
+   "url": "https://araujo19con.github.io/questaodiaria/camara-cristalina/cartao-de-confirmacao-e-local-da-prova/",
+   "title": "Câmara de Cristalina: cartão de confirmação e local de prova",
+   "summary": "Quando saem o cartão de confirmação e os locais da prova da Câmara de Cristalina/GO (Consulplan, 20/12/2026), portões e documentos aceitos.",
+   "date_published": "2026-12-11T12:00:00Z",
+   "date_modified": "2026-12-14T12:00:00Z",
+   "image": "https://araujo19con.github.io/questaodiaria/img/pins-auto/camara-cristalina-cartao-de-confirmacao-e-local-da-prova.jpg"
+  },
+  {
    "id": "https://araujo19con.github.io/questaodiaria/us/new-york-notary-stamp-requirements/",
    "url": "https://araujo19con.github.io/questaodiaria/us/new-york-notary-stamp-requirements/",
    "title": "Does a NY Notary Need a Stamp or Seal?",
@@ -330,49 +393,103 @@
    "image": "https://araujo19con.github.io/questaodiaria/img/pins-auto/camara-osasco-simulados-finais.jpg"
   },
   {
-   "id": "https://araujo19con.github.io/questaodiaria/camara-cristalina/inscricao-e-taxa/",
-   "url": "https://araujo19con.github.io/questaodiaria/camara-cristalina/inscricao-e-taxa/",
-   "title": "Inscrição Câmara de Cristalina: taxa, prazos e vagas",
-   "summary": "Taxas de R$ 80, R$ 100 e R$ 120, prazos de inscrição e vagas por cargo do concurso da Câmara de Cristalina/GO, Consulplan, Edital 1/2026.",
-   "date_published": "2026-12-11T12:00:00Z",
-   "date_modified": "2026-12-11T12:00:00Z",
-   "image": "https://araujo19con.github.io/questaodiaria/img/pins-auto/camara-cristalina-inscricao-e-taxa.jpg"
+   "id": "https://araujo19con.github.io/questaodiaria/gcm-sao-goncalo/local-e-horario-da-prova/",
+   "url": "https://araujo19con.github.io/questaodiaria/gcm-sao-goncalo/local-e-horario-da-prova/",
+   "title": "Local e horário da prova da GCM São Gonçalo (24/01/2027)",
+   "summary": "Data, turno, cidades possíveis e quando sai o local da prova da Guarda Municipal de São Gonçalo/RJ (Selecon), marcada para 24/01/2027.",
+   "date_published": "2026-12-10T12:00:00Z",
+   "date_modified": "2026-12-14T12:00:00Z",
+   "image": "https://araujo19con.github.io/questaodiaria/img/logo.png"
   },
   {
-   "id": "https://araujo19con.github.io/questaodiaria/camara-cristalina/gabarito-e-recurso/",
-   "url": "https://araujo19con.github.io/questaodiaria/camara-cristalina/gabarito-e-recurso/",
-   "title": "Gabarito da Câmara de Cristalina: data e prazo do recurso",
-   "summary": "Quando sai o gabarito preliminar da Câmara de Cristalina/GO (Consulplan, prova 20/12/2026), prazo de 2 dias úteis e como fazer o recurso.",
-   "date_published": "2026-12-11T12:00:00Z",
-   "date_modified": "2026-12-11T12:00:00Z",
-   "image": "https://araujo19con.github.io/questaodiaria/img/pins-auto/camara-cristalina-gabarito-e-recurso.jpg"
+   "id": "https://araujo19con.github.io/questaodiaria/gcm-sao-goncalo/inscricao-e-taxa/",
+   "url": "https://araujo19con.github.io/questaodiaria/gcm-sao-goncalo/inscricao-e-taxa/",
+   "title": "Inscrição GCM São Gonçalo: taxa de R$ 95,18 e prazos",
+   "summary": "Taxa de R$ 95,18, inscrições prorrogadas até 15/12/2026 e etapas do concurso da Guarda Municipal de São Gonçalo/RJ, banca Selecon.",
+   "date_published": "2026-12-10T12:00:00Z",
+   "date_modified": "2026-12-14T12:00:00Z",
+   "image": "https://araujo19con.github.io/questaodiaria/img/logo.png"
   },
   {
-   "id": "https://araujo19con.github.io/questaodiaria/camara-cristalina/estrutura-da-prova/",
-   "url": "https://araujo19con.github.io/questaodiaria/camara-cristalina/estrutura-da-prova/",
-   "title": "Prova da Câmara de Cristalina: 40 ou 50 questões",
-   "summary": "Estrutura da prova da Câmara de Cristalina/GO (Consulplan): 40 e 50 questões, 10 de Legislação Específica, nota mínima de 50% e discursiva.",
-   "date_published": "2026-12-11T12:00:00Z",
-   "date_modified": "2026-12-11T12:00:00Z",
-   "image": "https://araujo19con.github.io/questaodiaria/img/pins-auto/camara-cristalina-estrutura-da-prova.jpg"
+   "id": "https://araujo19con.github.io/questaodiaria/gcm-sao-goncalo/gabarito-e-recurso/",
+   "url": "https://araujo19con.github.io/questaodiaria/gcm-sao-goncalo/gabarito-e-recurso/",
+   "title": "Gabarito e recurso da GCM São Gonçalo: datas previstas",
+   "summary": "Gabarito preliminar em 25/01/2027, recursos em 26 e 27/01 e resultado em 19/02/2027 do concurso da GCM de São Gonçalo (Selecon).",
+   "date_published": "2026-12-10T12:00:00Z",
+   "date_modified": "2026-12-14T12:00:00Z",
+   "image": "https://araujo19con.github.io/questaodiaria/img/pins-auto/gcm-sao-goncalo-gabarito-e-recurso.jpg"
   },
   {
-   "id": "https://araujo19con.github.io/questaodiaria/camara-cristalina/conteudo-programatico/",
-   "url": "https://araujo19con.github.io/questaodiaria/camara-cristalina/conteudo-programatico/",
-   "title": "Conteúdo programático da Câmara de Cristalina por cargo",
-   "summary": "Conteúdo programático da Câmara de Cristalina/GO (Consulplan): Legislação Específica, normas por cargo e o que muda no nível fundamental.",
-   "date_published": "2026-12-11T12:00:00Z",
-   "date_modified": "2026-12-11T12:00:00Z",
-   "image": "https://araujo19con.github.io/questaodiaria/img/pins-auto/camara-cristalina-conteudo-programatico.jpg"
+   "id": "https://araujo19con.github.io/questaodiaria/gcm-sao-goncalo/estrutura-da-prova/",
+   "url": "https://araujo19con.github.io/questaodiaria/gcm-sao-goncalo/estrutura-da-prova/",
+   "title": "Prova da GCM São Gonçalo: 80 questões e etapas",
+   "summary": "Estrutura da prova da Guarda Municipal de São Gonçalo (Selecon): 80 questões, disciplinas e etapas do concurso do Nível II.",
+   "date_published": "2026-12-10T12:00:00Z",
+   "date_modified": "2026-12-14T12:00:00Z",
+   "image": "https://araujo19con.github.io/questaodiaria/img/pins-auto/gcm-sao-goncalo-estrutura-da-prova.jpg"
   },
   {
-   "id": "https://araujo19con.github.io/questaodiaria/camara-cristalina/cartao-de-confirmacao-e-local-da-prova/",
-   "url": "https://araujo19con.github.io/questaodiaria/camara-cristalina/cartao-de-confirmacao-e-local-da-prova/",
-   "title": "Câmara de Cristalina: cartão de confirmação e local de prova",
-   "summary": "Quando saem o cartão de confirmação e os locais da prova da Câmara de Cristalina/GO (Consulplan, 20/12/2026), portões e documentos aceitos.",
-   "date_published": "2026-12-11T12:00:00Z",
-   "date_modified": "2026-12-11T12:00:00Z",
-   "image": "https://araujo19con.github.io/questaodiaria/img/pins-auto/camara-cristalina-cartao-de-confirmacao-e-local-da-prova.jpg"
+   "id": "https://araujo19con.github.io/questaodiaria/gcm-salvador/local-e-horario-da-prova/",
+   "url": "https://araujo19con.github.io/questaodiaria/gcm-salvador/local-e-horario-da-prova/",
+   "title": "Local e horário da prova da GCM Salvador (17/01/2027)",
+   "summary": "Data, horário, fechamento dos portões e onde consultar o local da prova da Guarda Civil Municipal de Salvador, banca FGV, segundo o edital.",
+   "date_published": "2026-12-10T12:00:00Z",
+   "date_modified": "2026-12-14T12:00:00Z",
+   "image": "https://araujo19con.github.io/questaodiaria/img/pins-auto/gcm-salvador-local-e-horario-da-prova.jpg"
+  },
+  {
+   "id": "https://araujo19con.github.io/questaodiaria/gcm-salvador/inscricao-e-taxa/",
+   "url": "https://araujo19con.github.io/questaodiaria/gcm-salvador/inscricao-e-taxa/",
+   "title": "Inscrição GCM Salvador: taxa de R$ 98 e prazos",
+   "summary": "Taxa de R$ 98, prazos de inscrição e de pagamento do concurso da Guarda Civil Municipal de Salvador, banca FGV, conforme o Edital nº 02/2026.",
+   "date_published": "2026-12-10T12:00:00Z",
+   "date_modified": "2026-12-14T12:00:00Z",
+   "image": "https://araujo19con.github.io/questaodiaria/img/pins-auto/gcm-salvador-inscricao-e-taxa.jpg"
+  },
+  {
+   "id": "https://araujo19con.github.io/questaodiaria/gcm-salvador/gabarito-e-recurso/",
+   "url": "https://araujo19con.github.io/questaodiaria/gcm-salvador/gabarito-e-recurso/",
+   "title": "Gabarito e recurso da GCM Salvador: prazo de 2 dias úteis",
+   "summary": "Prazo de 2 dias úteis e regras do recurso contra o gabarito da Guarda Civil Municipal de Salvador, banca FGV, conforme o item 15 do edital.",
+   "date_published": "2026-12-10T12:00:00Z",
+   "date_modified": "2026-12-14T12:00:00Z",
+   "image": "https://araujo19con.github.io/questaodiaria/img/pins-auto/gcm-salvador-gabarito-e-recurso.jpg"
+  },
+  {
+   "id": "https://araujo19con.github.io/questaodiaria/gcm-salvador/estrutura-da-prova/",
+   "url": "https://araujo19con.github.io/questaodiaria/gcm-salvador/estrutura-da-prova/",
+   "title": "Prova da GCM Salvador: 70 questões e disciplinas",
+   "summary": "Estrutura da prova objetiva da Guarda Civil Municipal de Salvador (FGV): 70 questões, 28 básicas e 42 específicas, com 10 de Legislação.",
+   "date_published": "2026-12-10T12:00:00Z",
+   "date_modified": "2026-12-14T12:00:00Z",
+   "image": "https://araujo19con.github.io/questaodiaria/img/pins-auto/gcm-salvador-estrutura-da-prova.jpg"
+  },
+  {
+   "id": "https://araujo19con.github.io/questaodiaria/gcm-maraba/local-e-horario-da-prova/",
+   "url": "https://araujo19con.github.io/questaodiaria/gcm-maraba/local-e-horario-da-prova/",
+   "title": "Local e horário da prova da GCM Marabá (24/01/2027)",
+   "summary": "Data, horários de ingresso e início e quando sai o local da prova da Guarda Municipal de Marabá/PA (Fadesp), em 24/01/2027.",
+   "date_published": "2026-12-10T12:00:00Z",
+   "date_modified": "2026-12-14T12:00:00Z",
+   "image": "https://araujo19con.github.io/questaodiaria/img/pins-auto/gcm-maraba-local-e-horario-da-prova.jpg"
+  },
+  {
+   "id": "https://araujo19con.github.io/questaodiaria/gcm-maraba/inscricao-e-taxa/",
+   "url": "https://araujo19con.github.io/questaodiaria/gcm-maraba/inscricao-e-taxa/",
+   "title": "Inscrição GCM Marabá: taxa de R$ 115 e prazos",
+   "summary": "Taxa de R$ 115, período de inscrição até 28/12/2026 e datas do concurso da Guarda Municipal de Marabá/PA, banca Fadesp.",
+   "date_published": "2026-12-10T12:00:00Z",
+   "date_modified": "2026-12-14T12:00:00Z",
+   "image": "https://araujo19con.github.io/questaodiaria/img/pins-auto/gcm-maraba-inscricao-e-taxa.jpg"
+  },
+  {
+   "id": "https://araujo19con.github.io/questaodiaria/gcm-maraba/estrutura-da-prova/",
+   "url": "https://araujo19con.github.io/questaodiaria/gcm-maraba/estrutura-da-prova/",
+   "title": "Prova da GCM Marabá: 40 questões e pesos",
+   "summary": "Estrutura da prova da GCM de Marabá (Fadesp): 40 questões, pesos por disciplina, nota mínima de 60 e 5 questões de Legislação Extravagante.",
+   "date_published": "2026-12-10T12:00:00Z",
+   "date_modified": "2026-12-14T12:00:00Z",
+   "image": "https://araujo19con.github.io/questaodiaria/img/pins-auto/gcm-maraba-estrutura-da-prova.jpg"
   },
   {
    "id": "https://araujo19con.github.io/questaodiaria/alepa/local-e-horario-da-prova/",
@@ -427,123 +544,6 @@
    "date_published": "2026-12-10T12:00:00Z",
    "date_modified": "2026-12-11T12:00:00Z",
    "image": "https://araujo19con.github.io/questaodiaria/img/capa-new-york-notary-exam.png"
-  },
-  {
-   "id": "https://araujo19con.github.io/questaodiaria/us/new-york-notary-exam-locations/",
-   "url": "https://araujo19con.github.io/questaodiaria/us/new-york-notary-exam-locations/",
-   "title": "New York Notary Exam Locations and Test Sites",
-   "summary": "Walk-in test sites for the New York notary public exam, from Albany and Buffalo to Long Island, Westchester and New York City.",
-   "date_published": "2026-12-10T12:00:00Z",
-   "date_modified": "2026-12-11T12:00:00Z",
-   "image": "https://araujo19con.github.io/questaodiaria/img/capa-new-york-notary-exam.png"
-  },
-  {
-   "id": "https://araujo19con.github.io/questaodiaria/us/how-to-become-a-notary-public-in-new-york/",
-   "url": "https://araujo19con.github.io/questaodiaria/us/how-to-become-a-notary-public-in-new-york/",
-   "title": "How to Become a Notary in New York: Steps and Fees",
-   "summary": "New York notary requirements from the Department of State: residence or office, the $15 written exam, the $60 application and the 4-year term.",
-   "date_published": "2026-12-10T12:00:00Z",
-   "date_modified": "2026-12-11T12:00:00Z",
-   "image": "https://araujo19con.github.io/questaodiaria/img/capa-new-york-notary-exam.png"
-  },
-  {
-   "id": "https://araujo19con.github.io/questaodiaria/reciclagem-vigilante/validade-do-documento-do-vigilante/",
-   "url": "https://araujo19con.github.io/questaodiaria/reciclagem-vigilante/validade-do-documento-do-vigilante/",
-   "title": "Validade do documento do vigilante: 2 anos (Decreto 13.012)",
-   "summary": "Validade do documento de identificação profissional do vigilante: dois anos, expedição eletrônica pela Polícia Federal e curso válido como condição.",
-   "date_published": "2026-12-10T12:00:00Z",
-   "date_modified": "2026-12-11T12:00:00Z",
-   "image": "https://araujo19con.github.io/questaodiaria/img/logo.png"
-  },
-  {
-   "id": "https://araujo19con.github.io/questaodiaria/reciclagem-vigilante/lei-14967-2024-estatuto/",
-   "url": "https://araujo19con.github.io/questaodiaria/reciclagem-vigilante/lei-14967-2024-estatuto/",
-   "title": "Lei 14.967/2024: Estatuto da Segurança Privada",
-   "summary": "A Lei 14.967/2024 é o Estatuto da Segurança Privada: nome oficial, o que revogou (Leis 7.102 e 8.863) e como o Decreto 13.012/2026 a regulamenta.",
-   "date_published": "2026-12-10T12:00:00Z",
-   "date_modified": "2026-12-11T12:00:00Z",
-   "image": "https://araujo19con.github.io/questaodiaria/img/logo.png"
-  },
-  {
-   "id": "https://araujo19con.github.io/questaodiaria/reciclagem-vigilante/jornada-12x36/",
-   "url": "https://araujo19con.github.io/questaodiaria/reciclagem-vigilante/jornada-12x36/",
-   "title": "Jornada 12x36 do vigilante: o que diz a Lei 14.967/2024",
-   "summary": "A jornada 12x36 do vigilante na Lei 14.967/2024: exige convenção ou acordo coletivo, prevalece sobre a lei e trata dos intervalos de repouso.",
-   "date_published": "2026-12-10T12:00:00Z",
-   "date_modified": "2026-12-11T12:00:00Z",
-   "image": "https://araujo19con.github.io/questaodiaria/img/logo.png"
-  },
-  {
-   "id": "https://araujo19con.github.io/questaodiaria/prova-teorica-cnh/validade-da-cnh/",
-   "url": "https://araujo19con.github.io/questaodiaria/prova-teorica-cnh/validade-da-cnh/",
-   "title": "Qual a validade da CNH: 10, 5 ou 3 anos por idade",
-   "summary": "Validade da CNH pelo Código de Trânsito: 10 anos até 49 anos, 5 anos de 50 a 69 e 3 anos a partir de 70, com a regra da avaliação psicológica.",
-   "date_published": "2026-12-10T12:00:00Z",
-   "date_modified": "2026-12-11T12:00:00Z",
-   "image": "https://araujo19con.github.io/questaodiaria/img/logo.png"
-  },
-  {
-   "id": "https://araujo19con.github.io/questaodiaria/prova-teorica-cnh/tempo-para-categoria-c-d-e/",
-   "url": "https://araujo19con.github.io/questaodiaria/prova-teorica-cnh/tempo-para-categoria-c-d-e/",
-   "title": "Quanto tempo de CNH para tirar a categoria C, D ou E",
-   "summary": "Requisitos do CTB para mudar para as categorias C, D e E: anos de habilitação, idade mínima de 21 anos, infrações gravíssimas e cursos exigidos.",
-   "date_published": "2026-12-10T12:00:00Z",
-   "date_modified": "2026-12-11T12:00:00Z",
-   "image": "https://araujo19con.github.io/questaodiaria/img/logo.png"
-  },
-  {
-   "id": "https://araujo19con.github.io/questaodiaria/prova-teorica-cnh/resolucao-contran-1020-2025/",
-   "url": "https://araujo19con.github.io/questaodiaria/prova-teorica-cnh/resolucao-contran-1020-2025/",
-   "title": "Resolução Contran 1.020/2025 e a prova teórica da CNH",
-   "summary": "Resolução Contran nº 1.020/2025: nome oficial, o que normatiza e o que ela diz sobre a prova teórica, a Licença de Aprendizagem e o exame de direção.",
-   "date_published": "2026-12-10T12:00:00Z",
-   "date_modified": "2026-12-11T12:00:00Z",
-   "image": "https://araujo19con.github.io/questaodiaria/img/logo.png"
-  },
-  {
-   "id": "https://araujo19con.github.io/questaodiaria/prova-teorica-cnh/requisitos-para-tirar-a-cnh/",
-   "url": "https://araujo19con.github.io/questaodiaria/prova-teorica-cnh/requisitos-para-tirar-a-cnh/",
-   "title": "Requisitos para tirar a primeira CNH: idade e exames",
-   "summary": "Requisitos legais da primeira habilitação: idade, saber ler e escrever, identidade e a lista de exames do Código de Trânsito, com os artigos.",
-   "date_published": "2026-12-10T12:00:00Z",
-   "date_modified": "2026-12-11T12:00:00Z",
-   "image": "https://araujo19con.github.io/questaodiaria/img/logo.png"
-  },
-  {
-   "id": "https://araujo19con.github.io/questaodiaria/prova-teorica-cnh/quantos-erros-pode-ter/",
-   "url": "https://araujo19con.github.io/questaodiaria/prova-teorica-cnh/quantos-erros-pode-ter/",
-   "title": "Quantas questões pode errar na prova teórica da CNH",
-   "summary": "Prova teórica da CNH: 30 questões, mínimo de 20 acertos, até 10 erros, 1 hora de duração mínima e sem limite de tentativas. Com a fonte oficial.",
-   "date_published": "2026-12-10T12:00:00Z",
-   "date_modified": "2026-12-11T12:00:00Z",
-   "image": "https://araujo19con.github.io/questaodiaria/img/logo.png"
-  },
-  {
-   "id": "https://araujo19con.github.io/questaodiaria/prova-teorica-cnh/permissao-para-dirigir/",
-   "url": "https://araujo19con.github.io/questaodiaria/prova-teorica-cnh/permissao-para-dirigir/",
-   "title": "Permissão para Dirigir (PPD): validade de 1 ano e regras",
-   "summary": "Permissão para Dirigir da primeira habilitação: validade de um ano, quando vira CNH e o que acontece com infração grave, gravíssima ou média reincidente.",
-   "date_published": "2026-12-10T12:00:00Z",
-   "date_modified": "2026-12-11T12:00:00Z",
-   "image": "https://araujo19con.github.io/questaodiaria/img/logo.png"
-  },
-  {
-   "id": "https://araujo19con.github.io/questaodiaria/prova-teorica-cnh/depois-da-prova-teorica/",
-   "url": "https://araujo19con.github.io/questaodiaria/prova-teorica-cnh/depois-da-prova-teorica/",
-   "title": "Depois da prova teórica da CNH: Licença de Aprendizagem",
-   "summary": "Passou na teórica da CNH? Veja a Licença de Aprendizagem digital, o mínimo de 2 horas de aulas práticas e quando liberar o exame de direção veicular.",
-   "date_published": "2026-12-10T12:00:00Z",
-   "date_modified": "2026-12-11T12:00:00Z",
-   "image": "https://araujo19con.github.io/questaodiaria/img/logo.png"
-  },
-  {
-   "id": "https://araujo19con.github.io/questaodiaria/prova-teorica-cnh/categorias-da-cnh/",
-   "url": "https://araujo19con.github.io/questaodiaria/prova-teorica-cnh/categorias-da-cnh/",
-   "title": "Categorias da CNH (A a E): o que cada uma permite",
-   "summary": "Categorias A, B, C, D e E da CNH segundo o art. 143 do CTB: peso, lotação e tipo de veículo de cada uma, com reboque e a regra dos elétricos de 2026.",
-   "date_published": "2026-12-10T12:00:00Z",
-   "date_modified": "2026-12-11T12:00:00Z",
-   "image": "https://araujo19con.github.io/questaodiaria/img/pins-auto/prova-teorica-cnh-categorias-da-cnh.jpg"
   }
  ]
 }

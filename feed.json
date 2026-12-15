@@ -6,6 +6,15 @@
  "feed_url": "https://araujo19con.github.io/questaodiaria/feed.json",
  "items": [
   {
+   "id": "https://araujo19con.github.io/questaodiaria/camara-cuiaba/cartao-de-confirmacao/",
+   "url": "https://araujo19con.github.io/questaodiaria/camara-cuiaba/cartao-de-confirmacao/",
+   "title": "Cartão de confirmação Câmara de Cuiabá: quando sai",
+   "summary": "Data de divulgação do cartão de confirmação (CCI) e do local de prova do concurso da Câmara de Cuiabá (Selecon), alterada pela Retificação nº 03/2026.",
+   "date_published": "2026-12-14T12:00:00Z",
+   "date_modified": "2026-12-15T12:00:00Z",
+   "image": "https://araujo19con.github.io/questaodiaria/img/pins-auto/camara-cuiaba-cartao-de-confirmacao.jpg"
+  },
+  {
    "id": "https://araujo19con.github.io/questaodiaria/us/part-107-study-guide/",
    "url": "https://araujo19con.github.io/questaodiaria/us/part-107-study-guide/",
    "title": "Unofficial Part 107 Study Guide: What Is Inside",
@@ -85,15 +94,6 @@
    "date_published": "2026-12-14T12:00:00Z",
    "date_modified": "2026-12-14T12:00:00Z",
    "image": "https://araujo19con.github.io/questaodiaria/img/pins-auto/camara-cuiaba-local-e-horario-da-prova.jpg"
-  },
-  {
-   "id": "https://araujo19con.github.io/questaodiaria/camara-cuiaba/cartao-de-confirmacao/",
-   "url": "https://araujo19con.github.io/questaodiaria/camara-cuiaba/cartao-de-confirmacao/",
-   "title": "Cartão de confirmação Câmara de Cuiabá: quando sai",
-   "summary": "Data de divulgação do cartão de confirmação (CCI) e do local de prova do concurso da Câmara de Cuiabá (Selecon), alterada pela Retificação nº 03/2026.",
-   "date_published": "2026-12-14T12:00:00Z",
-   "date_modified": "2026-12-14T12:00:00Z",
-   "image": "https://araujo19con.github.io/questaodiaria/img/pins-auto/camara-cuiaba-cartao-de-confirmacao.jpg"
   },
   {
    "id": "https://araujo19con.github.io/questaodiaria/camara-cristalina/inscricao-e-taxa/",

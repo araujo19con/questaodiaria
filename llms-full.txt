@@ -1078,12 +1078,12 @@ Seções: 1.14 Afastamentos e ausências (Est., arts. 113 a 125) | 1.15 Tempo de
 
 ## Quando sai o cartão de confirmação (local de prova) do concurso da Câmara de Cuiabá?
 URL: https://araujo19con.github.io/questaodiaria/camara-cuiaba/cartao-de-confirmacao/
-Atualizado em: 2026-12-10
+Atualizado em: 2026-12-15
 Data de divulgação do cartão de confirmação (CCI) e do local de prova do concurso da Câmara de Cuiabá (Selecon), alterada pela Retificação nº 03/2026.
 
 Seções: Quando e onde consultar | O que o cartão traz | Antes de imprimir | Perguntas frequentes | Veja também
 P: Quando sai o cartão de confirmação (local de prova) do concurso da Câmara de Cuiabá?
-R: O Cartão de Confirmação de Inscrição (CCI), com local, sala e horário da prova, será divulgado em 15/12/2026, a partir das 17h, no site do Selecon, conforme a Retificação nº 03/2026. Não é enviado pelo correio.
+R: O Cartão de Confirmação de Inscrição (CCI), com local, sala e horário da prova, sai hoje, 15/12/2026, a partir das 17h, no site do Selecon. Não é enviado pelo correio.
 P: O cartão de confirmação é enviado pelo correio?
 R: Não. O CCI fica disponível no site do Selecon e o candidato não pode alegar desconhecimento do local, do horário ou da data (item 10.3).
 P: O cartão vale como documento de identidade?

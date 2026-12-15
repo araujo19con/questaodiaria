@@ -7493,10 +7493,10 @@ R: Não. É um material independente, sem vínculo com o órgão ou com a banca,
 
 ## Which US licensing exams does Questão Diária cover?
 URL: https://araujo19con.github.io/questaodiaria/us/
-Atualizado em: 2026-12-14
+Atualizado em: 2026-12-15
 Independent study guides in English for US state licensing exams, written from the official law texts. First guide: the New York notary public exam.
 
-Seções: Available guides | New York notary questions answered | More New York notary questions | FAA Part 107 remote pilot exam | Frequently asked questions
+Seções: Available guides | New York notary questions answered | More New York notary questions | FAA Part 107 remote pilot exam | FAA Part 107 rules, answered | Frequently asked questions
 P: Are these guides official?
 R: No. They are independent study materials, not affiliated with or endorsed by any state agency or exam provider. They are not courses and issue no certificate.
 P: What do the guides contain?
@@ -7813,9 +7813,99 @@ R: Yes, if the record relates to a matter before a US public official, court or 
 P: Is a phone call enough?
 R: No. A telephone acknowledgment is illegal; the only lawful remote form is electronic notarization under § 135-c and Part 182.
 
+## When must you report a drone accident to the FAA under Part 107?
+URL: https://araujo19con.github.io/questaodiaria/us/part-107-accident-reporting/
+Atualizado em: 2026-12-14
+Part 107 requires a report within 10 calendar days for serious injury or property damage over $500. 14 CFR 107.9 explained and quoted.
+
+Seções: What § 107.9 requires | The $500 threshold for property | Frequently asked questions | Related questions
+P: Is a report needed for small damage?
+R: Not for property damage when the cost of repair does not exceed $500, or the fair market value does not exceed $500 in a total loss (§ 107.9(b)).
+P: How is the report made?
+R: To the FAA in a manner acceptable to the Administrator (§ 107.9).
+
+## How old do you have to be to get a Part 107 remote pilot certificate?
+URL: https://araujo19con.github.io/questaodiaria/us/part-107-age-requirement/
+Atualizado em: 2026-12-14
+The minimum age for a Part 107 remote pilot certificate is 16, plus English and a knowledge test. The eligibility rules in 14 CFR 107.61.
+
+Seções: Eligibility under § 107.61 | Frequently asked questions | Related questions
+P: Do Part 61 pilots take the same test?
+R: A person who holds a Part 61 pilot certificate other than a student certificate may qualify by completing training instead of the test, with the flight review requirements of § 61.56 (§§ 107.61(d)(2), 107.63).
+P: Does this page give the test fee?
+R: No. The fee is not in 14 CFR Part 107 and was not read from an FAA source for this page.
+
+## Do you have to carry your Part 107 remote pilot certificate when flying?
+URL: https://araujo19con.github.io/questaodiaria/us/part-107-carry-certificate/
+Atualizado em: 2026-12-14
+A remote pilot must keep the Part 107 certificate and identification readily accessible and show them on request. 14 CFR 107.7 quoted.
+
+Seções: What § 107.7 requires | Who may ask | Frequently asked questions | Related questions
+P: Who can ask to see the certificate?
+R: The FAA Administrator, an authorized representative of the NTSB or the TSA, and any Federal, State, or local law enforcement officer (§ 107.7).
+P: Can the FAA inspect the aircraft?
+R: Yes. The remote pilot must, upon request, allow the Administrator to make any test or inspection of the small unmanned aircraft system (§ 107.7(b)).
+
+## Can you fly a drone after drinking under Part 107?
+URL: https://araujo19con.github.io/questaodiaria/us/part-107-drone-alcohol/
+Atualizado em: 2026-12-14
+Part 107 applies 14 CFR 91.17: no drone flight within 8 hours of alcohol or at 0.04 or greater. The rule quoted.
+
+Seções: How Part 107 gets there | What § 91.17(a) prohibits | Frequently asked questions | Related questions
+P: Does the rule cover drugs?
+R: Yes. Section 91.17(a)(3) bars acting while using any drug that affects the person's faculties in any way contrary to safety.
+P: What does 0.04 measure?
+R: Alcohol concentration means grams of alcohol per deciliter of blood or grams of alcohol per 210 liters of breath (§ 91.17).
+
+## Can you fly a drone over people under Part 107?
+URL: https://araujo19con.github.io/questaodiaria/us/part-107-fly-over-people/
+Atualizado em: 2026-12-14
+Part 107 allows flight over people only in set cases: participants, covered structures, or Subpart D categories. 14 CFR 107.39 quoted.
+
+Seções: The general rule | Subpart D categories (summary) | Frequently asked questions | Related questions
+P: What are the Subpart D categories?
+R: Category 1 aircraft weigh 0.55 pounds or less (§ 107.110); Category 2 aircraft are limited to 11 foot-pounds of kinetic energy on impact (§ 107.120); Category 3 to 25 foot-pounds (§ 107.130). Each has further conditions in the rule.
+P: Does this cover flights over moving vehicles?
+R: Section 107.145 has separate conditions for operations over a human being inside a moving vehicle. Read it before flying.
+
+## How high can you fly a drone under Part 107?
+URL: https://araujo19con.github.io/questaodiaria/us/part-107-maximum-altitude/
+Atualizado em: 2026-12-14
+Part 107 limits a small drone to 400 feet above ground level, with a structure exception. The rule, quoted from 14 CFR 107.51(b).
+
+Seções: What the rule says | The structure exception | Frequently asked questions | Related questions
+P: Is the 400-foot limit measured from the takeoff point?
+R: No. The rule text says above ground level, not above the takeoff point.
+P: Can the 400-foot limit be waived?
+R: The rule that lists waivable sections includes § 107.51, so a certificate of waiver may authorize a deviation. It is issued by the FAA, not assumed.
+
+## Can you fly a drone at night under Part 107?
+URL: https://araujo19con.github.io/questaodiaria/us/part-107-night-flying/
+Atualizado em: 2026-12-14
+Night drone flight under Part 107 needs anti-collision lighting visible 3 statute miles and recent knowledge training. 14 CFR 107.29 explained.
+
+Seções: Requirements to operate at night | Civil twilight | Frequently asked questions | Related questions
+P: What counts as civil twilight?
+R: Outside Alaska, from 30 minutes before official sunrise to official sunrise, and from official sunset to 30 minutes after official sunset (§ 107.29(c)).
+P: Is lighting needed during civil twilight?
+R: Yes. Section 107.29(b) allows operation during civil twilight only if the aircraft has lighted anti-collision lighting.
+P: Can the pilot turn the light off?
+R: The summary of § 107.29(a) in this guide says the pilot may reduce the intensity of the light but not extinguish it. Read the current rule text before flying.
+
+## What is the passing score for the Part 107 test?
+URL: https://araujo19con.github.io/questaodiaria/us/part-107-passing-score/
+Atualizado em: 2026-12-14
+14 CFR 107.67(c) leaves the Part 107 knowledge test passing grade to the FAA. What the rule says and what this guide does not claim.
+
+Seções: What § 107.67(c) says | Frequently asked questions | Related questions
+P: Does this guide promise a passing result?
+R: No. It is independent practice material and does not guarantee you will pass.
+P: Why not give the number here?
+R: The number was not read from an FAA source for this page, and this site does not publish exam figures it has not verified.
+
 ## Can you try Part 107 practice test questions for free?
 URL: https://araujo19con.github.io/questaodiaria/us/part-107-practice-test/
-Atualizado em: 2026-12-14
+Atualizado em: 2026-12-15
 Try six free Part 107 remote pilot practice questions with the rule from 14 CFR Part 107 quoted in each answer. Independent, unofficial.
 
 Seções: Six free sample questions | What the full guide adds | Frequently asked questions | Related questions
@@ -7826,9 +7916,42 @@ R: No. It is independent study material, not affiliated with, endorsed by or con
 P: Is it a course, and does it give a certificate?
 R: No. It is a digital study guide of practice questions. It is not a course, issues no certificate and does not guarantee you will pass.
 
+## How often must a Part 107 remote pilot renew their knowledge?
+URL: https://araujo19con.github.io/questaodiaria/us/part-107-recurrent-training/
+Atualizado em: 2026-12-14
+Part 107 requires knowledge recency within the previous 24 calendar months: a passed test or recurrent training. 14 CFR 107.65 explained.
+
+Seções: What § 107.65 requires | Frequently asked questions | Related questions
+P: Does this page cover fees or how to take the recurrent training?
+R: No. It only reports what § 107.65 says about recency. Details of the FAA course are outside this page.
+P: What does Part 61 pilot recurrency look like?
+R: Section 107.65(c) refers to training covering the areas in § 107.74 for pilots who hold a Part 61 certificate.
+
+## How long must you wait to retake the Part 107 test after failing?
+URL: https://araujo19con.github.io/questaodiaria/us/part-107-retake-wait/
+Atualizado em: 2026-12-14
+After failing the Part 107 knowledge test you may not reapply for 14 calendar days. The rule in 14 CFR 107.71, quoted.
+
+Seções: What the rule says | Frequently asked questions | Related questions
+P: Does the 14 days start on the test day?
+R: The rule says 14 calendar days after failing the test.
+P: Is there a limit on the number of attempts?
+R: The text of § 107.71 read for this page sets the 14-day wait and does not state a number of attempts.
+
+## What are the Part 107 speed, visibility and cloud clearance limits?
+URL: https://araujo19con.github.io/questaodiaria/us/part-107-speed-visibility-limits/
+Atualizado em: 2026-12-14
+Part 107 operating limits for small drones: 87 knots (100 mph), 3 statute miles of visibility, 500 feet below and 2,000 feet from clouds.
+
+Seções: The limits in § 107.51 | Frequently asked questions | Related questions
+P: Are these limits the same for night flights?
+R: Section 107.51 does not make an exception for night. Night operations have extra requirements in § 107.29.
+P: Where are all the operating limitations listed?
+R: In § 107.51, which says the small unmanned aircraft must comply with all of the listed operating limitations.
+
 ## What is inside an unofficial Part 107 remote pilot study guide?
 URL: https://araujo19con.github.io/questaodiaria/us/part-107-study-guide/
-Atualizado em: 2026-12-14
+Atualizado em: 2026-12-15
 What an unofficial Part 107 remote pilot study guide covers: 320 practice questions quoting the rule, 3 practice exams, limits stated plainly.
 
 Seções: What you get | Topics covered | What it does not do | Frequently asked questions | Related questions
@@ -7840,3 +7963,25 @@ P: What does the guide not cover?
 R: It has no questions on lithium battery handling or maintenance procedures, and no questions that depend on charts or figures.
 P: Is the material up to date with the 2021 rule changes?
 R: The 14 CFR Part 107 questions quote the rule text checked on December 11, 2026, including Subpart D on operations over human beings. The FAA Remote Pilot Study Guide used is the August 2016 edition, so nothing about night operations, operations over people or Remote ID was taken from it.
+
+## What is the visual line of sight rule under Part 107?
+URL: https://araujo19con.github.io/questaodiaria/us/part-107-visual-line-of-sight/
+Atualizado em: 2026-12-14
+Part 107 requires you or a visual observer to see the drone unaided. The 14 CFR 107.31 and 107.33 rules quoted and explained.
+
+Seções: The rule | Visual observers | Frequently asked questions | Related questions
+P: Can binoculars be used?
+R: The rule text requires vision unaided by any device other than corrective lenses (§ 107.31(a)).
+P: Can a visual observer help?
+R: Yes. A visual observer may exercise this ability (§ 107.31(b)) and must stay in effective communication with the remote pilot at all times (§ 107.33).
+
+## Can you get a waiver for Part 107 rules?
+URL: https://araujo19con.github.io/questaodiaria/us/part-107-waiver/
+Atualizado em: 2026-12-14
+The FAA may issue a certificate of waiver for some Part 107 rules listed in 14 CFR 107.205. What is waivable and what is not.
+
+Seções: What § 107.200 says | What cannot be waived | Frequently asked questions | Related questions
+P: Which rules can be waived?
+R: The list in § 107.205 includes §§ 107.25, 107.29(a)(2) and (b), 107.31, 107.33, 107.35, 107.37(a), 107.39, 107.41, 107.51 and 107.145.
+P: Can a waiver allow carrying property for pay beyond line of sight?
+R: No. No waiver of § 107.25 or § 107.31 will be issued to allow the carriage of property of another by aircraft for compensation or hire (§ 107.205).

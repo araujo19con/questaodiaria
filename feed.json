@@ -6,6 +6,24 @@
  "feed_url": "https://araujo19con.github.io/questaodiaria/feed.json",
  "items": [
   {
+   "id": "https://araujo19con.github.io/questaodiaria/us/part-107-study-guide/",
+   "url": "https://araujo19con.github.io/questaodiaria/us/part-107-study-guide/",
+   "title": "Unofficial Part 107 Study Guide: What Is Inside",
+   "summary": "What an unofficial Part 107 remote pilot study guide covers: 320 practice questions quoting the rule, 3 practice exams, limits stated plainly.",
+   "date_published": "2026-12-14T12:00:00Z",
+   "date_modified": "2026-12-14T12:00:00Z",
+   "image": "https://araujo19con.github.io/questaodiaria/img/pins-auto/us-part-107-study-guide.jpg"
+  },
+  {
+   "id": "https://araujo19con.github.io/questaodiaria/us/part-107-practice-test/",
+   "url": "https://araujo19con.github.io/questaodiaria/us/part-107-practice-test/",
+   "title": "Part 107 Practice Test: Free Sample Questions",
+   "summary": "Try six free Part 107 remote pilot practice questions with the rule from 14 CFR Part 107 quoted in each answer. Independent, unofficial.",
+   "date_published": "2026-12-14T12:00:00Z",
+   "date_modified": "2026-12-14T12:00:00Z",
+   "image": "https://araujo19con.github.io/questaodiaria/img/pins-auto/us-part-107-practice-test.jpg"
+  },
+  {
    "id": "https://araujo19con.github.io/questaodiaria/prova-teorica-cnh/multa-moto-sem-capacete-art-244-ctb/",
    "url": "https://araujo19con.github.io/questaodiaria/prova-teorica-cnh/multa-moto-sem-capacete-art-244-ctb/",
    "title": "Multa por moto sem capacete: art. 244 do CTB",
@@ -447,6 +465,24 @@
    "image": "https://araujo19con.github.io/questaodiaria/img/pins-auto/camara-osasco-simulados-finais.jpg"
   },
   {
+   "id": "https://araujo19con.github.io/questaodiaria/trt8/local-e-horario-da-prova/",
+   "url": "https://araujo19con.github.io/questaodiaria/trt8/local-e-horario-da-prova/",
+   "title": "Prova do TRT-8 17/01: horário por cargo e local",
+   "summary": "Analista de manhã e Técnico à tarde: apresentação, portões, cidades e como consultar o local da prova do TRT-8 (FCC), conforme o Edital nº 04/2026.",
+   "date_published": "2026-12-10T12:00:00Z",
+   "date_modified": "2026-12-14T12:00:00Z",
+   "image": "https://araujo19con.github.io/questaodiaria/img/logo.png"
+  },
+  {
+   "id": "https://araujo19con.github.io/questaodiaria/tce-go/local-e-horario-da-prova/",
+   "url": "https://araujo19con.github.io/questaodiaria/tce-go/local-e-horario-da-prova/",
+   "title": "Prova do TCE-GO 17/01: horário, portões e local",
+   "summary": "Apresentação 8h00, portões 8h30, duração, cidade e como consultar o local da prova do TCE-GO (FCC), conforme o edital de convocação nº 05/2026.",
+   "date_published": "2026-12-10T12:00:00Z",
+   "date_modified": "2026-12-14T12:00:00Z",
+   "image": "https://araujo19con.github.io/questaodiaria/img/logo.png"
+  },
+  {
    "id": "https://araujo19con.github.io/questaodiaria/gcm-sao-goncalo/local-e-horario-da-prova/",
    "url": "https://araujo19con.github.io/questaodiaria/gcm-sao-goncalo/local-e-horario-da-prova/",
    "title": "Local e horário da prova da GCM São Gonçalo (24/01/2027)",
@@ -508,42 +544,6 @@
    "date_published": "2026-12-10T12:00:00Z",
    "date_modified": "2026-12-14T12:00:00Z",
    "image": "https://araujo19con.github.io/questaodiaria/img/pins-auto/gcm-salvador-gabarito-e-recurso.jpg"
-  },
-  {
-   "id": "https://araujo19con.github.io/questaodiaria/gcm-salvador/estrutura-da-prova/",
-   "url": "https://araujo19con.github.io/questaodiaria/gcm-salvador/estrutura-da-prova/",
-   "title": "Prova da GCM Salvador: 70 questões e disciplinas",
-   "summary": "Estrutura da prova objetiva da Guarda Civil Municipal de Salvador (FGV): 70 questões, 28 básicas e 42 específicas, com 10 de Legislação.",
-   "date_published": "2026-12-10T12:00:00Z",
-   "date_modified": "2026-12-14T12:00:00Z",
-   "image": "https://araujo19con.github.io/questaodiaria/img/pins-auto/gcm-salvador-estrutura-da-prova.jpg"
-  },
-  {
-   "id": "https://araujo19con.github.io/questaodiaria/gcm-maraba/local-e-horario-da-prova/",
-   "url": "https://araujo19con.github.io/questaodiaria/gcm-maraba/local-e-horario-da-prova/",
-   "title": "Local e horário da prova da GCM Marabá (24/01/2027)",
-   "summary": "Data, horários de ingresso e início e quando sai o local da prova da Guarda Municipal de Marabá/PA (Fadesp), em 24/01/2027.",
-   "date_published": "2026-12-10T12:00:00Z",
-   "date_modified": "2026-12-14T12:00:00Z",
-   "image": "https://araujo19con.github.io/questaodiaria/img/pins-auto/gcm-maraba-local-e-horario-da-prova.jpg"
-  },
-  {
-   "id": "https://araujo19con.github.io/questaodiaria/gcm-maraba/inscricao-e-taxa/",
-   "url": "https://araujo19con.github.io/questaodiaria/gcm-maraba/inscricao-e-taxa/",
-   "title": "Inscrição GCM Marabá: taxa de R$ 115 e prazos",
-   "summary": "Taxa de R$ 115, período de inscrição até 28/12/2026 e datas do concurso da Guarda Municipal de Marabá/PA, banca Fadesp.",
-   "date_published": "2026-12-10T12:00:00Z",
-   "date_modified": "2026-12-14T12:00:00Z",
-   "image": "https://araujo19con.github.io/questaodiaria/img/pins-auto/gcm-maraba-inscricao-e-taxa.jpg"
-  },
-  {
-   "id": "https://araujo19con.github.io/questaodiaria/gcm-maraba/estrutura-da-prova/",
-   "url": "https://araujo19con.github.io/questaodiaria/gcm-maraba/estrutura-da-prova/",
-   "title": "Prova da GCM Marabá: 40 questões e pesos",
-   "summary": "Estrutura da prova da GCM de Marabá (Fadesp): 40 questões, pesos por disciplina, nota mínima de 60 e 5 questões de Legislação Extravagante.",
-   "date_published": "2026-12-10T12:00:00Z",
-   "date_modified": "2026-12-14T12:00:00Z",
-   "image": "https://araujo19con.github.io/questaodiaria/img/pins-auto/gcm-maraba-estrutura-da-prova.jpg"
   }
  ]
 }

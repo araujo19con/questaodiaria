@@ -112,7 +112,7 @@ Gabarito preliminar, prazo de recurso e regras para recorrer no concurso da ALEP
 
 Seções: Datas do gabarito e dos recursos | Regras do recurso | Perguntas frequentes | Veja também | O que continua valendo depois da prova
 P: Quando sai o gabarito do concurso da ALEPA e como recorrer?
-R: O gabarito preliminar sai em 14/12/2026 e o recurso é em 15/12 e 16/12/2026.
+R: O gabarito oficial preliminar saiu em 14/12/2026 no site da Fundação Cetap, e o recurso vai de 15/12 a 16/12/2026.
 P: Como recorrer do gabarito da ALEPA?
 R: Os recursos são feitos exclusivamente pela internet, no portal da Fundação Cetap, no prazo do cronograma (item 13.2). Cada candidato pode apresentar um único recurso por questão da prova objetiva e por ato recorrido. Se enviar mais de um, vale só o mais recente (itens 13.3 e 13.4). O recurso precisa ser fundamentado, podendo citar fontes de pesquisa (item 13.5).
 P: E se a questão for anulada?
@@ -466,7 +466,7 @@ Seções: Escolha o concurso | Provas por data | Páginas de apoio (resumos e ar
 
 ## Provas da FCC: legislação e questões por concurso
 URL: https://araujo19con.github.io/questaodiaria/bancas/fcc/
-Atualizado em: 2026-12-10
+Atualizado em: 2026-12-14
 Materiais de legislação para provas da FCC (TCE-GO, TRT-8): resumos, questões inéditas no estilo da banca e a data de cada prova.
 
 Seções: Escolha o concurso | Provas por data | Páginas de apoio (resumos e artigos grátis) | Outros temas
@@ -7158,20 +7158,20 @@ R: Não. Terminaram em 06/11/2026, com pagamento até 09/11/2026.
 P: Qual o cargo e o salário?
 R: Técnico de Controle Externo, de nível médio, com vencimento inicial de R$ 11.862,19.
 
-## Onde e quando é a prova do TCE-GO e quando sai o local?
+## Qual o horário e o local da prova do TCE-GO em 17/01/2027?
 URL: https://araujo19con.github.io/questaodiaria/tce-go/local-e-horario-da-prova/
-Atualizado em: 2026-12-10
-Data, cidade e quando sai o edital de convocação com o local da prova do concurso do TCE-GO (FCC), marcada para 17/01/2027 em Goiânia.
+Atualizado em: 2026-12-14
+Apresentação 8h00, portões 8h30, duração, cidade e como consultar o local da prova do TCE-GO (FCC), conforme o edital de convocação nº 05/2026.
 
-Seções: O que se sabe | Perguntas frequentes | Veja também
-P: Onde e quando é a prova do TCE-GO e quando sai o local?
-R: A prova é em 17/01/2027, em Goiânia. Na página da FCC, atualizada em 04/12/2026, ainda não havia edital de convocação para as provas, que o cronograma noticiado prevê para 11/12/2026.
-P: Em que dia é a prova do TCE-GO?
-R: Em 17/01/2027.
-P: Em que cidade é a prova?
-R: Em Goiânia, segundo o noticiário sobre o edital.
-P: A prova é de manhã ou à tarde?
-R: As fontes lidas não informam o turno.
+Seções: Dia, horário e duração | Como saber o local | O que levar e o que é proibido | Perguntas frequentes | Veja também
+P: Qual o horário e o local da prova do TCE-GO em 17/01/2027?
+R: A prova é no domingo, 17/01/2027, de manhã, em Goiânia. Apresentação às 8h00 e portões fecham às 8h30 (horário local), com 4h30 de duração. O local vem no Cartão Informativo, enviado por e-mail e disponível no site da FCC.
+P: A que horas fecham os portões da prova do TCE-GO?
+R: Às 8h30, horário local. A apresentação é às 8h00.
+P: Qual a duração da prova do TCE-GO?
+R: 4 horas e 30 minutos, com permanência mínima de 3 horas.
+P: Como vejo o local de prova?
+R: No Cartão Informativo, enviado por e-mail e disponível no site da FCC.
 
 ## Sanções e medidas cautelares no TCE-GO (Lei Orgânica): resumo
 URL: https://araujo19con.github.io/questaodiaria/tce-go/sancoes-cautelares-tce-go-lei-organica-resumo/
@@ -7208,7 +7208,7 @@ R: Não. É um material independente, sem vínculo com o órgão ou com a banca,
 
 ## Concursos de Tribunal: legislação e questões comentadas
 URL: https://araujo19con.github.io/questaodiaria/tribunais/
-Atualizado em: 2026-12-10
+Atualizado em: 2026-12-14
 Concurso de Tribunal (TRT e outros): Regimento Interno, Código de Ética, resoluções do CNJ e do CSJT e direitos da pessoa com deficiência em resumos e questões.
 
 Seções: Escolha o concurso | Provas por data | Por banca | Páginas de apoio (resumos e artigos grátis) | Outros temas
@@ -7418,20 +7418,22 @@ Resumo da Lei 7.853/1989: apoio às pessoas com deficiência, ação civil públ
 
 Seções: Quer o resumo completo e as questões comentadas? | Mais conteúdo grátis de TRT-8
 
-## Onde e quando é a prova do TRT-8 e como consultar o local?
+## Qual o horário e o local da prova do TRT-8 em 17/01/2027?
 URL: https://araujo19con.github.io/questaodiaria/trt8/local-e-horario-da-prova/
-Atualizado em: 2026-12-10
-Data, turnos, cidades e edital de convocação do concurso do TRT-8 (FCC), com prova em 17/01/2027 em Belém, Marabá, Santarém e Macapá.
+Atualizado em: 2026-12-14
+Analista de manhã e Técnico à tarde: apresentação, portões, cidades e como consultar o local da prova do TRT-8 (FCC), conforme o Edital nº 04/2026.
 
-Seções: Dia, turno e cidades | Edital de convocação (nº 04/2026) | Perguntas frequentes | Veja também
-P: Onde e quando é a prova do TRT-8 e como consultar o local?
-R: As provas são em 17/01/2027, em Belém, Marabá, Santarém ou Macapá, com Analista pela manhã e Técnico à tarde. O Edital nº 04/2026, de convocação para as provas, saiu no DOU de 10/12/2026 e traz o local.
-P: Em que dia é a prova do TRT-8?
-R: Em 17/01/2027, domingo.
-P: A prova de Técnico é de manhã ou à tarde?
-R: À tarde. Analista faz a prova pela manhã.
+Seções: Turno e horário por cargo | Cidades e local de prova | O que levar e segurança | Perguntas frequentes | Veja também
+P: Qual o horário e o local da prova do TRT-8 em 17/01/2027?
+R: Em 17/01/2027, domingo: Analista faz a prova de manhã (apresentação 8h00, portões 8h30) e Técnico à tarde (apresentação 14h30, portões 15h00), em Belém, Marabá, Santarém ou Macapá. O local vem no Cartão Informativo da FCC.
+P: A prova de Técnico do TRT-8 é de manhã ou à tarde?
+R: À tarde, com apresentação às 14h30 e portões fechando às 15h00.
+P: A que horas é a prova de Analista do TRT-8?
+R: De manhã, com apresentação às 8h00 e portões fechando às 8h30.
 P: Em que cidades haverá prova?
 R: Belém, Marabá e Santarém, no Pará, e Macapá, no Amapá.
+P: Como vejo o local de prova?
+R: No Cartão Informativo, enviado por e-mail e disponível no site da FCC.
 
 ## Direitos da pessoa com deficiência: quadros de revisão (TRT-8)
 URL: https://araujo19con.github.io/questaodiaria/trt8/quadros-revisao-pessoa-com-deficiencia-trt8/
@@ -7491,10 +7493,10 @@ R: Não. É um material independente, sem vínculo com o órgão ou com a banca,
 
 ## Which US licensing exams does Questão Diária cover?
 URL: https://araujo19con.github.io/questaodiaria/us/
-Atualizado em: 2026-12-11
+Atualizado em: 2026-12-14
 Independent study guides in English for US state licensing exams, written from the official law texts. First guide: the New York notary public exam.
 
-Seções: Available guides | New York notary questions answered | More New York notary questions | Frequently asked questions
+Seções: Available guides | New York notary questions answered | More New York notary questions | FAA Part 107 remote pilot exam | Frequently asked questions
 P: Are these guides official?
 R: No. They are independent study materials, not affiliated with or endorsed by any state agency or exam provider. They are not courses and issue no certificate.
 P: What do the guides contain?
@@ -7810,3 +7812,31 @@ P: Can the signer be outside the United States?
 R: Yes, if the record relates to a matter before a US public official, court or entity, or involves property in the US or a transaction substantially connected with it.
 P: Is a phone call enough?
 R: No. A telephone acknowledgment is illegal; the only lawful remote form is electronic notarization under § 135-c and Part 182.
+
+## Can you try Part 107 practice test questions for free?
+URL: https://araujo19con.github.io/questaodiaria/us/part-107-practice-test/
+Atualizado em: 2026-12-14
+Try six free Part 107 remote pilot practice questions with the rule from 14 CFR Part 107 quoted in each answer. Independent, unofficial.
+
+Seções: Six free sample questions | What the full guide adds | Frequently asked questions | Related questions
+P: Are these the real FAA test questions?
+R: No. They are original practice questions written for this independent guide. Each one quotes the rule it tests so you can check the answer against the regulation.
+P: Is this affiliated with the FAA?
+R: No. It is independent study material, not affiliated with, endorsed by or connected to the FAA.
+P: Is it a course, and does it give a certificate?
+R: No. It is a digital study guide of practice questions. It is not a course, issues no certificate and does not guarantee you will pass.
+
+## What is inside an unofficial Part 107 remote pilot study guide?
+URL: https://araujo19con.github.io/questaodiaria/us/part-107-study-guide/
+Atualizado em: 2026-12-14
+What an unofficial Part 107 remote pilot study guide covers: 320 practice questions quoting the rule, 3 practice exams, limits stated plainly.
+
+Seções: What you get | Topics covered | What it does not do | Frequently asked questions | Related questions
+P: Is this affiliated with the FAA?
+R: No. It is independent study material, not affiliated with, endorsed by or connected to the FAA.
+P: Is it a course, and does it give a certificate?
+R: No. It is a digital study guide of practice questions. It is not a course, issues no certificate and does not guarantee you will pass.
+P: What does the guide not cover?
+R: It has no questions on lithium battery handling or maintenance procedures, and no questions that depend on charts or figures.
+P: Is the material up to date with the 2021 rule changes?
+R: The 14 CFR Part 107 questions quote the rule text checked on December 11, 2026, including Subpart D on operations over human beings. The FAA Remote Pilot Study Guide used is the August 2016 edition, so nothing about night operations, operations over people or Remote ID was taken from it.

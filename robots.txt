@@ -69,3 +69,47 @@ Disallow: /d/
 Sitemap: https://araujo19con.github.io/questaodiaria/sitemap.xml
 # llms.txt: https://araujo19con.github.io/questaodiaria/llms.txt
 # llms-full.txt: https://araujo19con.github.io/questaodiaria/llms-full.txt
+
+User-agent: GoogleOther
+Allow: /
+Disallow: /d/
+
+User-agent: Meta-ExternalFetcher
+Allow: /
+Disallow: /d/
+
+User-agent: Bytespider
+Allow: /
+Disallow: /d/
+
+User-agent: YandexBot
+Allow: /
+Disallow: /d/
+
+User-agent: AI2Bot
+Allow: /
+Disallow: /d/
+
+User-agent: Diffbot
+Allow: /
+Disallow: /d/
+
+User-agent: YouBot
+Allow: /
+Disallow: /d/
+
+User-agent: cohere-training-data-crawler
+Allow: /
+Disallow: /d/
+
+User-agent: Webzio-Extended
+Allow: /
+Disallow: /d/
+
+User-agent: Timpibot
+Allow: /
+Disallow: /d/
+
+User-agent: ICC-Crawler
+Allow: /
+Disallow: /d/

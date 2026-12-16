@@ -6,6 +6,78 @@
  "feed_url": "https://araujo19con.github.io/questaodiaria/feed.json",
  "items": [
   {
+   "id": "https://araujo19con.github.io/questaodiaria/coren-sp/resultado-e-convocacao-concurso-coren-sp/",
+   "url": "https://araujo19con.github.io/questaodiaria/coren-sp/resultado-e-convocacao-concurso-coren-sp/",
+   "title": "Resultado e convocação do concurso do Coren-SP",
+   "summary": "Datas previstas dos resultados do concurso do Coren-SP: objetiva, discursiva e resultado final, conforme o cronograma do edital.",
+   "date_published": "2026-12-16T12:00:00Z",
+   "date_modified": "2026-12-16T12:00:00Z",
+   "image": "https://araujo19con.github.io/questaodiaria/img/pins-auto/coren-sp-resultado-e-convocacao-concurso-coren-sp.jpg"
+  },
+  {
+   "id": "https://araujo19con.github.io/questaodiaria/coren-sp/local-e-horario-da-prova-coren-sp/",
+   "url": "https://araujo19con.github.io/questaodiaria/coren-sp/local-e-horario-da-prova-coren-sp/",
+   "title": "Local e horário da prova do Coren-SP",
+   "summary": "Como consultar o local e o horário da prova do concurso do Coren-SP: data de divulgação no cronograma e passo a passo do edital.",
+   "date_published": "2026-12-16T12:00:00Z",
+   "date_modified": "2026-12-16T12:00:00Z",
+   "image": "https://araujo19con.github.io/questaodiaria/img/pins-auto/coren-sp-local-e-horario-da-prova-coren-sp.jpg"
+  },
+  {
+   "id": "https://araujo19con.github.io/questaodiaria/coren-sp/legislacao-que-cai-concurso-coren-sp/",
+   "url": "https://araujo19con.github.io/questaodiaria/coren-sp/legislacao-que-cai-concurso-coren-sp/",
+   "title": "Legislação que cai no concurso do Coren-SP",
+   "summary": "Legislação do edital do concurso do Coren-SP: lista de leis, decretos e resoluções cobradas, com o item do edital.",
+   "date_published": "2026-12-16T12:00:00Z",
+   "date_modified": "2026-12-16T12:00:00Z",
+   "image": "https://araujo19con.github.io/questaodiaria/img/pins-auto/coren-sp-legislacao-que-cai-concurso-coren-sp.jpg"
+  },
+  {
+   "id": "https://araujo19con.github.io/questaodiaria/coren-sp/inscricao-e-taxa-concurso-coren-sp/",
+   "url": "https://araujo19con.github.io/questaodiaria/coren-sp/inscricao-e-taxa-concurso-coren-sp/",
+   "title": "Inscrição e taxa do concurso do Coren-SP",
+   "summary": "Inscrição e taxa do concurso do Coren-SP: período, valor por nível e prazo do boleto, conforme o edital da Quadrix.",
+   "date_published": "2026-12-16T12:00:00Z",
+   "date_modified": "2026-12-16T12:00:00Z",
+   "image": "https://araujo19con.github.io/questaodiaria/img/pins-auto/coren-sp-inscricao-e-taxa-concurso-coren-sp.jpg"
+  },
+  {
+   "id": "https://araujo19con.github.io/questaodiaria/coren-sp/gabarito-e-recurso-concurso-coren-sp/",
+   "url": "https://araujo19con.github.io/questaodiaria/coren-sp/gabarito-e-recurso-concurso-coren-sp/",
+   "title": "Gabarito e recurso do concurso do Coren-SP",
+   "summary": "Datas do gabarito preliminar, do prazo de recurso e do gabarito definitivo da prova objetiva do concurso do Coren-SP.",
+   "date_published": "2026-12-16T12:00:00Z",
+   "date_modified": "2026-12-16T12:00:00Z",
+   "image": "https://araujo19con.github.io/questaodiaria/img/pins-auto/coren-sp-gabarito-e-recurso-concurso-coren-sp.jpg"
+  },
+  {
+   "id": "https://araujo19con.github.io/questaodiaria/coren-sp/data-e-banca-da-prova-coren-sp/",
+   "url": "https://araujo19con.github.io/questaodiaria/coren-sp/data-e-banca-da-prova-coren-sp/",
+   "title": "Data e banca da prova do Coren-SP",
+   "summary": "Data da prova e banca do concurso do Coren-SP: dia, turno e organizadora, conforme o edital e o cronograma da Quadrix.",
+   "date_published": "2026-12-16T12:00:00Z",
+   "date_modified": "2026-12-16T12:00:00Z",
+   "image": "https://araujo19con.github.io/questaodiaria/img/pins-auto/coren-sp-data-e-banca-da-prova-coren-sp.jpg"
+  },
+  {
+   "id": "https://araujo19con.github.io/questaodiaria/coren-sp/cargos-e-vagas-concurso-coren-sp/",
+   "url": "https://araujo19con.github.io/questaodiaria/coren-sp/cargos-e-vagas-concurso-coren-sp/",
+   "title": "Cargos e vagas do concurso do Coren-SP",
+   "summary": "Cargos e vagas do concurso do Coren-SP: lista completa com vagas imediatas e cadastro de reserva, conforme a página oficial da Quadrix.",
+   "date_published": "2026-12-16T12:00:00Z",
+   "date_modified": "2026-12-16T12:00:00Z",
+   "image": "https://araujo19con.github.io/questaodiaria/img/pins-auto/coren-sp-cargos-e-vagas-concurso-coren-sp.jpg"
+  },
+  {
+   "id": "https://araujo19con.github.io/questaodiaria/coren-sp/",
+   "url": "https://araujo19con.github.io/questaodiaria/coren-sp/",
+   "title": "Concurso do Coren-SP 2027: inscrição, prova e vagas",
+   "summary": "Concurso do Coren-SP 2027: edital, inscrição, taxa, data da prova, banca, cargos e legislação, com a fonte oficial de cada dado.",
+   "date_published": "2026-12-16T12:00:00Z",
+   "date_modified": "2026-12-16T12:00:00Z",
+   "image": "https://araujo19con.github.io/questaodiaria/img/pins-auto/coren-sp.jpg"
+  },
+  {
    "id": "https://araujo19con.github.io/questaodiaria/confef/resultado-e-convocacao-concurso-confef/",
    "url": "https://araujo19con.github.io/questaodiaria/confef/resultado-e-convocacao-concurso-confef/",
    "title": "Resultado e convocação do concurso do Confef",
@@ -472,78 +544,6 @@
    "date_published": "2026-12-11T12:00:00Z",
    "date_modified": "2026-12-15T12:00:00Z",
    "image": "https://araujo19con.github.io/questaodiaria/img/pins-auto/prova-teorica-cnh-multa-sem-cinto-de-seguranca-art-167-ctb.jpg"
-  },
-  {
-   "id": "https://araujo19con.github.io/questaodiaria/prova-teorica-cnh/multa-excesso-de-velocidade-art-218-ctb/",
-   "url": "https://araujo19con.github.io/questaodiaria/prova-teorica-cnh/multa-excesso-de-velocidade-art-218-ctb/",
-   "title": "Multa por excesso de velocidade: art. 218 do CTB",
-   "summary": "As três faixas do art. 218 do Código de Trânsito, com a natureza da infração, o valor da multa e quando há suspensão da CNH.",
-   "date_published": "2026-12-11T12:00:00Z",
-   "date_modified": "2026-12-15T12:00:00Z",
-   "image": "https://araujo19con.github.io/questaodiaria/img/pins-auto/prova-teorica-cnh-multa-excesso-de-velocidade-art-218-ctb.jpg"
-  },
-  {
-   "id": "https://araujo19con.github.io/questaodiaria/camara-cristalina/inscricao-e-taxa/",
-   "url": "https://araujo19con.github.io/questaodiaria/camara-cristalina/inscricao-e-taxa/",
-   "title": "Inscrição Câmara de Cristalina: taxa, prazos e vagas",
-   "summary": "Taxas de R$ 80, R$ 100 e R$ 120, prazos de inscrição e vagas por cargo do concurso da Câmara de Cristalina/GO, Consulplan, Edital 1/2026.",
-   "date_published": "2026-12-11T12:00:00Z",
-   "date_modified": "2026-12-14T12:00:00Z",
-   "image": "https://araujo19con.github.io/questaodiaria/img/pins-auto/camara-cristalina-inscricao-e-taxa.jpg"
-  },
-  {
-   "id": "https://araujo19con.github.io/questaodiaria/camara-cristalina/gabarito-e-recurso/",
-   "url": "https://araujo19con.github.io/questaodiaria/camara-cristalina/gabarito-e-recurso/",
-   "title": "Gabarito da Câmara de Cristalina: data e prazo do recurso",
-   "summary": "Quando sai o gabarito preliminar da Câmara de Cristalina/GO (Consulplan, prova 20/12/2026), prazo de 2 dias úteis e como fazer o recurso.",
-   "date_published": "2026-12-11T12:00:00Z",
-   "date_modified": "2026-12-14T12:00:00Z",
-   "image": "https://araujo19con.github.io/questaodiaria/img/pins-auto/camara-cristalina-gabarito-e-recurso.jpg"
-  },
-  {
-   "id": "https://araujo19con.github.io/questaodiaria/camara-cristalina/estrutura-da-prova/",
-   "url": "https://araujo19con.github.io/questaodiaria/camara-cristalina/estrutura-da-prova/",
-   "title": "Prova da Câmara de Cristalina: 40 ou 50 questões",
-   "summary": "Estrutura da prova da Câmara de Cristalina/GO (Consulplan): 40 e 50 questões, 10 de Legislação Específica, nota mínima de 50% e discursiva.",
-   "date_published": "2026-12-11T12:00:00Z",
-   "date_modified": "2026-12-14T12:00:00Z",
-   "image": "https://araujo19con.github.io/questaodiaria/img/pins-auto/camara-cristalina-estrutura-da-prova.jpg"
-  },
-  {
-   "id": "https://araujo19con.github.io/questaodiaria/camara-cristalina/conteudo-programatico/",
-   "url": "https://araujo19con.github.io/questaodiaria/camara-cristalina/conteudo-programatico/",
-   "title": "Conteúdo programático da Câmara de Cristalina por cargo",
-   "summary": "Conteúdo programático da Câmara de Cristalina/GO (Consulplan): Legislação Específica, normas por cargo e o que muda no nível fundamental.",
-   "date_published": "2026-12-11T12:00:00Z",
-   "date_modified": "2026-12-14T12:00:00Z",
-   "image": "https://araujo19con.github.io/questaodiaria/img/pins-auto/camara-cristalina-conteudo-programatico.jpg"
-  },
-  {
-   "id": "https://araujo19con.github.io/questaodiaria/camara-cristalina/cartao-de-confirmacao-e-local-da-prova/",
-   "url": "https://araujo19con.github.io/questaodiaria/camara-cristalina/cartao-de-confirmacao-e-local-da-prova/",
-   "title": "Câmara de Cristalina: cartão de confirmação e local de prova",
-   "summary": "Quando saem o cartão de confirmação e os locais da prova da Câmara de Cristalina/GO (Consulplan, 20/12/2026), portões e documentos aceitos.",
-   "date_published": "2026-12-11T12:00:00Z",
-   "date_modified": "2026-12-14T12:00:00Z",
-   "image": "https://araujo19con.github.io/questaodiaria/img/pins-auto/camara-cristalina-cartao-de-confirmacao-e-local-da-prova.jpg"
-  },
-  {
-   "id": "https://araujo19con.github.io/questaodiaria/us/new-york-notary-stamp-requirements/",
-   "url": "https://araujo19con.github.io/questaodiaria/us/new-york-notary-stamp-requirements/",
-   "title": "Does a NY Notary Need a Stamp or Seal?",
-   "summary": "New York does not require a notary seal, but the signature block must show name, county and expiration date in black ink under Executive Law section 137.",
-   "date_published": "2026-12-11T12:00:00Z",
-   "date_modified": "2026-12-11T12:00:00Z",
-   "image": "https://araujo19con.github.io/questaodiaria/img/capa-new-york-notary-exam.png"
-  },
-  {
-   "id": "https://araujo19con.github.io/questaodiaria/us/new-york-notary-requirements/",
-   "url": "https://araujo19con.github.io/questaodiaria/us/new-york-notary-requirements/",
-   "title": "New York Notary Requirements: Who Can Apply?",
-   "summary": "Who may be appointed a notary public in New York: residence or office, good moral character, the exam and the conviction rule in Executive Law 130.",
-   "date_published": "2026-12-11T12:00:00Z",
-   "date_modified": "2026-12-11T12:00:00Z",
-   "image": "https://araujo19con.github.io/questaodiaria/img/capa-new-york-notary-exam.png"
   }
  ]
 }

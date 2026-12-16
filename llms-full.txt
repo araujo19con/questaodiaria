@@ -3199,7 +3199,7 @@ URL: https://araujo19con.github.io/questaodiaria/cofen/
 Atualizado em: 2026-12-16
 Concurso do Cofen 2027: edital, inscrição, taxa, data da prova, banca, cargos e legislação, com a fonte oficial de cada dado.
 
-Seções: Resumo do concurso | Situações do concurso | Perguntas frequentes | Veja também
+Seções: Resumo do concurso | Situações do concurso | Material de estudo do Cofen | Perguntas frequentes | Veja também
 P: Quando é a prova do concurso do Cofen?
 R: 28/02/2027, no turno da tarde, para todos os cargos, segundo o cronograma do edital.
 P: Qual é a banca do concurso do Cofen?
@@ -3402,7 +3402,7 @@ URL: https://araujo19con.github.io/questaodiaria/confef/
 Atualizado em: 2026-12-16
 Concurso do Confef 2027: edital, inscrição, taxa, data da prova, banca, cargos e legislação, com a fonte oficial de cada dado.
 
-Seções: Resumo do concurso | Situações do concurso | Perguntas frequentes | Veja também
+Seções: Resumo do concurso | Situações do concurso | Material de estudo do Confef | Perguntas frequentes | Veja também
 P: Quando é a prova do concurso do Confef?
 R: 07/03/2027, pela manhã ou à tarde, conforme o cargo, segundo o cronograma do edital.
 P: Qual é a banca do concurso do Confef?
@@ -3659,6 +3659,84 @@ Atualizado em: 2026-11-08
 Checklist de cláusulas essenciais para contratos do dia a dia de pessoa física e MEI, com os artigos do Código Civil sobre validade, forma, multa e boa-fé.
 
 Seções: Contrato precisa ser escrito? | Checklist: o que não pode faltar em um contrato simples | Cuidados que valem para qualquer contrato | Para MEI e autônomos: o básico ao prestar um serviço | Quer um kit com modelos de contratos prontos? | Salve esta imagem no Pinterest
+
+## Como é o concurso do Coren-SP 2027: inscrição, prova e legislação?
+URL: https://araujo19con.github.io/questaodiaria/coren-sp/
+Atualizado em: 2026-12-16
+Concurso do Coren-SP 2027: edital, inscrição, taxa, data da prova, banca, cargos e legislação, com a fonte oficial de cada dado.
+
+Seções: Resumo do concurso | Situações do concurso | Material de estudo do Coren-SP | Perguntas frequentes | Veja também
+P: Quando é a prova do concurso do Coren-SP?
+R: 07/03/2027, pela manhã ou à tarde, conforme o cargo, segundo o cronograma do edital.
+P: Qual é a banca do concurso do Coren-SP?
+R: O Instituto Quadrix.
+
+## Quais são os cargos e quantas vagas tem o concurso do Coren-SP?
+URL: https://araujo19con.github.io/questaodiaria/coren-sp/cargos-e-vagas-concurso-coren-sp/
+Atualizado em: 2026-12-16
+Cargos e vagas do concurso do Coren-SP: lista completa com vagas imediatas e cadastro de reserva, conforme a página oficial da Quadrix.
+
+Seções: Perguntas frequentes | Veja também
+P: Quantos cargos tem o concurso do Coren-SP?
+R: 9 cargos de níveis médio e superior, segundo a página oficial do concurso.
+
+## Quando é a prova do concurso do Coren-SP e qual é a banca?
+URL: https://araujo19con.github.io/questaodiaria/coren-sp/data-e-banca-da-prova-coren-sp/
+Atualizado em: 2026-12-16
+Data da prova e banca do concurso do Coren-SP: dia, turno e organizadora, conforme o edital e o cronograma da Quadrix.
+
+Seções: Perguntas frequentes | Veja também
+P: Qual é a banca do concurso do Coren-SP?
+R: A banca é o Instituto Quadrix, conforme o edital.
+P: Que dia é a prova do concurso do Coren-SP?
+R: 07/03/2027, pela manhã ou à tarde, conforme o cargo, segundo o cronograma do edital.
+
+## Quando sai o gabarito e qual o prazo de recurso do concurso do Coren-SP?
+URL: https://araujo19con.github.io/questaodiaria/coren-sp/gabarito-e-recurso-concurso-coren-sp/
+Atualizado em: 2026-12-16
+Datas do gabarito preliminar, do prazo de recurso e do gabarito definitivo da prova objetiva do concurso do Coren-SP.
+
+Seções: Perguntas frequentes | Veja também
+P: Até quando posso recorrer do gabarito do Coren-SP?
+R: O prazo previsto é 09 e 10/03/2027, segundo o cronograma do edital.
+
+## Como é a inscrição e quanto custa a taxa do concurso do Coren-SP?
+URL: https://araujo19con.github.io/questaodiaria/coren-sp/inscricao-e-taxa-concurso-coren-sp/
+Atualizado em: 2026-12-16
+Inscrição e taxa do concurso do Coren-SP: período, valor por nível e prazo do boleto, conforme o edital da Quadrix.
+
+Seções: O que o edital diz sobre a inscrição | Perguntas frequentes | Veja também
+P: Até quando posso me inscrever no concurso do Coren-SP?
+R: Até 11/01/2027, e o boleto vale até 12/01/2027, segundo o cronograma do edital.
+P: Qual é a taxa de inscrição do concurso do Coren-SP?
+R: R$ 93,83 (cargo de nível médio) e R$ 109,60 (cargos de nível superior), conforme o edital.
+
+## Que legislação cai no concurso do Coren-SP?
+URL: https://araujo19con.github.io/questaodiaria/coren-sp/legislacao-que-cai-concurso-coren-sp/
+Atualizado em: 2026-12-16
+Legislação do edital do concurso do Coren-SP: lista de leis, decretos e resoluções cobradas, com o item do edital.
+
+Seções: Onde está a legislação no edital do Coren-SP | Perguntas frequentes | Veja também
+P: Qual lei cai no concurso do Coren-SP?
+R: A lista completa está no item 18.2.4 do edital.
+
+## Quando sai o local e o horário da prova do concurso do Coren-SP?
+URL: https://araujo19con.github.io/questaodiaria/coren-sp/local-e-horario-da-prova-coren-sp/
+Atualizado em: 2026-12-16
+Como consultar o local e o horário da prova do concurso do Coren-SP: data de divulgação no cronograma e passo a passo do edital.
+
+Seções: Perguntas frequentes | Veja também
+P: Onde vejo o local da prova do Coren-SP?
+R: Na página de acompanhamento do sistema eletrônico de inscrição, informando os dados pedidos, conforme o edital.
+
+## Quando sai o resultado do concurso do Coren-SP?
+URL: https://araujo19con.github.io/questaodiaria/coren-sp/resultado-e-convocacao-concurso-coren-sp/
+Atualizado em: 2026-12-16
+Datas previstas dos resultados do concurso do Coren-SP: objetiva, discursiva e resultado final, conforme o cronograma do edital.
+
+Seções: Perguntas frequentes | Veja também
+P: Quando sai o resultado final do concurso do Coren-SP?
+R: O cronograma não traz data; ela será informada em edital ou comunicado da Quadrix.
 
 ## Como fazer um currículo para estágio em Direito?
 URL: https://araujo19con.github.io/questaodiaria/curriculo-estagio-direito/

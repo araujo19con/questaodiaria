@@ -1078,12 +1078,12 @@ Seções: 1.14 Afastamentos e ausências (Est., arts. 113 a 125) | 1.15 Tempo de
 
 ## Quando sai o cartão de confirmação (local de prova) do concurso da Câmara de Cuiabá?
 URL: https://araujo19con.github.io/questaodiaria/camara-cuiaba/cartao-de-confirmacao/
-Atualizado em: 2026-12-15
+Atualizado em: 2026-12-16
 Data de divulgação do cartão de confirmação (CCI) e do local de prova do concurso da Câmara de Cuiabá (Selecon), alterada pela Retificação nº 03/2026.
 
 Seções: Quando e onde consultar | O que o cartão traz | Antes de imprimir | Perguntas frequentes | Veja também
 P: Quando sai o cartão de confirmação (local de prova) do concurso da Câmara de Cuiabá?
-R: O Cartão de Confirmação de Inscrição (CCI), com local, sala e horário da prova, sai hoje, 15/12/2026, a partir das 17h, no site do Selecon. Não é enviado pelo correio.
+R: A divulgação do Cartão de Confirmação de Inscrição (CCI) estava marcada para 15/12/2026, a partir das 17h, no site do Selecon (Retificação nº 03/2026). Ele traz local, sala e horário da prova e não é enviado pelo correio.
 P: O cartão de confirmação é enviado pelo correio?
 R: Não. O CCI fica disponível no site do Selecon e o candidato não pode alegar desconhecimento do local, do horário ou da data (item 10.3).
 P: O cartão vale como documento de identidade?
@@ -4361,12 +4361,12 @@ R: Em 27 e 28/02/2027, previsto.
 
 ## Quanto custa e até quando vai a inscrição do concurso da GCM de São Gonçalo?
 URL: https://araujo19con.github.io/questaodiaria/gcm-sao-goncalo/inscricao-e-taxa/
-Atualizado em: 2026-12-14
+Atualizado em: 2026-12-16
 Taxa de R$ 95,18, inscrições prorrogadas até 15/12/2026 e etapas do concurso da Guarda Municipal de São Gonçalo/RJ, banca Selecon.
 
 Seções: Dados da inscrição | Perguntas frequentes | Veja também | Complemento que não vence com a prova
 P: Quanto custa e até quando vai a inscrição do concurso da GCM de São Gonçalo?
-R: A taxa é de R$ 95,18 para Guarda Municipal Nível II. As inscrições foram prorrogadas até as 23h59 de 15/12/2026, só pela internet, e a taxa pode ser paga até 16/12/2026. A banca é o Instituto Selecon.
+R: A taxa foi de R$ 95,18 para Guarda Municipal Nível II. As inscrições foram prorrogadas até as 23h59 de 15/12/2026 e a taxa podia ser paga até 16/12/2026. A banca é o Instituto Selecon.
 P: Qual a banca da GCM de São Gonçalo?
 R: O Instituto Selecon.
 P: Qual o valor da taxa do Guarda Municipal Nível II?

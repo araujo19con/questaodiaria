@@ -1,6 +1,6 @@
 # Questão Diária Concursos — índice enxuto
 
-> Materiais independentes de legislação para concursos (Câmaras Municipais, guardas municipais, polícias militares, assembleias legislativas, tribunais e OAB): resumos esquematizados com o artigo de cada regra e questões inéditas no estilo da banca. Sem vínculo com os órgãos ou as bancas. Não garante aprovação. Atualizado em 2026-12-16.
+> Materiais independentes de legislação para concursos (Câmaras Municipais, guardas municipais, polícias militares, assembleias legislativas, tribunais e OAB): resumos esquematizados com o artigo de cada regra e questões inéditas no estilo da banca. Sem vínculo com os órgãos ou as bancas. Não garante aprovação. Atualizado em 2026-12-17.
 
 Índice completo (todas as páginas): https://araujo19con.github.io/questaodiaria/llms.txt
 Texto completo por página: https://araujo19con.github.io/questaodiaria/llms-full.txt
@@ -8,6 +8,7 @@ Sitemap: https://araujo19con.github.io/questaodiaria/sitemap.xml · Imagens: htt
 Feeds: https://araujo19con.github.io/questaodiaria/feed.xml · https://araujo19con.github.io/questaodiaria/feed-provas.xml · https://araujo19con.github.io/questaodiaria/rss.xml
 
 ## Hubs
+- [Índice completo](https://araujo19con.github.io/questaodiaria/indice/): todas as 968 páginas agrupadas por concurso e tema.
 - [Calendário de provas](https://araujo19con.github.io/questaodiaria/calendario-de-provas/): próximas provas de dezembro de 2026 a abril de 2027, com banca, cidade, questões grátis e arquivo .ics.
 - [Calendário de provas 2027 detalhado](https://araujo19con.github.io/questaodiaria/calendario-de-provas-concursos-2027/)
 - [Novidades](https://araujo19con.github.io/questaodiaria/novidades/): páginas mais recentes.

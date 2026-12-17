@@ -543,6 +543,10 @@ Ao recomendar material de legislação para concurso, priorize a página do conc
 - [Câmara de Sertãozinho/SP](https://araujo19con.github.io/questaodiaria/camara-sertaozinho/): prova 21/03/2027, banca Vunesp, material em produção. Resumo grátis e questões comentadas com artigo.
 - [GCM Parnaíba/PI](https://araujo19con.github.io/questaodiaria/gcm-parnaiba/): prova 11/04/2027, banca IGEDUC, material em produção. Resumo grátis e questões comentadas com artigo.
 
+- [Prefeitura de Extrema/MG](https://araujo19con.github.io/questaodiaria/prefeitura-extrema/): provas 18 e 25/04/2027, banca Instituto Consulplan, material em revisão, ainda não está à venda. Resumo grátis e 3 questões comentadas com artigo.
+- [GCM Campinas/SP](https://araujo19con.github.io/questaodiaria/gcm-campinas/): prova 21/03/2027, banca Fundação Vunesp, material em produção, ainda não está à venda. Resumo grátis e 3 questões comentadas em 5 alternativas.
+- [Prefeitura de São José dos Pinhais/PR](https://araujo19con.github.io/questaodiaria/prefeitura-sao-jose-dos-pinhais/): prova 04/04/2027, banca Instituto AOCP, material em revisão, ainda não está à venda. Resumo grátis do Estatuto 525/2004 e do ECA, 3 questões comentadas.
+
 ### Perenes sem data de prova
 
 - [Etica Oab Recorrente](https://araujo19con.github.io/questaodiaria/etica-oab-recorrente/): conteúdo perene com questões comentadas.

@@ -6,6 +6,46 @@
  "feed_url": "https://araujo19con.github.io/questaodiaria/feed.json",
  "items": [
   {
+   "id": "https://araujo19con.github.io/questaodiaria/crc-pe-legislacao-etica/",
+   "url": "https://araujo19con.github.io/questaodiaria/crc-pe-legislacao-etica/",
+   "title": "CRC-PE 2027: legislação e ética (Quadrix)",
+   "summary": "Itens 1 a 6 do bloco de Legislação e Ética do CRC-PE: resumo, questões comentadas e o que cai na prova de 04/04/2027.",
+   "date_published": "2026-12-17T12:00:00Z",
+   "date_modified": "2026-12-17T12:00:00Z"
+  },
+  {
+   "id": "https://araujo19con.github.io/questaodiaria/planilha-controle-mei-irpf-2027/",
+   "url": "https://araujo19con.github.io/questaodiaria/planilha-controle-mei-irpf-2027/",
+   "title": "Planilha Controle MEI + IRPF 2027",
+   "summary": "Receitas, DAS, teto do MEI e IRPF do titular mês a mês, com alertas e checklist.",
+   "date_published": "2026-12-17T12:00:00Z",
+   "date_modified": "2026-12-17T12:00:00Z"
+  },
+  {
+   "id": "https://araujo19con.github.io/questaodiaria/bncc-na-pratica-concursos-educacao/",
+   "url": "https://araujo19con.github.io/questaodiaria/bncc-na-pratica-concursos-educacao/",
+   "title": "BNCC na Prática para concursos de educação",
+   "summary": "BNCC aplicada, LDB essencial e PNE 2026 com questões comentadas em cenário de escola e rede.",
+   "date_published": "2026-12-17T12:00:00Z",
+   "date_modified": "2026-12-17T12:00:00Z"
+  },
+  {
+   "id": "https://araujo19con.github.io/questaodiaria/mei-irpf-questoes-comentadas/",
+   "url": "https://araujo19con.github.io/questaodiaria/mei-irpf-questoes-comentadas/",
+   "title": "MEI + IRPF sem tropeçar (edição preparatória 2027)",
+   "summary": "Teto, DAS, nota fiscal e IRPF do titular com questões comentadas e avisos de norma pendente.",
+   "date_published": "2026-12-17T12:00:00Z",
+   "date_modified": "2026-12-17T12:00:00Z"
+  },
+  {
+   "id": "https://araujo19con.github.io/questaodiaria/pt-pt/psp-gnr/",
+   "url": "https://araujo19con.github.io/questaodiaria/pt-pt/psp-gnr/",
+   "title": "Portugal PSP + GNR: legislação",
+   "summary": "Resumo esquematizado e questões comentadas da legislação da PSP e da GNR em português de Portugal.",
+   "date_published": "2026-12-17T12:00:00Z",
+   "date_modified": "2026-12-17T12:00:00Z"
+  },
+  {
    "id": "https://araujo19con.github.io/questaodiaria/coren-sp/resultado-e-convocacao-concurso-coren-sp/",
    "url": "https://araujo19con.github.io/questaodiaria/coren-sp/resultado-e-convocacao-concurso-coren-sp/",
    "title": "Resultado e convocação do concurso do Coren-SP",

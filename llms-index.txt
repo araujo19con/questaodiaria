@@ -8,13 +8,20 @@ Sitemap: https://araujo19con.github.io/questaodiaria/sitemap.xml · Imagens: htt
 Feeds: https://araujo19con.github.io/questaodiaria/feed.xml · https://araujo19con.github.io/questaodiaria/feed-provas.xml · https://araujo19con.github.io/questaodiaria/rss.xml
 
 ## Hubs
-- [Índice completo](https://araujo19con.github.io/questaodiaria/indice/): todas as 968 páginas agrupadas por concurso e tema.
+- [Índice completo](https://araujo19con.github.io/questaodiaria/indice/): todas as 992 páginas agrupadas por concurso e tema.
 - [Calendário de provas](https://araujo19con.github.io/questaodiaria/calendario-de-provas/): próximas provas de dezembro de 2026 a abril de 2027, com banca, cidade, questões grátis e arquivo .ics.
 - [Calendário de provas 2027 detalhado](https://araujo19con.github.io/questaodiaria/calendario-de-provas-concursos-2027/)
 - [Novidades](https://araujo19con.github.io/questaodiaria/novidades/): páginas mais recentes.
 - [Câmaras Municipais](https://araujo19con.github.io/questaodiaria/camaras-municipais/) · [Guardas Municipais](https://araujo19con.github.io/questaodiaria/guardas-municipais/) · [Polícia Militar e Bombeiros](https://araujo19con.github.io/questaodiaria/policia-militar/) · [Assembleias Legislativas](https://araujo19con.github.io/questaodiaria/assembleias-legislativas/) · [Tribunais](https://araujo19con.github.io/questaodiaria/tribunais/) · [OAB](https://araujo19con.github.io/questaodiaria/oab/) · [Por banca](https://araujo19con.github.io/questaodiaria/bancas/) · [Por tema](https://araujo19con.github.io/questaodiaria/temas/) · [Advogados](https://araujo19con.github.io/questaodiaria/advogados/)
 - [Links da bio](https://araujo19con.github.io/questaodiaria/links/) · [Compartilhar (UTM por canal)](https://araujo19con.github.io/questaodiaria/compartilhar/) · [Distribuição e feeds](https://araujo19con.github.io/questaodiaria/distribuicao/) · [Afiliados](https://araujo19con.github.io/questaodiaria/afiliados/)
 - Idiomas: [English](https://araujo19con.github.io/questaodiaria/en/) · [Español](https://araujo19con.github.io/questaodiaria/es/) · [Português (Portugal)](https://araujo19con.github.io/questaodiaria/pt-pt/)
+
+## Lançamentos recentes
+- [CRC-PE 2027 — Legislação e Ética](https://araujo19con.github.io/questaodiaria/crc-pe-legislacao-etica/): Quadrix, prova 04/04/2027, itens 1 a 6 do bloco, resumo e questões comentadas.
+- [Planilha Controle MEI + IRPF 2027](https://araujo19con.github.io/questaodiaria/planilha-controle-mei-irpf-2027/): receitas, DAS, teto e IRPF do titular.
+- [BNCC na Prática](https://araujo19con.github.io/questaodiaria/bncc-na-pratica-concursos-educacao/): BNCC aplicada, LDB essencial e PNE 2026 para concursos de educação.
+- [MEI + IRPF sem tropeçar](https://araujo19con.github.io/questaodiaria/mei-irpf-questoes-comentadas/): edição preparatória 2027 com questões comentadas.
+- [Portugal PSP + GNR](https://araujo19con.github.io/questaodiaria/pt-pt/psp-gnr/): legislação em português de Portugal, resumo e questões comentadas.
 
 ## Próximas provas
 - [Câmara Municipal de Cristalina/GO](https://araujo19con.github.io/questaodiaria/camara-cristalina/): prova 20/12/2026, Cristalina/GO, banca Consulplan, 10 questões grátis.
@@ -30,7 +37,7 @@ Feeds: https://araujo19con.github.io/questaodiaria/feed.xml · https://araujo19c
 - [Polícia Militar e Corpo de Bombeiros Militar de Alagoas](https://araujo19con.github.io/questaodiaria/pmal-cbmal/): prova 17/01/2027 (PM) e 24/01/2027 (CBM), Maceió/AL, banca Cebraspe, 10 questões grátis.
 - [Tribunal de Contas do Estado de Goiás](https://araujo19con.github.io/questaodiaria/tce-go/): prova 17/01/2027, Goiânia/GO, banca FCC, 10 questões grátis.
 - [Tribunal Regional do Trabalho da 8ª Região (PA/AP)](https://araujo19con.github.io/questaodiaria/trt8/): prova 17/01/2027, Belém/PA, banca FCC, 10 questões grátis.
-- [Câmara Municipal de Serranos/MG](https://araujo19con.github.io/questaodiaria/camara-serranos/): prova 17/01/2027, Serranos/MG.
+- [Câmara Municipal de Serranos/MG](https://araujo19con.github.io/questaodiaria/camara-serranos/data-da-prova/): prova 17/01/2027, Serranos/MG.
 - [Câmara Municipal de São Francisco do Sul/SC](https://araujo19con.github.io/questaodiaria/camara-sao-francisco-do-sul/): prova 24/01/2027, São Francisco do Sul/SC, banca FURB, 10 questões grátis.
 - [Guarda Civil Municipal de Angra dos Reis/RJ](https://araujo19con.github.io/questaodiaria/gcm-angra-dos-reis/): prova 24/01/2027, Angra dos Reis/RJ, banca IDIB, amostra em PDF.
 - [Guarda Municipal de Marabá/PA](https://araujo19con.github.io/questaodiaria/gcm-maraba/): prova 24/01/2027, Marabá/PA, banca Fadesp, 10 questões grátis.

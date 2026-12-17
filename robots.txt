@@ -67,7 +67,10 @@ Allow: /
 Disallow: /d/
 
 Sitemap: https://araujo19con.github.io/questaodiaria/sitemap.xml
+Sitemap: https://araujo19con.github.io/questaodiaria/sitemap-images.xml
 # llms.txt: https://araujo19con.github.io/questaodiaria/llms.txt
+# llms-index.txt (enxuto): https://araujo19con.github.io/questaodiaria/llms-index.txt
+# feeds: https://araujo19con.github.io/questaodiaria/feed.xml https://araujo19con.github.io/questaodiaria/feed-provas.xml https://araujo19con.github.io/questaodiaria/rss.xml
 # llms-full.txt: https://araujo19con.github.io/questaodiaria/llms-full.txt
 
 User-agent: GoogleOther

@@ -1,0 +1,12 @@
+/* TEAM */
+Autor: Gabriel Araujo de Lima
+Site: https://araujo19con.github.io/questaodiaria/sobre/
+TikTok: https://www.tiktok.com/@questaododia.concursos
+YouTube: https://www.youtube.com/@questaodiariaconcursos
+
+/* SITE */
+Questão Diária Concursos — materiais independentes de legislação para concursos.
+Sem vínculo com órgãos ou bancas. Não garante aprovação.
+Atualizado em 2026-12-16.
+Feeds: https://araujo19con.github.io/questaodiaria/feed.xml · https://araujo19con.github.io/questaodiaria/feed-provas.xml · https://araujo19con.github.io/questaodiaria/rss.xml
+Índice para IAs: https://araujo19con.github.io/questaodiaria/llms.txt · https://araujo19con.github.io/questaodiaria/llms-index.txt

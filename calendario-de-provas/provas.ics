@@ -1,0 +1,265 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Questao Diaria Concursos//Calendario de provas//PT-BR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Questão Diária: próximas provas
+X-WR-TIMEZONE:America/Fortaleza
+BEGIN:VEVENT
+UID:camara-cristalina-2026-12-20@araujo19con.github.io
+DTSTAMP:20261217T022000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:Prova — Câmara Municipal de Cristalina/GO
+LOCATION:Cristalina/GO
+DESCRIPTION:Prova: 20/12/2026\nBanca: Consulplan\n10 questões grátis de legislação específica.\nConfira o edital e as retificações da banca.\nhttps://araujo19con.github.io/questaodiaria/camara-cristalina/
+URL:https://araujo19con.github.io/questaodiaria/camara-cristalina/
+END:VEVENT
+BEGIN:VEVENT
+UID:camara-cuiaba-2026-12-20@araujo19con.github.io
+DTSTAMP:20261217T022000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:Prova — Câmara Municipal de Cuiabá/MT
+LOCATION:Cuiabá/MT
+DESCRIPTION:Prova: 20/12/2026\nBanca: Selecon\n10 questões grátis de legislação específica.\nConfira o edital e as retificações da banca.\nhttps://araujo19con.github.io/questaodiaria/camara-cuiaba/
+URL:https://araujo19con.github.io/questaodiaria/camara-cuiaba/
+END:VEVENT
+BEGIN:VEVENT
+UID:camara-tupaciguara-2026-12-27@araujo19con.github.io
+DTSTAMP:20261217T022000Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+SUMMARY:Prova — Câmara Municipal de Tupaciguara/MG
+LOCATION:Tupaciguara/MG
+DESCRIPTION:Prova: 27/12/2026\nBanca: IADHED\n5 questões grátis de legislação específica.\nConfira o edital e as retificações da banca.\nhttps://araujo19con.github.io/questaodiaria/camara-tupaciguara/
+URL:https://araujo19con.github.io/questaodiaria/camara-tupaciguara/
+END:VEVENT
+BEGIN:VEVENT
+UID:camara-unai-2027-01-10@araujo19con.github.io
+DTSTAMP:20261217T022000Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Prova — Câmara Municipal de Unaí/MG
+LOCATION:Unaí/MG
+DESCRIPTION:Prova: 10/01/2027\nBanca: Consulplan\n5 questões grátis de legislação específica.\nConfira o edital e as retificações da banca.\nhttps://araujo19con.github.io/questaodiaria/camara-unai/
+URL:https://araujo19con.github.io/questaodiaria/camara-unai/
+END:VEVENT
+BEGIN:VEVENT
+UID:etica-oab-2027-01-10@araujo19con.github.io
+DTSTAMP:20261217T022000Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Prova — Exame de Ordem (OAB)
+DESCRIPTION:Prova: 10/01/2027 (1ª fase, data provável)\nBanca: FGV\n10 questões grátis de legislação específica.\nConfira o edital e as retificações da banca.\nhttps://araujo19con.github.io/questaodiaria/etica-oab/
+URL:https://araujo19con.github.io/questaodiaria/etica-oab/
+END:VEVENT
+BEGIN:VEVENT
+UID:camara-petrolina-2027-01-17@araujo19con.github.io
+DTSTAMP:20261217T022000Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:Prova — Câmara Municipal de Petrolina/PE
+LOCATION:Petrolina/PE
+DESCRIPTION:Prova: 17/01/2027\nBanca: IDECAN\n10 questões grátis de legislação específica.\nConfira o edital e as retificações da banca.\nhttps://araujo19con.github.io/questaodiaria/camara-petrolina/
+URL:https://araujo19con.github.io/questaodiaria/camara-petrolina/
+END:VEVENT
+BEGIN:VEVENT
+UID:camara-pires-do-rio-2027-01-17@araujo19con.github.io
+DTSTAMP:20261217T022000Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:Prova — Câmara Municipal de Pires do Rio/GO
+LOCATION:Pires do Rio/GO
+DESCRIPTION:Prova: 17/01/2027\nBanca: Instituto Verbena/UFG\n5 questões grátis de legislação específica.\nConfira o edital e as retificações da banca.\nhttps://araujo19con.github.io/questaodiaria/camara-pires-do-rio/
+URL:https://araujo19con.github.io/questaodiaria/camara-pires-do-rio/
+END:VEVENT
+BEGIN:VEVENT
+UID:camara-vila-boa-2027-01-17@araujo19con.github.io
+DTSTAMP:20261217T022000Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:Prova — Câmara Municipal de Vila Boa/GO
+LOCATION:Vila Boa/GO
+DESCRIPTION:Prova: 17/01/2027\nBanca: ITAME\n5 questões grátis de legislação específica.\nConfira o edital e as retificações da banca.\nhttps://araujo19con.github.io/questaodiaria/camara-vila-boa/
+URL:https://araujo19con.github.io/questaodiaria/camara-vila-boa/
+END:VEVENT
+BEGIN:VEVENT
+UID:gcm-salvador-2027-01-17@araujo19con.github.io
+DTSTAMP:20261217T022000Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:Prova — Guarda Civil Municipal de Salvador
+LOCATION:Salvador/BA
+DESCRIPTION:Prova: 17/01/2027\nBanca: FGV\n10 questões grátis de legislação específica.\nConfira o edital e as retificações da banca.\nhttps://araujo19con.github.io/questaodiaria/gcm-salvador/
+URL:https://araujo19con.github.io/questaodiaria/gcm-salvador/
+END:VEVENT
+BEGIN:VEVENT
+UID:gcm-santana-ap-2027-01-17@araujo19con.github.io
+DTSTAMP:20261217T022000Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:Prova — Guarda Civil Municipal de Santana/AP
+LOCATION:Santana/AP
+DESCRIPTION:Prova: 17/01/2027\nBanca: IDCAP\nConfira o edital e as retificações da banca.\nhttps://araujo19con.github.io/questaodiaria/gcm-santana-ap/
+URL:https://araujo19con.github.io/questaodiaria/gcm-santana-ap/
+END:VEVENT
+BEGIN:VEVENT
+UID:pmal-cbmal-2027-01-17@araujo19con.github.io
+DTSTAMP:20261217T022000Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:Prova — Polícia Militar e Corpo de Bombeiros Militar de Alagoas
+LOCATION:Maceió/AL
+DESCRIPTION:Prova: 17/01/2027 (PM) e 24/01/2027 (CBM)\nBanca: Cebraspe\n10 questões grátis de legislação específica.\nConfira o edital e as retificações da banca.\nhttps://araujo19con.github.io/questaodiaria/pmal-cbmal/
+URL:https://araujo19con.github.io/questaodiaria/pmal-cbmal/
+END:VEVENT
+BEGIN:VEVENT
+UID:tce-go-2027-01-17@araujo19con.github.io
+DTSTAMP:20261217T022000Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:Prova — Tribunal de Contas do Estado de Goiás
+LOCATION:Goiânia/GO
+DESCRIPTION:Prova: 17/01/2027\nBanca: FCC\n10 questões grátis de legislação específica.\nConfira o edital e as retificações da banca.\nhttps://araujo19con.github.io/questaodiaria/tce-go/
+URL:https://araujo19con.github.io/questaodiaria/tce-go/
+END:VEVENT
+BEGIN:VEVENT
+UID:trt8-2027-01-17@araujo19con.github.io
+DTSTAMP:20261217T022000Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:Prova — Tribunal Regional do Trabalho da 8ª Região (PA/AP)
+LOCATION:Belém/PA
+DESCRIPTION:Prova: 17/01/2027\nBanca: FCC\n10 questões grátis de legislação específica.\nConfira o edital e as retificações da banca.\nhttps://araujo19con.github.io/questaodiaria/trt8/
+URL:https://araujo19con.github.io/questaodiaria/trt8/
+END:VEVENT
+BEGIN:VEVENT
+UID:camara-serranos-2027-01-17@araujo19con.github.io
+DTSTAMP:20261217T022000Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:Prova — Câmara Municipal de Serranos/MG
+LOCATION:Serranos/MG
+DESCRIPTION:Prova: 17/01/2027\nConfira o edital e as retificações da banca.\nhttps://araujo19con.github.io/questaodiaria/camara-serranos/
+URL:https://araujo19con.github.io/questaodiaria/camara-serranos/
+END:VEVENT
+BEGIN:VEVENT
+UID:camara-sao-francisco-do-sul-2027-01-24@araujo19con.github.io
+DTSTAMP:20261217T022000Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:Prova — Câmara Municipal de São Francisco do Sul/SC
+LOCATION:São Francisco do Sul/SC
+DESCRIPTION:Prova: 24/01/2027\nBanca: FURB\n10 questões grátis de legislação específica.\nConfira o edital e as retificações da banca.\nhttps://araujo19con.github.io/questaodiaria/camara-sao-francisco-do-sul/
+URL:https://araujo19con.github.io/questaodiaria/camara-sao-francisco-do-sul/
+END:VEVENT
+BEGIN:VEVENT
+UID:gcm-angra-dos-reis-2027-01-24@araujo19con.github.io
+DTSTAMP:20261217T022000Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:Prova — Guarda Civil Municipal de Angra dos Reis/RJ
+LOCATION:Angra dos Reis/RJ
+DESCRIPTION:Prova: 24/01/2027\nBanca: IDIB\namostra em PDF de legislação específica.\nConfira o edital e as retificações da banca.\nhttps://araujo19con.github.io/questaodiaria/gcm-angra-dos-reis/
+URL:https://araujo19con.github.io/questaodiaria/gcm-angra-dos-reis/
+END:VEVENT
+BEGIN:VEVENT
+UID:gcm-maraba-2027-01-24@araujo19con.github.io
+DTSTAMP:20261217T022000Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:Prova — Guarda Municipal de Marabá/PA
+LOCATION:Marabá/PA
+DESCRIPTION:Prova: 24/01/2027\nBanca: Fadesp\n10 questões grátis de legislação específica.\nConfira o edital e as retificações da banca.\nhttps://araujo19con.github.io/questaodiaria/gcm-maraba/
+URL:https://araujo19con.github.io/questaodiaria/gcm-maraba/
+END:VEVENT
+BEGIN:VEVENT
+UID:gcm-sao-goncalo-2027-01-24@araujo19con.github.io
+DTSTAMP:20261217T022000Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:Prova — Guarda Civil Municipal de São Gonçalo/RJ
+LOCATION:São Gonçalo/RJ
+DESCRIPTION:Prova: 24/01/2027\nBanca: Selecon\n10 questões grátis de legislação específica.\nConfira o edital e as retificações da banca.\nhttps://araujo19con.github.io/questaodiaria/gcm-sao-goncalo/
+URL:https://araujo19con.github.io/questaodiaria/gcm-sao-goncalo/
+END:VEVENT
+BEGIN:VEVENT
+UID:cfo-pmerj-2027-02-20@araujo19con.github.io
+DTSTAMP:20261217T022000Z
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+SUMMARY:Prova — CFO PMERJ 2027
+DESCRIPTION:Prova: 20/02/2027 (objetiva)\nBanca: Cesgranrio\nresumo grátis de legislação específica.\nConfira o edital e as retificações da banca.\nhttps://araujo19con.github.io/questaodiaria/cfo-pmerj/
+URL:https://araujo19con.github.io/questaodiaria/cfo-pmerj/
+END:VEVENT
+BEGIN:VEVENT
+UID:camara-santa-helena-2027-02-21@araujo19con.github.io
+DTSTAMP:20261217T022000Z
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+SUMMARY:Prova — Câmara Municipal de Santa Helena de Goiás/GO
+LOCATION:Santa Helena de Goiás/GO
+DESCRIPTION:Prova: 21/02/2027\nBanca: ITAME\n10 questões grátis de legislação específica.\nConfira o edital e as retificações da banca.\nhttps://araujo19con.github.io/questaodiaria/camara-santa-helena/
+URL:https://araujo19con.github.io/questaodiaria/camara-santa-helena/
+END:VEVENT
+BEGIN:VEVENT
+UID:militares-pe-2027-02-21@araujo19con.github.io
+DTSTAMP:20261217T022000Z
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+SUMMARY:Prova — Polícia Militar e Corpo de Bombeiros Militar de Pernambuco
+LOCATION:Recife/PE
+DESCRIPTION:Prova: 21/02/2027 (PM) e 28/02/2027 (CBM)\nBanca: Instituto AOCP\n10 questões grátis de legislação específica.\nConfira o edital e as retificações da banca.\nhttps://araujo19con.github.io/questaodiaria/militares-pe/
+URL:https://araujo19con.github.io/questaodiaria/militares-pe/
+END:VEVENT
+BEGIN:VEVENT
+UID:camara-cachoeiro-de-itapemirim-2027-02-28@araujo19con.github.io
+DTSTAMP:20261217T022000Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:Prova — Câmara Municipal de Cachoeiro de Itapemirim/ES
+LOCATION:Cachoeiro de Itapemirim/ES
+DESCRIPTION:Prova: 28/02/2027\nBanca: Instituto ACCESS\n10 questões grátis de legislação específica.\nConfira o edital e as retificações da banca.\nhttps://araujo19con.github.io/questaodiaria/camara-cachoeiro-de-itapemirim/
+URL:https://araujo19con.github.io/questaodiaria/camara-cachoeiro-de-itapemirim/
+END:VEVENT
+BEGIN:VEVENT
+UID:camara-santa-rita-do-sapucai-2027-02-28@araujo19con.github.io
+DTSTAMP:20261217T022000Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:Prova — Câmara Municipal de Santa Rita do Sapucaí/MG
+LOCATION:Santa Rita do Sapucaí/MG
+DESCRIPTION:Prova: 28/02/2027\nConfira o edital e as retificações da banca.\nhttps://araujo19con.github.io/questaodiaria/camara-santa-rita-do-sapucai/
+URL:https://araujo19con.github.io/questaodiaria/camara-santa-rita-do-sapucai/
+END:VEVENT
+BEGIN:VEVENT
+UID:pc-pe-legislacao-estadual-2027-03-07@araujo19con.github.io
+DTSTAMP:20261217T022000Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+SUMMARY:Prova — Legislação Estadual PC-PE 2027
+LOCATION:Pernambuco
+DESCRIPTION:Prova: 07/03/2027 e 14/03/2027\nBanca: Cebraspe\nresumo grátis de legislação específica.\nConfira o edital e as retificações da banca.\nhttps://araujo19con.github.io/questaodiaria/pc-pe-legislacao-estadual/
+URL:https://araujo19con.github.io/questaodiaria/pc-pe-legislacao-estadual/
+END:VEVENT
+BEGIN:VEVENT
+UID:campo-limpo-goias-2027-03-14@araujo19con.github.io
+DTSTAMP:20261217T022000Z
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
+SUMMARY:Prova — Prefeitura e Câmara Municipal de Campo Limpo de Goiás/GO
+LOCATION:Campo Limpo de Goiás/GO
+DESCRIPTION:Prova: 14/03/2027\nBanca: ITAME\n10 questões grátis de legislação específica.\nConfira o edital e as retificações da banca.\nhttps://araujo19con.github.io/questaodiaria/campo-limpo-goias/
+URL:https://araujo19con.github.io/questaodiaria/campo-limpo-goias/
+END:VEVENT
+BEGIN:VEVENT
+UID:tjsp-oficial-justica-2027-03-14@araujo19con.github.io
+DTSTAMP:20261217T022000Z
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
+SUMMARY:Prova — TJSP Oficial de Justiça
+DESCRIPTION:Prova: 14/03/2027\nBanca: Vunesp\nresumo grátis de legislação específica.\nConfira o edital e as retificações da banca.\nhttps://araujo19con.github.io/questaodiaria/tjsp-oficial-justica/
+URL:https://araujo19con.github.io/questaodiaria/tjsp-oficial-justica/
+END:VEVENT
+END:VCALENDAR

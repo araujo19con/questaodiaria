@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<OpenSearchDescription xmlns="http://a9.com/-/spec/opensearch/1.1/">
+<ShortName>Questão Diária</ShortName>
+<Description>Buscar legislação e questões para concursos no Questão Diária Concursos</Description>
+<InputEncoding>UTF-8</InputEncoding>
+<Image width="32" height="32" type="image/png">https://araujo19con.github.io/questaodiaria/img/favicon-32.png</Image>
+<Url type="text/html" method="get" template="https://www.google.com/search?q=site:araujo19con.github.io/questaodiaria+{searchTerms}"/>
+</OpenSearchDescription>

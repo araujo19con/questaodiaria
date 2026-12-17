@@ -116,3 +116,9 @@ Disallow: /d/
 User-agent: ICC-Crawler
 Allow: /
 Disallow: /d/
+Sitemap: https://araujo19con.github.io/questaodiaria/sitemap-index.xml
+Sitemap: https://araujo19con.github.io/questaodiaria/sitemap-prioridade.xml
+Sitemap: https://araujo19con.github.io/questaodiaria/sitemap-perenes.xml
+Sitemap: https://araujo19con.github.io/questaodiaria/sitemap-sazonais.xml
+Sitemap: https://araujo19con.github.io/questaodiaria/sitemap-internacional.xml
+Sitemap: https://araujo19con.github.io/questaodiaria/sitemap-arquivo.xml

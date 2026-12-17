@@ -185,6 +185,16 @@ DESCRIPTION:Prova: 24/01/2027\nBanca: Selecon\n10 questões grátis de legislaç
 URL:https://araujo19con.github.io/questaodiaria/gcm-sao-goncalo/
 END:VEVENT
 BEGIN:VEVENT
+UID:prefeitura-chapeco-2027-02-14@araujo19con.github.io
+DTSTAMP:20261217T022000Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:Prova — Prefeitura de Chapecó/SC
+LOCATION:Chapecó/SC
+DESCRIPTION:Prova: 14/02/2027\nBanca: Instituto Objetiva\nresumo grátis de legislação específica.\nConfira o edital e as retificações da banca.\nhttps://araujo19con.github.io/questaodiaria/prefeitura-chapeco/
+URL:https://araujo19con.github.io/questaodiaria/prefeitura-chapeco/
+END:VEVENT
+BEGIN:VEVENT
 UID:cfo-pmerj-2027-02-20@araujo19con.github.io
 DTSTAMP:20261217T022000Z
 DTSTART;VALUE=DATE:20270220
@@ -214,6 +224,16 @@ DESCRIPTION:Prova: 21/02/2027 (PM) e 28/02/2027 (CBM)\nBanca: Instituto AOCP\n10
 URL:https://araujo19con.github.io/questaodiaria/militares-pe/
 END:VEVENT
 BEGIN:VEVENT
+UID:nova-mamore-2027-02-21@araujo19con.github.io
+DTSTAMP:20261217T022000Z
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+SUMMARY:Prova — Nova Mamoré/RO
+LOCATION:Nova Mamoré/RO
+DESCRIPTION:Prova: 21/02/2027\nBanca: IBGP\nresumo grátis de legislação específica.\nConfira o edital e as retificações da banca.\nhttps://araujo19con.github.io/questaodiaria/nova-mamore/
+URL:https://araujo19con.github.io/questaodiaria/nova-mamore/
+END:VEVENT
+BEGIN:VEVENT
 UID:camara-cachoeiro-de-itapemirim-2027-02-28@araujo19con.github.io
 DTSTAMP:20261217T022000Z
 DTSTART;VALUE=DATE:20270228
@@ -232,6 +252,26 @@ SUMMARY:Prova — Câmara Municipal de Santa Rita do Sapucaí/MG
 LOCATION:Santa Rita do Sapucaí/MG
 DESCRIPTION:Prova: 28/02/2027\nConfira o edital e as retificações da banca.\nhttps://araujo19con.github.io/questaodiaria/camara-santa-rita-do-sapucai/
 URL:https://araujo19con.github.io/questaodiaria/camara-santa-rita-do-sapucai/
+END:VEVENT
+BEGIN:VEVENT
+UID:camara-taboao-da-serra-2027-02-28@araujo19con.github.io
+DTSTAMP:20261217T022000Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:Prova — Câmara de Taboão da Serra/SP
+LOCATION:Taboão da Serra/SP
+DESCRIPTION:Prova: 28/02/2027\nresumo grátis de legislação específica.\nConfira o edital e as retificações da banca.\nhttps://araujo19con.github.io/questaodiaria/camara-taboao-da-serra/
+URL:https://araujo19con.github.io/questaodiaria/camara-taboao-da-serra/
+END:VEVENT
+BEGIN:VEVENT
+UID:gcm-balneario-camboriu-2027-02-28@araujo19con.github.io
+DTSTAMP:20261217T022000Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:Prova — GCM Balneário Camboriú/SC
+LOCATION:Balneário Camboriú/SC
+DESCRIPTION:Prova: 28/02/2027\nBanca: FURB\nresumo grátis de legislação específica.\nConfira o edital e as retificações da banca.\nhttps://araujo19con.github.io/questaodiaria/gcm-balneario-camboriu/
+URL:https://araujo19con.github.io/questaodiaria/gcm-balneario-camboriu/
 END:VEVENT
 BEGIN:VEVENT
 UID:pc-pe-legislacao-estadual-2027-03-07@araujo19con.github.io
@@ -261,5 +301,65 @@ DTEND;VALUE=DATE:20270315
 SUMMARY:Prova — TJSP Oficial de Justiça
 DESCRIPTION:Prova: 14/03/2027\nBanca: Vunesp\nresumo grátis de legislação específica.\nConfira o edital e as retificações da banca.\nhttps://araujo19con.github.io/questaodiaria/tjsp-oficial-justica/
 URL:https://araujo19con.github.io/questaodiaria/tjsp-oficial-justica/
+END:VEVENT
+BEGIN:VEVENT
+UID:camara-itaperuna-2027-03-21@araujo19con.github.io
+DTSTAMP:20261217T022000Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:Prova — Câmara de Itaperuna/RJ
+LOCATION:Itaperuna/RJ
+DESCRIPTION:Prova: 21/03/2027\nBanca: Instituto Ação\nresumo grátis de legislação específica.\nConfira o edital e as retificações da banca.\nhttps://araujo19con.github.io/questaodiaria/camara-itaperuna/
+URL:https://araujo19con.github.io/questaodiaria/camara-itaperuna/
+END:VEVENT
+BEGIN:VEVENT
+UID:camara-sertaozinho-2027-03-21@araujo19con.github.io
+DTSTAMP:20261217T022000Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:Prova — Câmara de Sertãozinho/SP
+LOCATION:Sertãozinho/SP
+DESCRIPTION:Prova: 21/03/2027\nBanca: Vunesp\nresumo grátis de legislação específica.\nConfira o edital e as retificações da banca.\nhttps://araujo19con.github.io/questaodiaria/camara-sertaozinho/
+URL:https://araujo19con.github.io/questaodiaria/camara-sertaozinho/
+END:VEVENT
+BEGIN:VEVENT
+UID:gcm-campinas-2027-03-21@araujo19con.github.io
+DTSTAMP:20261217T022000Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:Prova — GCM Campinas/SP
+LOCATION:Campinas/SP
+DESCRIPTION:Prova: 21/03/2027\nBanca: Vunesp\nresumo grátis de legislação específica.\nConfira o edital e as retificações da banca.\nhttps://araujo19con.github.io/questaodiaria/gcm-campinas/
+URL:https://araujo19con.github.io/questaodiaria/gcm-campinas/
+END:VEVENT
+BEGIN:VEVENT
+UID:prefeitura-sao-jose-dos-pinhais-2027-04-04@araujo19con.github.io
+DTSTAMP:20261217T022000Z
+DTSTART;VALUE=DATE:20270404
+DTEND;VALUE=DATE:20270405
+SUMMARY:Prova — São José dos Pinhais/PR
+LOCATION:São José dos Pinhais/PR
+DESCRIPTION:Prova: 04/04/2027\nBanca: AOCP\nresumo grátis de legislação específica.\nConfira o edital e as retificações da banca.\nhttps://araujo19con.github.io/questaodiaria/prefeitura-sao-jose-dos-pinhais/
+URL:https://araujo19con.github.io/questaodiaria/prefeitura-sao-jose-dos-pinhais/
+END:VEVENT
+BEGIN:VEVENT
+UID:gcm-parnaiba-2027-04-11@araujo19con.github.io
+DTSTAMP:20261217T022000Z
+DTSTART;VALUE=DATE:20270411
+DTEND;VALUE=DATE:20270412
+SUMMARY:Prova — GCM Parnaíba/PI
+LOCATION:Parnaíba/PI
+DESCRIPTION:Prova: 11/04/2027\nBanca: IGEDUC\nresumo grátis de legislação específica.\nConfira o edital e as retificações da banca.\nhttps://araujo19con.github.io/questaodiaria/gcm-parnaiba/
+URL:https://araujo19con.github.io/questaodiaria/gcm-parnaiba/
+END:VEVENT
+BEGIN:VEVENT
+UID:prefeitura-extrema-2027-04-18@araujo19con.github.io
+DTSTAMP:20261217T022000Z
+DTSTART;VALUE=DATE:20270418
+DTEND;VALUE=DATE:20270419
+SUMMARY:Prova — Prefeitura de Extrema/MG
+LOCATION:Extrema/MG
+DESCRIPTION:Prova: 18/04/2027 e 25/04/2027\nBanca: Consulplan\nresumo grátis de legislação específica.\nConfira o edital e as retificações da banca.\nhttps://araujo19con.github.io/questaodiaria/prefeitura-extrema/
+URL:https://araujo19con.github.io/questaodiaria/prefeitura-extrema/
 END:VEVENT
 END:VCALENDAR

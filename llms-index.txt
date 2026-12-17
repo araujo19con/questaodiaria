@@ -39,7 +39,7 @@ Feeds: https://araujo19con.github.io/questaodiaria/feed.xml · https://araujo19c
 - [Tribunal Regional do Trabalho da 8ª Região (PA/AP)](https://araujo19con.github.io/questaodiaria/trt8/): prova 17/01/2027, Belém/PA, banca FCC, 10 questões grátis.
 - [Câmara Municipal de Serranos/MG](https://araujo19con.github.io/questaodiaria/camara-serranos/data-da-prova/): prova 17/01/2027, Serranos/MG.
 - [Câmara Municipal de São Francisco do Sul/SC](https://araujo19con.github.io/questaodiaria/camara-sao-francisco-do-sul/): prova 24/01/2027, São Francisco do Sul/SC, banca FURB, 10 questões grátis.
-- [Guarda Civil Municipal de Angra dos Reis/RJ](https://araujo19con.github.io/questaodiaria/gcm-angra-dos-reis/): prova 24/01/2027, Angra dos Reis/RJ, banca IDIB, amostra em PDF.
+- [Guarda Civil Municipal de Angra dos Reis/RJ](https://araujo19con.github.io/questaodiaria/gcm-angra-dos-reis/): prova 31/01/2027, Angra dos Reis/RJ, banca IDIB, amostra em PDF.
 - [Guarda Municipal de Marabá/PA](https://araujo19con.github.io/questaodiaria/gcm-maraba/): prova 24/01/2027, Marabá/PA, banca Fadesp, 10 questões grátis.
 - [Guarda Civil Municipal de São Gonçalo/RJ](https://araujo19con.github.io/questaodiaria/gcm-sao-goncalo/): prova 24/01/2027, São Gonçalo/RJ, banca Selecon, 10 questões grátis.
 - [Prefeitura de Chapecó/SC](https://araujo19con.github.io/questaodiaria/prefeitura-chapeco/): prova 14/02/2027, Chapecó/SC, banca Instituto Objetiva, resumo grátis.

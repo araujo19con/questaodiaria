@@ -1,7 +1,17 @@
-/* Questao Diaria: UTM -> sck Hotmart por canal.
-   Convencao: ~/workspace/questao-diaria/distribuicao/04-utm-sck-por-canal.md
+/* Questao Diaria: analytics (GoatCounter) + UTM -> sck Hotmart por canal.
+   Convencao sck: distribuicao/04-utm-sck-por-canal.md
    sck={canal}_{slug}_{id_conteudo}  ex.: yt_camara-tupaciguara_t1
-   Sem UTM reconhecida, nao mexe em nada: o sck fixo da pagina (site_...) vale. */
+   Sem UTM reconhecida, nao mexe no sck fixo da pagina (site_...).
+
+   Analytics: garante o snippet do GoatCounter em toda pagina que carrega
+   este arquivo (paginas novas/internacionais incluidas), sem duplicar
+   pageview onde o snippet ja esta no HTML. Eventos:
+     clique-comprar/<HOTLINK>@<pathname>   (formato historico)
+     clique-cupom/<CODIGO>@<pathname>      (cupom no link/texto/data-cupom)
+     clique-order-bump/<HOTLINK>@<pathname> (simulado/order bump/compre junto)
+     clique-amostra@<pathname>             (amostra/resumo gratis)
+   Em paginas com handler inline antigo, clique-comprar nao duplica:
+   este arquivo so emite clique-comprar quando foi ele que injetou o snippet. */
 (function () {
   'use strict';
   var CANAIS = {
@@ -21,6 +31,52 @@
     if (/\.html?$/.test(slug)) slug = 'home';
     return limpo(slug, 60) || 'home';
   }
+
+  /* ---------- GoatCounter: snippet garantido, sem duplicar ---------- */
+  var injetouSnippet = false;
+  function garantirGoatCounter() {
+    if (document.querySelector('script[data-goatcounter]')) return;
+    var s = document.createElement('script');
+    s.async = true;
+    s.setAttribute('data-goatcounter', 'https://questaodiaria.goatcounter.com/count');
+    s.src = 'https://gc.zgo.at/count.js';
+    (document.head || document.documentElement).appendChild(s);
+    injetouSnippet = true;
+  }
+  garantirGoatCounter();
+
+  function evento(path, title) {
+    if (!window.goatcounter || !window.goatcounter.count) return;
+    try { window.goatcounter.count({ path: path, title: title, event: true }); } catch (e) {}
+  }
+  function cupomDoLink(a) {
+    var bruto = (a.getAttribute('data-cupom') || '') + ' ' + (a.href || '') +
+      ' ' + (a.textContent || '');
+    var m = bruto.toUpperCase().match(/\b(RETAFINAL20|LANCAMENTO20|[A-Z]{4,}\d{2})\b/);
+    return m ? m[1] : null;
+  }
+  document.addEventListener('click', function (ev) {
+    var a = ev.target && ev.target.closest ? ev.target.closest('a[href]') : null;
+    if (!a) return;
+    var href = a.href || '';
+    var texto = (a.textContent || '').toLowerCase();
+    var hot = href.match(/hotmart\.com\/([A-Z0-9]+)/);
+    if (hot) {
+      if (injetouSnippet) {
+        evento('clique-comprar/' + hot[1] + '@' + location.pathname, 'Clique Comprar');
+      }
+      var cupom = cupomDoLink(a);
+      if (cupom) evento('clique-cupom/' + cupom + '@' + location.pathname, 'Clique Cupom');
+      if (a.hasAttribute('data-order-bump') ||
+          /simulado|order bump|compre junto|leve tambem|leve também/.test(texto)) {
+        evento('clique-order-bump/' + hot[1] + '@' + location.pathname, 'Clique Order Bump');
+      }
+    } else if (/amostra|resumo-gratis|resumo gratis/.test(href + ' ' + texto)) {
+      evento('clique-amostra@' + location.pathname, 'Clique Amostra');
+    }
+  }, true);
+
+  /* ---------- UTM -> sck ---------- */
   function montarSck() {
     var q = new URLSearchParams(location.search);
     var source = limpo(q.get('utm_source'), 30);
@@ -32,7 +88,6 @@
              base: canal + '_' + slugDaPagina() + '_' + id };
   }
   function varianteAtual(sckAtual, slug) {
-    // Preserva sufixo de posicao ja existente: site_<slug>_barra -> _barra
     if (!sckAtual) return '';
     var m = String(sckAtual).match(new RegExp('^site_' + slug.replace(/-/g, '\\-') + '(_.+)$'));
     return m ? limpo(m[1].slice(1), 30).replace(/^/, '_') : '';
@@ -47,7 +102,6 @@
         a.href = u.toString();
       } catch (e) { /* link invalido: nao quebra a pagina */ }
     });
-    // Propaga UTM para links internos: hub/resumo -> pagina do concurso mantem a origem.
     document.querySelectorAll('a[href]').forEach(function (a) {
       try {
         var u = new URL(a.href, location.href);
@@ -66,4 +120,5 @@
   } else { aplicar(); }
   document.addEventListener('click', function () { aplicar(); }, true);
   window.__qdAplicarSck = aplicar;
+  window.__qdEvento = evento;
 })();

@@ -8,7 +8,7 @@ Sitemap: https://araujo19con.github.io/questaodiaria/sitemap.xml · Imagens: htt
 Feeds: https://araujo19con.github.io/questaodiaria/feed.xml · https://araujo19con.github.io/questaodiaria/feed-provas.xml · https://araujo19con.github.io/questaodiaria/rss.xml
 
 ## Hubs
-- [Índice completo](https://araujo19con.github.io/questaodiaria/indice/): todas as 992 páginas agrupadas por concurso e tema.
+- [Índice completo](https://araujo19con.github.io/questaodiaria/indice/): todas as 995 páginas agrupadas por concurso e tema.
 - [Calendário de provas](https://araujo19con.github.io/questaodiaria/calendario-de-provas/): próximas provas de dezembro de 2026 a abril de 2027, com banca, cidade, questões grátis e arquivo .ics.
 - [Calendário de provas 2027 detalhado](https://araujo19con.github.io/questaodiaria/calendario-de-provas-concursos-2027/)
 - [Novidades](https://araujo19con.github.io/questaodiaria/novidades/): páginas mais recentes.

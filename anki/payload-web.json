@@ -1,0 +1,640 @@
+[
+ {
+  "deck": "Questao Diaria::Etica OAB - Amostra gratuita (25 questoes)",
+  "notes": [
+   {
+    "front": "<b>Ética OAB — Atividade privativa</b><br><br>Uma consultoria empresarial, sem nenhum advogado inscrito em seu quadro, passa a oferecer a clientes a elaboração de pareceres jurídicos e a direção de um departamento jurídico terceirizado. À luz do Estatuto da Advocacia, essa atuação:<br><br><b>A)</b> é lícita, porque parecer jurídico é atividade meramente opinativa e não vincula o cliente que o recebe.<br><b>B)</b> constitui exercício de atividade privativa de advocacia por pessoas não inscritas na OAB.<br><b>C)</b> só se torna irregular se a consultoria também postular em nome dos clientes perante o Poder Judiciário.<br><b>D)</b> é lícita se a empresa estiver registrada na Junta Comercial e indicar um responsável técnico pelo setor.",
+    "back": "<b>Gabarito: B</b><br><br>O art. 1º do Estatuto reserva à advocacia não só a postulação judicial (inciso I), mas também a consultoria, a assessoria e a direção jurídicas (inciso II). Parecer e direção de departamento jurídico caem exatamente no inciso II. A alternativa A erra ao tratar o parecer como atividade livre: opinativo ele é, mas continua privativo. A C troca a regra pela metade — a postulação é apenas uma das atividades reservadas. A D confunde registro empresarial com habilitação profissional: Junta Comercial não supre inscrição na OAB, e o Regulamento Geral, art. 4º, trata a prática de atos privativos por não inscrito como exercício ilegal da profissão. Pegadinha: quem só lembra do inciso I marca a C.",
+    "tags": [
+     "etica-oab",
+     "questao-diaria"
+    ]
+   },
+   {
+    "front": "<b>Ética OAB — Habeas corpus</b><br><br>Um cidadão sem inscrição na OAB impetra, em favor de um vizinho preso, habeas corpus perante o tribunal competente. Sobre essa impetração, é correto afirmar que:<br><br><b>A)</b> é nula, salvo se a urgência for afirmada e a procuração de advogado for juntada em 15 dias.<br><b>B)</b> depende de visto de advogado inscrito para ser conhecida pelo tribunal competente.<br><b>C)</b> só é admitida se o impetrante for estagiário inscrito nos dois últimos anos do curso.<br><b>D)</b> não é atividade privativa de advocacia e pode ser impetrado por qualquer pessoa.",
+    "back": "<b>Gabarito: D</b><br><br>O art. 1º, § 1º, do Estatuto exclui expressamente a impetração de habeas corpus das atividades privativas. A alternativa A importa, sem cabimento, a regra da atuação urgente sem procuração (art. 5º, § 1º), que pressupõe um advogado atuando. A B inventa um visto que a lei exige para atos constitutivos de pessoas jurídicas (art. 1º, § 2º), não para habeas corpus. A C restringe a exceção ao estagiário, quando ela vale para qualquer pessoa, inclusive em favor de terceiro. Pegadinha clássica: a banca coloca a exceção do § 1º ao lado de regras verdadeiras de outros artigos para ver se você mistura os institutos.",
+    "tags": [
+     "etica-oab",
+     "questao-diaria"
+    ]
+   },
+   {
+    "front": "<b>Ética OAB — Visto em atos constitutivos</b><br><br>Sócios de uma sociedade limitada de médio porte pretendem registrar o contrato social sem o visto de advogado, alegando que o contador já revisou o documento. A consequência prevista no Estatuto é:<br><br><b>A)</b> nulidade, ressalvadas as microempresas e empresas de pequeno porte, dispensadas do visto.<br><b>B)</b> mera irregularidade formal, sanável a qualquer tempo com a assinatura posterior do contador.<br><b>C)</b> nulidade apenas das cláusulas de arbitragem e de limitação de responsabilidade dos sócios.<br><b>D)</b> validade plena, desde que um dos sócios seja advogado, ainda que não tenha visado o ato.",
+    "back": "<b>Gabarito: A</b><br><br>Pelo art. 1º, § 2º, do Estatuto, atos e contratos constitutivos de pessoas jurídicas só são admitidos a registro quando visados por advogado, sob pena de nulidade, salvo microempresa e empresa de pequeno porte. A B rebaixa a sanção para irregularidade sanável e ainda troca o sujeito: quem visa é o advogado, não o contador. A C inventa nulidade parcial de cláusulas específicas, que a lei não prevê. A D confunde ser sócio advogado com visar o ato: o visto exige constatação efetiva do cumprimento das exigências legais (Regulamento Geral, art. 2º), não a simples presença de um advogado no quadro social. Pegadinha: a exceção da ME/EPP é o detalhe que separa a A das demais.",
+    "tags": [
+     "etica-oab",
+     "questao-diaria"
+    ]
+   },
+   {
+    "front": "<b>Ética OAB — Nulidade de atos</b><br><br>Advogado suspenso disciplinarmente continua assinando petições em processos de antigos clientes durante o período da suspensão. Os atos privativos por ele praticados nesse período são:<br><br><b>A)</b> válidos nos processos antigos e nulos apenas nos contratos de honorários firmados após a suspensão.<br><b>B)</b> anuláveis a pedido da parte contrária, formulado em 15 dias úteis da ciência do ato praticado.<br><b>C)</b> nulos, como os atos privativos praticados por pessoa não inscrita ou impedida na OAB.<br><b>D)</b> válidos se ratificados pelo cliente e comunicados ao Conselho Seccional em até 10 dias.",
+    "back": "<b>Gabarito: C</b><br><br>O art. 4º do Estatuto declara nulos os atos privativos praticados por pessoa não inscrita, e o parágrafo único estende a nulidade aos atos de profissional impedido (no âmbito do impedimento), suspenso, licenciado ou que passe a exercer atividade incompatível. A A cria uma distinção entre clientes antigos e novos que não existe: suspenso, não advoga para ninguém. A B troca nulidade por anulabilidade e inventa prazo de impugnação — os 15 dias úteis são dos processos da OAB (art. 69), não daqui. A D aposta em ratificação, que não sana nulidade prevista em lei. Pegadinha: &quot;anulação a pedido da parte&quot; soa processual, mas o Estatuto fala em nulidade, sem depender de provocação.",
+    "tags": [
+     "etica-oab",
+     "questao-diaria"
+    ]
+   },
+   {
+    "front": "<b>Ética OAB — Atuação sem procuração</b><br><br>Em plantão judiciário, advogada afirma urgência e pratica ato processual em favor de cliente ainda sem procuração nos autos. Segundo o Estatuto, ela se obriga a apresentar a procuração no prazo de:<br><br><b>A)</b> 5 dias, prorrogáveis por igual período mediante justificativa apresentada ao juiz da causa.<br><b>B)</b> 10 dias, prorrogáveis por igual período, contados da prática do ato urgente no plantão.<br><b>C)</b> 30 dias, sem possibilidade de prorrogação, ainda que persista a urgência alegada.<br><b>D)</b> 15 dias, prorrogáveis por igual período, contados da prática do ato urgente.",
+    "back": "<b>Gabarito: D</b><br><br>Art. 5º, § 1º, do Estatuto: afirmando urgência, o advogado pode atuar sem procuração, obrigando-se a apresentá-la em 15 dias, prorrogáveis por igual período. A B traz o número mais tentador da prova: 10 dias é o prazo para continuar representando o cliente após a renúncia ao mandato (art. 5º, § 3º), não para juntar a procuração. A A e a C apenas trocam o número e a regra de prorrogação. Pegadinha: os dois prazos moram no mesmo artigo. Se a questão fala em urgência sem procuração, é 15 + 15; se fala em renúncia, é 10.",
+    "tags": [
+     "etica-oab",
+     "questao-diaria"
+    ]
+   },
+   {
+    "front": "<b>Ética OAB — Ausência de hierarquia</b><br><br>Em audiência, o juiz determina que o advogado se sente e só se manifeste quando autorizado, afirmando que, na sala, ele é subordinado ao magistrado. A conduta e a afirmação, à luz do Estatuto:<br><br><b>A)</b> são corretas, pois quem preside a audiência exerce poder hierárquico sobre todos os presentes na sala.<br><b>B)</b> são incorretas, pois não há hierarquia entre advogados, magistrados e membros do Ministério Público.<br><b>C)</b> seriam incorretas apenas se o advogado fosse defensor público ou procurador de ente estatal no exercício do cargo.<br><b>D)</b> são corretas quanto ao uso da palavra, mas incorretas ao negar o direito de sustentação oral.",
+    "back": "<b>Gabarito: B</b><br><br>O art. 6º do Estatuto é direto: não há hierarquia nem subordinação entre advogados, magistrados e membros do Ministério Público, devendo todos tratar-se com consideração e respeito recíprocos. A A confunde presidir a audiência — organizar os trabalhos e manter a ordem — com superioridade funcional sobre o advogado. A C restringe a regra a defensores e procuradores, quando ela protege qualquer advogado. A D tenta um meio-termo que a lei não faz: o problema não é só a sustentação oral, é a própria ideia de subordinação. Pegadinha: &quot;o juiz preside&quot; é verdade, mas não gera a consequência que a alternativa A tira disso.",
+    "tags": [
+     "etica-oab",
+     "questao-diaria"
+    ]
+   },
+   {
+    "front": "<b>Ética OAB — Prerrogativa: cliente preso</b><br><br>Advogado procura comunicar-se, pessoal e reservadamente, com cliente preso em estabelecimento prisional, mesmo estando o cliente incomunicável por decisão fundamentada. A administração do presídio nega o acesso. A negativa:<br><br><b>A)</b> viola prerrogativa profissional, ainda que não haja procuração e o cliente esteja incomunicável.<br><b>B)</b> é lícita enquanto durar a incomunicabilidade decretada, que alcança também a comunicação reservada com o advogado.<br><b>C)</b> só seria ilícita se já houvesse procuração juntada aos autos do processo criminal em curso.<br><b>D)</b> é lícita nos primeiros 10 dias da prisão, período em que prevalece o sigilo da investigação criminal em curso.",
+    "back": "<b>Gabarito: A</b><br><br>O art. 7º, III, do Estatuto garante ao advogado comunicar-se com seus clientes, pessoal e reservadamente, mesmo sem procuração, quando presos, detidos ou recolhidos em estabelecimentos civis ou militares, ainda que considerados incomunicáveis. A B inverte a regra: a incomunicabilidade é justamente a hipótese que o inciso menciona para proteger o acesso. A C exige procuração que o texto dispensa expressamente. A D inventa um prazo de 10 dias — número que aparece em outros artigos (renúncia, autos findos), mas não aqui. Pegadinha: prerrogativa protege o cliente e a defesa, não é favor da administração prisional.",
+    "tags": [
+     "etica-oab",
+     "questao-diaria"
+    ]
+   },
+   {
+    "front": "<b>Ética OAB — Inviolabilidade do escritório</b><br><br>Autoridade policial pretende ingressar no escritório de advocacia e apreender arquivos de clientes com base apenas em ordem verbal de delegado, sem mandado judicial. Segundo o Estatuto, a busca e apreensão em escritório de advocacia:<br><br><b>A)</b> pode ocorrer por ordem do delegado, desde que acompanhada por representante da OAB.<br><b>B)</b> exige mandado judicial, que pode autorizar a apreensão de documentos de todos os clientes.<br><b>C)</b> dispensa mandado se o cliente investigado autorizar por escrito o ingresso da polícia.<br><b>D)</b> exige mandado judicial específico e pormenorizado, com representante da OAB, sem alcançar clientes não investigados.",
+    "back": "<b>Gabarito: D</b><br><br>O art. 7º, II, do Estatuto, na redação da Lei 11.767/2008, declara invioláveis o escritório, os arquivos, os dados e a correspondência do advogado; a quebra depende de mandado judicial específico e pormenorizado, com acompanhamento de representante da OAB, e não pode alcançar documentos de clientes que não sejam objeto da investigação. A A troca o juiz pelo delegado — ordem verbal de autoridade policial não basta, com ou sem representante. A B acerta o mandado, mas erra o alcance: mandado genérico para devassar a clientela inteira é o que a lei veda. A C aposta na autorização de um cliente, que não dispõe do sigilo dos demais. Pegadinha: cada distrator mantém um pedaço da regra e quebra outro.",
+    "tags": [
+     "etica-oab",
+     "questao-diaria"
+    ]
+   },
+   {
+    "front": "<b>Ética OAB — Prisão do advogado</b><br><br>Advogado é acusado de crime afiançável relacionado ao exercício profissional e a autoridade pretende prendê-lo em flagrante sem comunicar a OAB. Conforme o Estatuto:<br><br><b>A)</b> a prisão é regular, bastando comunicar o Conselho Seccional nas 24 horas seguintes ao flagrante.<br><b>B)</b> o advogado não pode ser preso em flagrante em nenhuma hipótese ligada à profissão.<br><b>C)</b> só cabe flagrante, por motivo do exercício da profissão, em crime inafiançável, com representante da OAB, sob pena de nulidade.<br><b>D)</b> a prisão depende de autorização prévia do Conselho Federal, ouvido o Tribunal de Ética e Disciplina.",
+    "back": "<b>Gabarito: C</b><br><br>Pelo art. 7º, § 3º, do Estatuto, o advogado somente pode ser preso em flagrante, por motivo de exercício da profissão, em caso de crime inafiançável, observado o inciso IV (presença de representante da OAB), sob pena de nulidade. Como o crime do enunciado é afiançável, o flagrante não cabe. A A reduz a prerrogativa a uma comunicação posterior, que não substitui a presença do representante nem afasta o requisito da inafiançabilidade. A B exagera no sentido contrário: em crime inafiançável, o flagrante é possível. A D troca o órgão e inventa autorização prévia que não existe. Pegadinha: e antes do trânsito em julgado, o recolhimento é em sala de Estado-Maior ou, na falta, prisão domiciliar (art. 7º, V).",
+    "tags": [
+     "etica-oab",
+     "questao-diaria"
+    ]
+   },
+   {
+    "front": "<b>Ética OAB — Imunidade profissional</b><br><br>Em petição, advogado afirma, com base em documentos dos autos, que a testemunha da parte contrária faltou com a verdade. A testemunha pretende processá-lo por injúria e difamação pelas manifestações no processo. À luz do Estatuto:<br><br><b>A)</b> as manifestações no exercício da atividade não constituem injúria ou difamação puníveis, sem prejuízo de sanção disciplinar por excessos.<br><b>B)</b> a imunidade alcança injúria, difamação e desacato, nos termos literais do art. 7º, § 2º, do Estatuto.<br><b>C)</b> só há imunidade nas manifestações orais em audiência, não nas peças escritas juntadas aos autos.<br><b>D)</b> a imunidade depende de o juiz da causa reconhecer, antes, que não houve excesso do advogado.",
+    "back": "<b>Gabarito: A</b><br><br>O art. 7º, § 2º, do Estatuto dispõe que não constituem injúria ou difamação puníveis as manifestações do advogado, no exercício de sua atividade, em juízo ou fora dele, sem prejuízo das sanções disciplinares por excessos. A B é a armadilha mais bem montada: o texto legal ainda traz a expressão &quot;ou desacato&quot;, mas o STF a declarou inconstitucional na ADI 1127 — imunidade não alcança desacato. A C restringe a proteção à fala em audiência, quando ela cobre também a petição escrita. A D condiciona a imunidade a um reconhecimento judicial prévio que a lei não exige; excesso se apura depois, na via disciplinar. Pegadinha: decorar a letra da lei sem a decisão do STF derruba exatamente na B.",
+    "tags": [
+     "etica-oab",
+     "questao-diaria"
+    ]
+   },
+   {
+    "front": "<b>Ética OAB — Requisitos de inscrição</b><br><br>Bacharel em Direito aprovado no Exame de Ordem, mas que exerce cargo incompatível com a advocacia, requer inscrição como advogado mantendo o cargo. O pedido deve ser:<br><br><b>A)</b> deferido, porque a aprovação no Exame de Ordem comprova a aptidão profissional do bacharel em Direito.<br><b>B)</b> deferido com anotação de impedimento parcial, limitada às causas do órgão em que ele trabalha e de suas autarquias vinculadas.<br><b>C)</b> deferido se ele prestar compromisso de não advogar contra o órgão ao qual está vinculado.<br><b>D)</b> indeferido enquanto persistir a incompatibilidade, pois os requisitos do art. 8º são cumulativos.",
+    "back": "<b>Gabarito: D</b><br><br>O art. 8º do Estatuto lista requisitos cumulativos para a inscrição: capacidade civil, diploma de graduação em Direito, título de eleitor e quitação do serviço militar (se brasileiro), aprovação no Exame de Ordem, não exercer atividade incompatível, idoneidade moral e compromisso perante o Conselho. Faltando um, não inscreve. A A isola a aprovação no exame como se bastasse. A B e a C tentam converter incompatibilidade em impedimento parcial, com anotação ou compromisso — mas impedimento (art. 30) pressupõe alguém já inscrito que só não atua em certas causas; quem é incompatível (art. 28) nem se inscreve. Pegadinha: incompatibilidade é total e barra a porta de entrada; impedimento é parcial e só fecha algumas causas.",
+    "tags": [
+     "etica-oab",
+     "questao-diaria"
+    ]
+   },
+   {
+    "front": "<b>Ética OAB — Inscrição de estagiário</b><br><br>Estudante de Direito dos dois últimos anos do curso, admitido em estágio profissional, pretende inscrever-se no quadro de estagiários da OAB. Sobre essa inscrição, é correto afirmar que:<br><br><b>A)</b> exige aprovação prévia no Exame de Ordem, dispensada apenas para quem já concluiu o curso.<br><b>B)</b> é admitida aos alunos dos dois últimos anos, e os atos isolados do Regulamento Geral são praticados sob responsabilidade do advogado.<br><b>C)</b> autoriza o estagiário a assinar sozinho petições iniciais, desde que o cliente consinta por escrito.<br><b>D)</b> dispensa a admissão em estágio profissional, bastando comprovar a matrícula regular na faculdade.",
+    "back": "<b>Gabarito: B</b><br><br>O art. 9º do Estatuto admite a inscrição de estagiário aos alunos dos dois últimos anos do curso de Direito (e ao bacharel que não exerça atividade incompatível), desde que admitidos em estágio profissional. Os atos privativos são, em regra, subscritos em conjunto com advogado; isoladamente, o estagiário só pratica os atos listados no Regulamento Geral, art. 29, § 1º (retirar e devolver autos, obter certidões, assinar petição de juntada etc.), sob responsabilidade do advogado. A A antecipa o Exame de Ordem, que é requisito de advogado, não de estagiário. A C amplia a habilitação além do rol legal — consentimento do cliente não supre habilitação. A D apaga o estágio, que é requisito expresso. Pegadinha: &quot;dois últimos anos&quot; e &quot;sob responsabilidade do advogado&quot; são as duas travas da questão.",
+    "tags": [
+     "etica-oab",
+     "questao-diaria"
+    ]
+   },
+   {
+    "front": "<b>Ética OAB — Inscrição suplementar</b><br><br>Advogada com inscrição principal em um Estado passa a atuar habitualmente em outro, patrocinando 8 causas por ano na nova Seccional, sem pedir inscrição suplementar. Segundo o Estatuto:<br><br><b>A)</b> nada há de irregular, pois a inscrição principal habilita ao exercício em todo o território nacional.<br><b>B)</b> deve transferir a inscrição principal para a Seccional da nova causa a cada atuação fora do Estado.<br><b>C)</b> deve promover inscrição suplementar onde exerce habitualmente a profissão, assim considerada a atuação em mais de 5 causas por ano.<br><b>D)</b> só precisaria de inscrição suplementar a partir de 10 causas anuais na outra Seccional.",
+    "back": "<b>Gabarito: C</b><br><br>O art. 10, § 2º, do Estatuto exige inscrição suplementar nos Conselhos Seccionais em que o advogado passar a exercer habitualmente a profissão, considerando-se habitual a intervenção judicial que exceder 5 causas por ano. Com 8 causas, passou do limite. A A confunde liberdade de exercício em todo o país (art. 7º, I) com dispensa de inscrição suplementar: atuar eventualmente é livre, atuar habitualmente exige a suplementar. A B troca suplementar por transferência, que é para mudança de domicílio profissional (art. 10, caput). A D dobra o número — 10 é prazo de renúncia e de autos findos, não limite de causas. Pegadinha: o gatilho é &quot;mais de 5&quot;, ou seja, a sexta causa já conta como habitual.",
+    "tags": [
+     "etica-oab",
+     "questao-diaria"
+    ]
+   },
+   {
+    "front": "<b>Ética OAB — Cancelamento e licenciamento</b><br><br>Advogado já inscrito na OAB assume cargo incompatível apenas temporariamente, por 1 ano, e pretende afastar-se da advocacia nesse período sem perder a inscrição. A medida adequada é:<br><br><b>A)</b> o cancelamento da inscrição, com novo pedido quando o cargo temporário terminar.<br><b>B)</b> a suspensão disciplinar voluntária, requerida ao Tribunal de Ética e Disciplina da Seccional do domicílio profissional.<br><b>C)</b> o licenciamento, cabível quando o profissional passa a exercer, em caráter temporário, atividade incompatível.<br><b>D)</b> a inscrição suplementar na Seccional do órgão em que exercerá o cargo durante esse período.",
+    "back": "<b>Gabarito: C</b><br><br>O art. 12 do Estatuto prevê o licenciamento, entre outras hipóteses, para quem passar a exercer, em caráter temporário, atividade incompatível com a advocacia — além do pedido por motivo justificado e da doença mental considerada curável. A A usa o instituto das hipóteses definitivas: cancelamento (art. 11) cabe por pedido, incompatibilidade definitiva, perda de requisito, falecimento ou exclusão. A B mistura afastamento voluntário com sanção: suspensão é punição disciplinar, não licença. A D traz a inscrição suplementar, que serve para atuar habitualmente em outra Seccional, não para se afastar. Pegadinha: temporário pede licenciamento; definitivo pede cancelamento. A palavra &quot;temporariamente&quot; do enunciado é a chave.",
+    "tags": [
+     "etica-oab",
+     "questao-diaria"
+    ]
+   },
+   {
+    "front": "<b>Ética OAB — Incompatibilidades</b><br><br>Qual das seguintes pessoas está, em regra, incompatível com o exercício da advocacia, mesmo em causa própria?<br><br><b>A)</b> Advogado que também leciona disciplinas jurídicas em curso de graduação em Direito.<br><b>B)</b> Magistrado em atividade, mesmo em causa própria.<br><b>C)</b> Servidor público aposentado, sem outro vínculo ou cargo incompatível com a advocacia.<br><b>D)</b> Sócio de sociedade de advogados regularmente registrada no Conselho Seccional competente.",
+    "back": "<b>Gabarito: B</b><br><br>O art. 28 do Estatuto lista as incompatibilidades, que são totais — nem em causa própria: chefes do Poder Executivo, membros da Mesa do Legislativo, magistrados, membros do Ministério Público e dos Tribunais de Contas, militares da ativa, policiais, ocupantes de cargos de direção em órgãos da Administração Pública e gerentes de instituições financeiras, entre outros. A A erra porque docência, por si, não está no rol; o § 2º só exclui do inciso III quem não tem poder de decisão relevante sobre interesses de terceiros e a administração acadêmica ligada ao magistério jurídico. A C erra porque aposentadoria, sem outro vínculo, não incompatibiliza. A D descreve situação regular de exercício. Pegadinha: policiais e militares da ativa seguem incompatíveis mesmo em causa própria — os §§ 3º e 4º do art. 28, incluídos pela Lei 14.365/2022, foram declarados inconstitucionais na ADI 7227.",
+    "tags": [
+     "etica-oab",
+     "questao-diaria"
+    ]
+   },
+   {
+    "front": "<b>Ética OAB — Impedimentos</b><br><br>Analista de autarquia federal, sem cargo de direção, pretende advogar em causas particulares contra a própria autarquia que o remunera. Segundo o Estatuto, ele:<br><br><b>A)</b> é incompatível com a advocacia e não pode advogar em nenhuma causa, nem em causa própria.<br><b>B)</b> pode advogar livremente, inclusive contra a autarquia, desde que fora do horário de expediente.<br><b>C)</b> só pode advogar em causa própria, ficando impedido de representar terceiros em qualquer matéria.<br><b>D)</b> está impedido de advogar contra a Fazenda que o remunera, mas pode atuar nas demais causas.",
+    "back": "<b>Gabarito: D</b><br><br>O art. 30, I, do Estatuto impede os servidores da Administração direta, indireta e fundacional de advogar contra a Fazenda Pública que os remunere ou à qual seja vinculada a entidade empregadora. É impedimento parcial: fora dessas causas, ele advoga normalmente. A A transforma impedimento em incompatibilidade total, que é o regime do art. 28, reservado a cargos como magistrado, policial e direção de órgão público — analista sem direção não está lá. A B ignora o impedimento e inventa uma exceção de horário que não existe. A C restringe demais: a limitação é só contra a Fazenda que o remunera, não contra todos os terceiros. Pegadinha: docentes de cursos jurídicos são excepcionados desse impedimento (art. 30, parágrafo único) — mas o enunciado fala de analista, não de professor.",
+    "tags": [
+     "etica-oab",
+     "questao-diaria"
+    ]
+   },
+   {
+    "front": "<b>Ética OAB — Advogado empregado: jornada</b><br><br>Advogado empregado de empresa privada cumpre jornada de 8 horas diárias e 40 semanais e, com frequência, trabalha 2 horas além disso sem receber adicional. À luz do Estatuto:<br><br><b>A)</b> a jornada está dentro do limite legal de 8h diárias e 40h semanais, e a hora excedente exige adicional mínimo de 100%.<br><b>B)</b> a jornada é ilegal, pois o limite continua sendo de 4 horas diárias e 20 semanais, salvo dedicação exclusiva.<br><b>C)</b> a jornada máxima é de 6 horas diárias e 30 semanais, como ocorre com outras categorias profissionais.<br><b>D)</b> a jornada é regular, mas a hora extra do advogado segue o adicional geral de 50% da CLT.",
+    "back": "<b>Gabarito: A</b><br><br>O art. 20 do Estatuto, na redação da Lei 14.365/2022, fixa a jornada do advogado empregado que presta serviço para empresas em até 8 horas diárias contínuas e 40 semanais; a hora excedente é remunerada com adicional não inferior a 100% (§ 2º), e o trabalho das 20h às 5h tem adicional noturno de 25% (§ 3º). A B reproduz a regra antiga — 4h/20h, salvo acordo, convenção coletiva ou dedicação exclusiva — revogada em 2022; é o distrator mais perigoso para quem estudou por material desatualizado. A C importa jornada de outra categoria. A D acerta a jornada e erra o percentual, trocando os 100% do Estatuto pelos 50% gerais da CLT. Pegadinha: emprego não retira a isenção técnica nem a independência do advogado (art. 18).",
+    "tags": [
+     "etica-oab",
+     "questao-diaria"
+    ]
+   },
+   {
+    "front": "<b>Ética OAB — Honorários de sucumbência do empregado</b><br><br>Advogada empregada vence demanda para seu empregador e a sentença fixa honorários de sucumbência. Sem acordo escrito em contrário, esses honorários:<br><br><b>A)</b> pertencem ao empregador, que já remunera a advogada pelo salário mensal ajustado.<br><b>B)</b> são divididos em partes iguais entre empregador e advogada, por força de lei.<br><b>C)</b> pertencem à advogada empregada, podendo ser partilhados se houver acordo.<br><b>D)</b> devem ser recolhidos à Caixa de Assistência dos Advogados da Seccional competente.",
+    "back": "<b>Gabarito: C</b><br><br>O art. 21 do Estatuto dispõe que, nas causas em que for parte o empregador, os honorários de sucumbência são devidos aos advogados empregados, admitida a partilha mediante acordo (parágrafo único). Sem acordo, ficam integralmente com a advogada — o que combina com a regra geral de que a sucumbência pertence ao advogado (art. 23). A A trata a sucumbência como se fosse do cliente-empregador, justamente o que a lei afasta. A B inventa uma divisão legal meio a meio: partilha só por acordo, e no percentual que ele definir. A D desvia os valores para a Caixa de Assistência, órgão da OAB sem qualquer direito sobre honorários do caso. Pegadinha: salário paga o trabalho; sucumbência é verba do advogado.",
+    "tags": [
+     "etica-oab",
+     "questao-diaria"
+    ]
+   },
+   {
+    "front": "<b>Ética OAB — Sociedade de advogados</b><br><br>Dois advogados pretendem constituir sociedade com nome fantasia &quot;LexPrime Soluções Empresariais Ltda.&quot;, admitindo um contador como sócio e objeto de consultoria empresarial ampla. O projeto:<br><br><b>A)</b> é válido se registrado na Junta Comercial do Estado da sede e no cadastro nacional de pessoas jurídicas.<br><b>B)</b> viola o Estatuto: vedados nome fantasia e forma mercantil, sócios apenas advogados e registro no Conselho Seccional.<br><b>C)</b> só é inválido pelo uso da expressão &quot;Ltda.&quot;, sendo livres o nome fantasia e o sócio contador minoritário.<br><b>D)</b> é válido se o contador detiver minoria das quotas e a sociedade se registrar no Conselho Seccional.",
+    "back": "<b>Gabarito: B</b><br><br>Pelos arts. 15 a 17 do Estatuto, advogados podem reunir-se em sociedade simples de prestação de serviços de advocacia (inclusive unipessoal), com personalidade jurídica após registro no Conselho Seccional; a razão social deve conter o nome de ao menos um sócio responsável, vedados nome fantasia e forma mercantil, e os sócios são apenas advogados. O projeto erra em tudo: nome fantasia, forma mercantil, sócio não advogado e objeto estranho à advocacia. A A troca o registro na Seccional pelo da Junta Comercial. A C e a D salvam pedaços do projeto com condições — minoria do contador, registro — que não curam os vícios. Pegadinha: sócio não integra mais de uma sociedade na mesma Seccional, e os sócios respondem subsidiária e ilimitadamente pelos danos aos clientes (art. 17).",
+    "tags": [
+     "etica-oab",
+     "questao-diaria"
+    ]
+   },
+   {
+    "front": "<b>Ética OAB — Tipos de honorários</b><br><br>Cliente sem contrato escrito de honorários vence a demanda e surge disputa sobre quanto pagar ao advogado. Segundo o Estatuto, os honorários podem ser:<br><br><b>A)</b> convencionados, arbitrados ou de sucumbência; no arbitramento, nunca inferiores aos da tabela da Seccional.<br><b>B)</b> apenas os de sucumbência, quando não houver contrato escrito firmado entre as partes.<br><b>C)</b> sempre os da tabela da Seccional, que funciona como valor fixo obrigatório no arbitramento judicial dos honorários.<br><b>D)</b> convencionados, por arbitramento judicial e de sucumbência, observados no arbitramento os parâmetros do CPC.",
+    "back": "<b>Gabarito: D</b><br><br>O art. 22 do Estatuto prevê honorários convencionados, fixados por arbitramento judicial e de sucumbência. Na falta de estipulação ou acordo, o arbitramento fixa remuneração compatível com o trabalho e o valor econômico da questão, observados obrigatoriamente os parâmetros do art. 85 do CPC (art. 22, § 2º, redação da Lei 14.365/2022). A A e a C repetem, de formas diferentes, a redação revogada que atrelava o arbitramento ao piso da tabela da Seccional — hoje a tabela importa para outra coisa: o parâmetro contra honorários aviltantes (Código de Ética, art. 48, § 6º). A B apaga o arbitramento justamente na hipótese em que ele é necessário, a falta de contrato. Pegadinha: honorários têm natureza alimentar (art. 22, § 9º), mas isso não transforma tabela em piso de arbitramento.",
+    "tags": [
+     "etica-oab",
+     "questao-diaria"
+    ]
+   },
+   {
+    "front": "<b>Ética OAB — Prescrição de honorários</b><br><br>Sentença transitou em julgado em 2020 fixando honorários. Em 2026, sem qualquer causa interruptiva, o advogado ajuíza ação de cobrança dos honorários. À luz do Estatuto, a pretensão:<br><br><b>A)</b> prescreve em 5 anos contados do trânsito em julgado — em tese, portanto, já prescrita.<br><b>B)</b> prescreve em 3 anos contados do trânsito em julgado da decisão que fixou os honorários.<br><b>C)</b> prescreve em 10 anos contados da ultimação do serviço prestado ao cliente na causa patrocinada.<br><b>D)</b> é imprescritível, por se tratar de verba de natureza alimentar devida ao advogado.",
+    "back": "<b>Gabarito: A</b><br><br>O art. 25 do Estatuto fixa em 5 anos a prescrição da ação de cobrança de honorários, contados, conforme o caso, do vencimento do contrato, do trânsito em julgado da decisão que os fixar, da ultimação do serviço, da desistência ou transação, ou da renúncia ou revogação do mandato. De 2020 a 2026, sem interrupção, o prazo se esgotou. A B encurta para 3 anos, prazo comum em outras pretensões civis, mas não nesta. A C dobra para 10, importando o prazo geral do Código Civil. A D confunde natureza alimentar — que dá privilégio em concurso de credores (art. 22, § 9º) — com imprescritibilidade, que a lei não concede. Pegadinha: contrato e sentença que fixa honorários são títulos executivos (art. 24), mas título executivo também prescreve.",
+    "tags": [
+     "etica-oab",
+     "questao-diaria"
+    ]
+   },
+   {
+    "front": "<b>Ética OAB — Acordo sem o advogado</b><br><br>Cliente e parte contrária celebram acordo encerrando o processo e estipulam que &quot;nenhum honorário será devido&quot;, sem aquiescência do advogado do cliente. Esse acordo:<br><br><b>A)</b> não prejudica os honorários do advogado, convencionados ou de sucumbência, sem a aquiescência dele.<br><b>B)</b> extingue os honorários convencionados e os de sucumbência, pois o cliente é o titular do direito discutido.<br><b>C)</b> prejudica apenas os honorários de sucumbência, preservados os convencionados em contrato.<br><b>D)</b> prejudica apenas os honorários convencionados, preservados os de sucumbência fixados em sentença pelo juiz da causa.",
+    "back": "<b>Gabarito: A</b><br><br>O art. 24, § 4º, do Estatuto é expresso: o acordo feito pelo cliente e a parte contrária, salvo aquiescência do advogado, não lhe prejudica os honorários, quer os convencionados, quer os concedidos por sentença. A B entrega ao cliente um poder que ele não tem: dispor de verba que pertence ao advogado. A C e a D são o mesmo erro com os sinais trocados — cada uma salva um tipo de honorário e sacrifica o outro, quando a lei protege os dois. Pegadinha: a banca adora esse par de alternativas espelhadas; se você não lembra se a proteção alcança convencionados ou sucumbência, a resposta é que alcança ambos.",
+    "tags": [
+     "etica-oab",
+     "questao-diaria"
+    ]
+   },
+   {
+    "front": "<b>Ética OAB — Renúncia ao mandato</b><br><br>Advogado renuncia ao mandato por dificuldades insuperáveis com o cliente e, no dia seguinte à notificação, abandona totalmente a causa, sem substituto. Essa conduta:<br><br><b>A)</b> é regular, pois a renúncia produz efeito imediato a partir da notificação feita ao cliente.<br><b>B)</b> só é irregular se houver prazo processual em curso no momento do abandono da causa.<br><b>C)</b> é regular se o advogado mencionar o motivo da renúncia na notificação enviada ao cliente.<br><b>D)</b> configura infração: deve continuar por 10 dias após a notificação, salvo substituição, e renunciar sem mencionar o motivo.",
+    "back": "<b>Gabarito: D</b><br><br>Pelo art. 5º, § 3º, do Estatuto, o advogado que renunciar ao mandato continuará, durante os 10 dias seguintes à notificação, a representar o mandante, salvo se for substituído antes; abandonar a causa antes desse prazo é infração do art. 34, XI. E o Código de Ética, art. 16, manda renunciar sem menção do motivo. A A antecipa o efeito da renúncia e ignora o período de transição que protege o cliente. A B condiciona a infração à existência de prazo em curso, condição que a lei não põe. A C inverte a regra do motivo: mencionar a razão da renúncia é justamente o que não se deve fazer. Pegadinha: 10 dias aqui, 15 + 15 na procuração urgente — os dois prazos do art. 5º vivem sendo trocados.",
+    "tags": [
+     "etica-oab",
+     "questao-diaria"
+    ]
+   },
+   {
+    "front": "<b>Ética OAB — Substabelecimento</b><br><br>Advogada substabelece o mandato sem reserva de poderes a colega, sem dar ciência ao cliente, alegando que substabelecimento é ato pessoal do advogado da causa. Segundo o Código de Ética:<br><br><b>A)</b> está correta: todo substabelecimento, com ou sem reserva, é ato pessoal e dispensa ciência do cliente.<br><b>B)</b> o substabelecimento sem reserva exige prévio e inequívoco conhecimento do cliente; o com reserva é ato pessoal.<br><b>C)</b> o substabelecimento sem reserva exige apenas comunicação posterior ao cliente, em 15 dias úteis contados do ato praticado.<br><b>D)</b> o substabelecimento com reserva exige prévio conhecimento do cliente; o sem reserva é ato pessoal.",
+    "back": "<b>Gabarito: B</b><br><br>O art. 26 do Código de Ética distingue: o substabelecimento com reserva de poderes é ato pessoal do advogado da causa; o sem reserva exige prévio e inequívoco conhecimento do cliente (§ 1º), e os honorários do substabelecido com reserva devem ser ajustados previamente com o substabelecente (§ 2º). Faz sentido: sem reserva, o advogado sai da causa e o cliente passa a ser representado por outra pessoa. A A apaga a distinção. A C troca conhecimento prévio por comunicação posterior e ainda importa os 15 dias úteis dos processos da OAB. A D inverte os dois regimes, que é a troca clássica dessa questão. Pegadinha: quem sai da causa não decide sozinho; quem fica, decide.",
+    "tags": [
+     "etica-oab",
+     "questao-diaria"
+    ]
+   },
+   {
+    "front": "<b>Ética OAB — Sigilo profissional</b><br><br>Cliente confessa ao advogado, em reunião reservada, fato comprometedor sem relação direta com a causa. Meses depois, o advogado comenta o fato em roda social, alegando que o cliente nunca pediu reserva. A conduta:<br><br><b>A)</b> é lícita, porque o dever de sigilo só nasce quando o cliente pede reserva expressamente.<br><b>B)</b> só violaria o sigilo se o fato comentado fosse objeto da demanda patrocinada pelo advogado.<br><b>C)</b> viola o sigilo, que é de ordem pública, independe de pedido e cobre fatos conhecidos no exercício da profissão.<br><b>D)</b> é lícita porque o dever de sigilo se extingue com o encerramento do mandato do cliente.",
+    "back": "<b>Gabarito: C</b><br><br>Os arts. 35 e 36 do Código de Ética impõem o dever de guardar sigilo dos fatos de que o advogado tenha conhecimento no exercício da profissão, inclusive em funções na OAB; o sigilo é de ordem pública, independe de solicitação de reserva, e as comunicações entre advogado e cliente presumem-se confidenciais. A A condiciona o sigilo a um pedido que a lei dispensa. A B restringe a proteção ao objeto da demanda, quando ela cobre o que foi conhecido no exercício profissional, ainda que lateral à causa. A D põe prazo de validade no sigilo: ele sobrevive ao fim do mandato. Violar sigilo sem justa causa é infração do art. 34, VII, do Estatuto. Pegadinha: &quot;ele não pediu segredo&quot; nunca é defesa.",
+    "tags": [
+     "etica-oab",
+     "questao-diaria"
+    ]
+   },
+   {
+    "front": "Quer as 50 questões comentadas + resumo esquematizado de Ética OAB?",
+    "back": "Material completo da Questão Diária: https://araujo19con.github.io/questaodiaria/etica-oab/?utm_source=anki&utm_medium=deck-gratuito&utm_campaign=etica-oab&sck=anki_etica-oab-isca — resumo por temas recorrentes, mapa infração→sanção, quadro de prazos e 50 questões originais comentadas com o artigo de cada resposta. Sem promessa de aprovação.",
+    "tags": [
+     "etica-oab"
+    ]
+   }
+  ]
+ },
+ {
+  "deck": "Questão Diária::Constituição Federal — Concursos Municipais (amostra gratuita)",
+  "notes": [
+   {
+    "front": "Ao fixar os subsídios dos vereadores, a Câmara precisa respeitar o limite do art. 29, VII, da CF/88 para o total da despesa com a remuneração dos vereadores. Esse total não pode ultrapassar: A) 5% da receita do município, limite para a remuneração dos vereadores. B) 70% da receita da Câmara, limite para a folha de pagamento da Casa. C) 7% da receita municipal, limite da despesa total do Legislativo local. D) 75% do subsídio dos deputados estaduais, teto do vereador individual.",
+    "back": "Gabarito: A. O total da despesa com a remuneração dos vereadores não pode ultrapassar 5% da receita do município (art. 29, VII). Os outros percentuais existem, mas medem outra coisa: 70% é o limite da folha de pagamento da Câmara sobre a receita da própria Câmara (art. 29-A, § 1º); 7% é o limite da despesa total do Legislativo em municípios de até 100.000 habitantes (art. 29-A, I); e 75% é o teto do subsídio individual do vereador em municípios com mais de 500.000 habitantes, em relação ao deputado estadual (art. 29, VI). A banca não inventa número: ela troca a base de cálculo.",
+    "tags": [
+     "constituicao-federal",
+     "questao-diaria"
+    ]
+   },
+   {
+    "front": "A Câmara Municipal está fechando o orçamento e precisa conferir o limite de gasto com folha de pagamento previsto no art. 29-A, § 1º, da CF/88. A Câmara não gastará mais de: A) 5% da receita do município com a remuneração total dos vereadores. B) 6% da receita corrente líquida com o pessoal do Legislativo local. C) 60% da receita corrente líquida com o pessoal de todo o município. D) 70% de sua receita com folha, incluído o subsídio dos vereadores.",
+    "back": "Gabarito: D. A Câmara não gastará mais de 70% de sua receita com folha de pagamento, incluído o gasto com o subsídio de seus vereadores (art. 29-A, § 1º), e desrespeitar esse limite é crime de responsabilidade do presidente da Câmara (§ 3º). Os distratores são limites vizinhos: 5% da receita do município é o teto da remuneração dos vereadores (art. 29, VII); 60% da receita corrente líquida é o limite municipal de despesa com pessoal, repartido em 54% para o Executivo e 6% para o Legislativo (art. 169 e Lei de Responsabilidade Fiscal). Antes de marcar, pergunte: percentual de quê, gasto com o quê?",
+    "tags": [
+     "constituicao-federal",
+     "questao-diaria"
+    ]
+   },
+   {
+    "front": "Gostou da revisão? O material completo de Constituição Federal para Concursos Municipais (resumo esquematizado + 50 questões comentadas) está na Questão Diária.",
+    "back": "Acesse: https://araujo19con.github.io/questaodiaria/constituicao-concursos-municipais/?utm_source=anki&utm_medium=deck-gratuito&utm_campaign=constituicao-municipais&sck=anki_constituicao-municipais-isca — questões originais a partir da lei, material independente, sem garantia de aprovação.",
+    "tags": [
+     "constituicao-federal",
+     "questao-diaria"
+    ]
+   },
+   {
+    "front": "Uma lei municipal cria um programa de atendimento a famílias em situação de rua e, na justificativa, invoca um fundamento da República Federativa do Brasil previsto no art. 1º da CF/88. Esse fundamento é: A) a defesa da paz nas relações internacionais do país. B) a dignidade da pessoa humana, fundamento do art. 1º, III. C) a concessão de asilo político a perseguidos estrangeiros. D) a solução pacífica dos conflitos entre Estados soberanos.",
+    "back": "Gabarito: B. O art. 1º lista soberania, cidadania, dignidade da pessoa humana, valores sociais do trabalho e da livre iniciativa e pluralismo político (SO-CI-DI-VA-PLU). A pegadinha é clássica: defesa da paz, asilo político e solução pacífica de conflitos soam como \"fundamentos\", mas estão no art. 4º, que trata das relações internacionais. Se a alternativa fala de outro país ou de conflito externo, quase sempre é art. 4º, não art. 1º.",
+    "tags": [
+     "constituicao-federal",
+     "questao-diaria"
+    ]
+   },
+   {
+    "front": "Um morador quer contestar judicialmente uma multa aplicada pela prefeitura e procura o fórum perguntando onde fica o \"juiz municipal\". A resposta correta é que: A) o juiz municipal funciona junto à Câmara, que julga as causas locais do município. B) o prefeito acumula a função jurisdicional nas causas de menor valor. C) não há Poder Judiciário municipal; a causa vai à Justiça estadual ou federal. D) o Tribunal de Contas do Estado julga, em primeira instância, a multa.",
+    "back": "Gabarito: C. O art. 2º fala dos Poderes da União (Legislativo, Executivo e Judiciário). No município, a estrutura tem só Executivo (prefeito) e Legislativo (Câmara); a função jurisdicional é exercida pela Justiça estadual ou federal, conforme a matéria. Tribunal de Contas fiscaliza contas e atos de gestão, não julga a multa do cidadão como um juiz de primeira instância. Quem marca Câmara ou prefeito está confundindo fiscalização política com jurisdição.",
+    "tags": [
+     "constituicao-federal",
+     "questao-diaria"
+    ]
+   },
+   {
+    "front": "No plano de governo, um candidato a prefeito promete alinhar as políticas locais a um objetivo fundamental da República, nos termos do art. 3º da CF/88. Assinale a alternativa que traz um desses objetivos. A) Conceder asilo político a estrangeiros perseguidos em seu país. B) Garantir o desenvolvimento nacional, objetivo do art. 3º, II. C) Assegurar a livre associação sindical dos servidores municipais. D) Instituir imposto sobre serviços de qualquer natureza no município.",
+    "back": "Gabarito: B. Os objetivos do art. 3º são quatro verbos: construir uma sociedade livre, justa e solidária; garantir o desenvolvimento nacional; erradicar a pobreza e reduzir desigualdades; promover o bem de todos sem preconceitos. Asilo político é princípio das relações internacionais (art. 4º, X), associação sindical está no art. 8º e o ISS é competência tributária do art. 156, III. A banca mistura artigos vizinhos; o antídoto é decorar os quatro verbos do art. 3º.",
+    "tags": [
+     "constituicao-federal",
+     "questao-diaria"
+    ]
+   },
+   {
+    "front": "Um fiscal municipal, para cobrar IPTU atrasado, quer entrar à noite na casa do contribuinte, sem consentimento e sem ordem judicial, alegando que se trata de fiscalização de rotina. Diante do art. 5º, XI, da CF/88, ele: A) pode entrar, porque a cobrança de tributo dispensa ordem judicial. B) pode entrar, desde que acompanhado de outro servidor municipal. C) não pode entrar: sem consentimento, só nas hipóteses constitucionais. D) não pode entrar à noite, mas pode fazê-lo de dia sem ordem judicial.",
+    "back": "Gabarito: C. A casa é asilo inviolável: sem consentimento do morador, só se entra em flagrante delito, desastre, para prestar socorro ou, durante o dia, por determinação judicial (art. 5º, XI). Repare nas duas trocas que a banca faz: a alternativa D acerta o \"durante o dia\", mas apaga a ordem judicial; as alternativas A e B inventam exceções (tributo, testemunha) que a Constituição não prevê. Fiscalização de rotina, por si só, não autoriza a entrada.",
+    "tags": [
+     "constituicao-federal",
+     "questao-diaria"
+    ]
+   },
+   {
+    "front": "Uma associação de bairro avisa a prefeitura de que fará uma manifestação pacífica, sem armas, na praça central. A prefeitura responde que o ato só ocorrerá se houver autorização prévia, que poderá ser negada por conveniência. Segundo o art. 5º, XVI, a prefeitura está: A) errada: a reunião independe de autorização, bastando o prévio aviso. B) certa: reunião em local público sempre depende de autorização prévia. C) certa: o aviso prévio e a autorização são exigências equivalentes. D) errada: reunião pacífica dispensa tanto autorização quanto aviso.",
+    "back": "Gabarito: A. O art. 5º, XVI, garante reunião pacífica, sem armas, em locais abertos ao público, independentemente de autorização, exigido apenas prévio aviso à autoridade competente — e desde que não frustre outra reunião antes convocada para o mesmo local. A pegadinha mora em duas direções: transformar aviso em autorização (alternativas B e C) ou apagar o aviso (alternativa D). Aviso serve para a autoridade se organizar, não para ela permitir ou proibir.",
+    "tags": [
+     "constituicao-federal",
+     "questao-diaria"
+    ]
+   },
+   {
+    "front": "Durante uma abordagem, um agente municipal mantém um manifestante detido por horas, sem flagrante delito e sem ordem judicial, impedindo-o de deixar o local. O remédio constitucional cabível para proteger a liberdade de locomoção dele é: A) o mandado de segurança, por proteger direito líquido e certo. B) o habeas data, por assegurar acesso a dados em banco público. C) a ação popular, por anular ato lesivo ao patrimônio público. D) o habeas corpus, contra coação ilegal à liberdade de locomoção.",
+    "back": "Gabarito: D. O habeas corpus protege quem sofre ou está ameaçado de sofrer violência ou coação em sua liberdade de locomoção, por ilegalidade ou abuso de poder (art. 5º, LXVIII). As outras alternativas descrevem remédios reais, mas de outra função: mandado de segurança protege direito líquido e certo não amparado por habeas corpus ou habeas data (LXIX); habeas data trata de informações pessoais em registros públicos (LXXII); ação popular ataca ato lesivo ao patrimônio público, à moralidade, ao meio ambiente e ao patrimônio histórico-cultural (LXXIII). A pergunta-chave é: o que está em jogo é ir e vir? Então é habeas corpus.",
+    "tags": [
+     "constituicao-federal",
+     "questao-diaria"
+    ]
+   },
+   {
+    "front": "Um cidadão descobre que a prefeitura assinou um contrato superfaturado e quer anulá-lo judicialmente, em nome próprio, por lesão ao patrimônio público e à moralidade administrativa. Ele pode propor: A) ação popular, pois qualquer cidadão é parte legítima para isso. B) ação direta de inconstitucionalidade perante o Supremo Tribunal. C) ação declaratória de constitucionalidade do contrato questionado. D) mandado de segurança coletivo, por meio de associação recém-criada.",
+    "back": "Gabarito: A. A ação popular é o instrumento do cidadão para anular ato lesivo ao patrimônio público, à moralidade administrativa, ao meio ambiente e ao patrimônio histórico e cultural, com isenção de custas e de ônus da sucumbência, salvo má-fé (art. 5º, LXXIII). ADI e ADC têm legitimados taxativos no art. 103 — cidadão comum, prefeito e Câmara Municipal não estão na lista. E o mandado de segurança coletivo, quando impetrado por associação, exige que ela esteja legalmente constituída e em funcionamento há pelo menos um ano (art. 5º, LXX, \"b\"); \"recém-criada\" é o detalhe que derruba a alternativa D.",
+    "tags": [
+     "constituicao-federal",
+     "questao-diaria"
+    ]
+   },
+   {
+    "front": "A secretaria municipal de assistência social monta um cartaz com direitos sociais do art. 6º da CF/88. Assinale a alternativa que NÃO traz direitos sociais desse artigo. A) Educação, saúde e moradia, previstos expressamente no art. 6º. B) Propriedade privada, herança e livre iniciativa econômica. C) Alimentação, trabalho e transporte, previstos no art. 6º. D) Lazer, segurança e previdência social, previstos no art. 6º.",
+    "back": "Gabarito: B. O art. 6º lista educação, saúde, alimentação, trabalho, moradia, transporte, lazer, segurança, previdência social, proteção à maternidade e à infância e assistência aos desamparados. Propriedade e herança são direitos individuais do art. 5º (incisos XXII e XXX), e livre iniciativa aparece como fundamento da República no art. 1º, IV, ao lado dos valores sociais do trabalho. Em questão de \"exceto\", confira item por item: um único item fora da lista já torna a alternativa a resposta.",
+    "tags": [
+     "constituicao-federal",
+     "questao-diaria"
+    ]
+   },
+   {
+    "front": "Em janeiro de 2028, uma empresa questiona qual é a jornada normal máxima de trabalho prevista no art. 7º, XIII, da CF/88, na redação da EC 141/2026. A resposta é: A) 8 horas diárias e 44 semanais, como no texto anterior à emenda. B) 8 horas diárias e 42 semanais, limite da regra de transição. C) 8 horas diárias e 40 semanais, facultadas compensação e redução. D) 6 horas diárias e 36 semanais, para qualquer jornada de trabalho.",
+    "back": "Gabarito: C. A EC 141/2026 reduziu a jornada normal para 8 horas diárias e 40 semanais, facultadas a compensação de horários e a redução da jornada mediante acordo ou convenção coletiva. O detalhe que a banca explora é a transição: de 16/12/2026 a 15/12/2027 vale o limite de 42 horas semanais, e as 40 horas só valem a partir de 16/12/2027, sem redução salarial. Por isso a alternativa B estaria certa em 2027, mas não em janeiro de 2028; a A traz a regra antiga, de 44 horas; e a D confunde com a jornada de 6 horas dos turnos ininterruptos de revezamento (art. 7º, XIV). Confira sempre a data de corte do seu edital: se ele é anterior à emenda, a banca pode cobrar a regra antiga.",
+    "tags": [
+     "constituicao-federal",
+     "questao-diaria"
+    ]
+   },
+   {
+    "front": "Trabalhadores da limpeza urbana de um município decidem entrar em greve. Sobre o direito de greve do art. 9º da CF/88, é correto afirmar que: A) a greve só pode começar depois de autorização do prefeito local. B) trabalhadores de serviços essenciais são proibidos de fazer greve. C) cabe aos trabalhadores decidir a oportunidade e os interesses da greve. D) abusos cometidos durante a greve não geram qualquer responsabilidade.",
+    "back": "Gabarito: C. O art. 9º, caput, assegura o direito de greve e atribui aos trabalhadores decidir sobre a oportunidade de exercê-lo e sobre os interesses que devam defender por meio dele. Serviço essencial não significa greve proibida: o § 1º manda a lei definir os serviços ou atividades essenciais e dispor sobre o atendimento das necessidades inadiáveis da comunidade. E o § 2º sujeita os responsáveis por abusos às penas da lei — por isso a alternativa D também está errada. Autorização prévia do prefeito não existe em nenhum dos parágrafos.",
+    "tags": [
+     "constituicao-federal",
+     "questao-diaria"
+    ]
+   },
+   {
+    "front": "Dois jovens querem se candidatar nas próximas eleições municipais: um terá 19 anos na posse e quer ser vereador; o outro terá 20 anos na posse e quer ser prefeito. Quanto à idade mínima do art. 14, § 3º, VI, da CF/88: A) ambos podem, pois a idade mínima é de 18 anos para os dois cargos. B) nenhum pode, pois a idade mínima é de 21 anos para os dois cargos. C) o de 19 anos não pode ser vereador, mas o de 20 pode ser prefeito. D) o de 19 anos pode ser vereador, mas o de 20 não pode ser prefeito.",
+    "back": "Gabarito: D. A idade mínima é de 18 anos para vereador e de 21 anos para prefeito, vice-prefeito e juiz de paz (art. 14, § 3º, VI, \"c\" e \"d\"). A escada completa costuma cair: 35 anos para Presidente, Vice e Senador; 30 para Governador e Vice; 21 para Deputado Federal, Estadual e Distrital, prefeito, vice e juiz de paz; 18 para vereador. A banca gosta de trocar os degraus vizinhos — aqui, 18 e 21 —, então memorize a escada inteira, não só o cargo do seu concurso.",
+    "tags": [
+     "constituicao-federal",
+     "questao-diaria"
+    ]
+   },
+   {
+    "front": "Numa família, vão votar nas eleições municipais: a filha de 17 anos, o avô de 71 anos, a mãe analfabeta e o pai, alfabetizado, de 40 anos. Para quem o voto é facultativo, nos termos do art. 14, § 1º, da CF/88? A) Apenas para a filha de 17 anos e para o avô de 71 anos de idade. B) Apenas para a mãe analfabeta e para o pai alfabetizado de 40 anos. C) Para a filha, para o avô e para o pai, mas não para a mãe analfabeta. D) Para a filha, para o avô e para a mãe, mas não para o pai de 40 anos.",
+    "back": "Gabarito: D. O alistamento eleitoral e o voto são obrigatórios para os maiores de 18 anos e facultativos para os analfabetos, os maiores de 70 anos e os maiores de 16 e menores de 18 anos (art. 14, § 1º, I e II). O pai, alfabetizado e com 40 anos, está na faixa da obrigatoriedade. Repare que a alternativa A esquece a mãe analfabeta e a C troca mãe por pai: em questão de lista, um nome trocado invalida a alternativa inteira.",
+    "tags": [
+     "constituicao-federal",
+     "questao-diaria"
+    ]
+   },
+   {
+    "front": "Um prefeito está no segundo mandato consecutivo e, para disputar um terceiro mandato seguido no mesmo município, anuncia que renunciará seis meses antes da eleição. Diante do art. 14, §§ 5º e 6º, da CF/88: A) a renúncia resolve, pois basta afastar-se seis meses antes do pleito. B) ele pode disputar o terceiro mandato, desde que mude de partido político. C) ele não pode: a reeleição é permitida para um único período subsequente. D) ele pode, porque o limite de reeleição vale apenas para Presidente da República.",
+    "back": "Gabarito: C. Presidente, Governadores e Prefeitos podem ser reeleitos para um único período subsequente (art. 14, § 5º); terceiro mandato consecutivo, não. A renúncia até seis meses antes do pleito (§ 6º) serve para outra coisa: concorrer a outros cargos. É essa a troca que a questão faz — pegar um prazo verdadeiro e aplicá-lo à hipótese errada. Troca de partido também não contorna o limite, que é do cargo e da pessoa, não da legenda.",
+    "tags": [
+     "constituicao-federal",
+     "questao-diaria"
+    ]
+   },
+   {
+    "front": "Um consórcio intermunicipal discute, em reunião, quais são os entes da federação brasileira. Nos termos do art. 18 da CF/88, a organização político-administrativa da República compreende: A) União, Estados, Distrito Federal e Municípios, todos autônomos. B) União, Estados e Municípios, excluído o Distrito Federal dessa lista. C) União, Estados, Municípios e Territórios, todos entes autônomos. D) apenas União e Estados, pois municípios são órgãos estaduais locais.",
+    "back": "Gabarito: A. É a redação do art. 18, caput: União, Estados, Distrito Federal e Municípios, todos autônomos nos termos da Constituição. A alternativa C é a mais tentadora porque Território Federal existe no texto constitucional, mas ele integra a União (art. 18, § 2º) e não é ente federativo autônomo. E município não é órgão do Estado: tem Lei Orgânica, prefeito e Câmara próprios, ainda que sua autonomia seja exercida dentro dos limites da CF/88 e da Constituição estadual.",
+    "tags": [
+     "constituicao-federal",
+     "questao-diaria"
+    ]
+   },
+   {
+    "front": "Depois da EC 143/2026, a Câmara aprova lei municipal que cria despesa obrigatória de caráter continuado, sem estimativa de impacto orçamentário-financeiro e sem medidas de compensação, fora das exceções constitucionais. Nos termos do art. 164-B da CF/88, essa lei é: A) nula, e não pode gerar programação nem execução orçamentária. B) válida, bastando incluir a estimativa no orçamento do ano seguinte. C) válida, se tiver sido aprovada por dois terços dos vereadores. D) válida, pois a compensação só é exigida da União e dos Estados.",
+    "back": "Gabarito: A. O art. 164-B, incluído pela EC 143/2026, vale para União, Estados, DF e Municípios: proposição ou ato que crie ou aumente despesa obrigatória continuada, conceda ou amplie benefício fiscal ou implique renúncia de receita precisa de estimativa de impacto no ano de início e nos 2 seguintes e de compensação prévia ou concomitante (§§ 1º e 2º). Sem isso, fora das exceções do § 3º — valor irrelevante na LDO, renúncia estimada na LOA sem afetar as metas fiscais, despesa do art. 169, entre outras —, a norma é nula e não pode ser programada nem executada (§ 4º). A pegadinha é tripla: adiar a estimativa para o ano seguinte inverte o \"prévia ou concomitante\"; quórum qualificado não sana a falta de compensação; e o município está expresso no *caput*. Não confunda com o art. 167-A, cujo ajuste é facultativo e depende do gatilho de 95%.",
+    "tags": [
+     "constituicao-federal",
+     "questao-diaria"
+    ]
+   },
+   {
+    "front": "A Câmara Municipal aprova uma lei criando o crime de furto em feiras livres, com pena de detenção, argumentando que o tema é de interesse local. Essa lei é inconstitucional porque legislar sobre direito penal é competência: A) comum de todos os entes, mas a pena deveria ser apenas de multa. B) concorrente da União e dos Estados, cabendo ao município suplementar. C) dos Estados, que podem delegar a matéria penal aos seus municípios. D) privativa da União, nos termos do art. 22, I, da Constituição Federal.",
+    "back": "Gabarito: D. Direito civil, comercial, penal, processual, eleitoral, agrário, marítimo, aeronáutico, espacial e do trabalho são de competência legislativa privativa da União (art. 22, I). Interesse local (art. 30, I) não autoriza o município a invadir matéria privativa da União, e a suplementação do art. 30, II, vale \"no que couber\", não contra a repartição constitucional de competências. O parágrafo único do art. 22 permite que lei complementar federal autorize os Estados a legislar sobre questões específicas dessas matérias — repare: Estados, mediante lei complementar, e não municípios por lei própria. O município pode, por exemplo, disciplinar o funcionamento da feira; criar crime, não.",
+    "tags": [
+     "constituicao-federal",
+     "questao-diaria"
+    ]
+   },
+   {
+    "front": "A prefeitura se recusa a manter um programa de atendimento a pessoas com deficiência, alegando que cuidar da saúde e da assistência pública seria tarefa exclusiva da União. Essa alegação está errada porque essa é competência: A) exclusiva da União, mas executada por delegação aos municípios. B) comum da União, dos Estados, do Distrito Federal e dos Municípios. C) apenas dos Estados, cabendo ao município somente o transporte local. D) apenas dos Municípios, sem participação dos demais entes federativos.",
+    "back": "Gabarito: B. Cuidar da saúde e assistência pública e da proteção e garantia das pessoas com deficiência é competência material comum de todos os entes (art. 23, II). Competência comum significa que todos atuam, em cooperação — leis complementares fixam normas para essa cooperação (art. 23, parágrafo único). Não confunda com a competência legislativa concorrente do art. 24, que é para legislar e não inclui os municípios no caput. Na prática, é por isso que posto de saúde municipal, hospital estadual e programa federal coexistem na mesma rede.",
+    "tags": [
+     "constituicao-federal",
+     "questao-diaria"
+    ]
+   },
+   {
+    "front": "Sobre a competência legislativa concorrente do art. 24 da CF/88, assinale a alternativa correta. A) A União limita-se a normas gerais e os Estados podem suplementá-las. B) Os Municípios estão expressamente incluídos no caput do art. 24. C) Lei estadual contrária a norma geral federal posterior segue eficaz. D) A União pode detalhar tudo, sem espaço para suplementação estadual.",
+    "back": "Gabarito: A. No âmbito da legislação concorrente, a competência da União limita-se a estabelecer normas gerais, o que não exclui a competência suplementar dos Estados (art. 24, §§ 1º e 2º). Inexistindo lei federal sobre normas gerais, os Estados exercem a competência legislativa plena, para atender às suas peculiaridades (§ 3º); e a superveniência de lei federal sobre normas gerais suspende a eficácia da lei estadual no que lhe for contrário (§ 4º) — por isso a alternativa C está errada. O ponto que mais cai em prova municipal: município não está no art. 24. Ele legisla sobre interesse local e suplementa a legislação federal e estadual no que couber (art. 30, I e II), que é outra base.",
+    "tags": [
+     "constituicao-federal",
+     "questao-diaria"
+    ]
+   },
+   {
+    "front": "A Câmara de um município quer aprovar uma nova Lei Orgânica. O presidente da Casa propõe votação em turno único, por maioria simples, com sanção do prefeito. O procedimento correto, segundo o art. 29, caput, da CF/88, é: A) dois turnos, interstício de cinco dias e aprovação por três quintos. B) dois turnos, interstício de dez dias e aprovação por dois terços. C) turno único, aprovação por maioria absoluta e sanção do prefeito. D) dois turnos, aprovação por maioria simples e promulgação do governador.",
+    "back": "Gabarito: B. A Lei Orgânica é votada em dois turnos, com interstício mínimo de dez dias, e aprovada por dois terços dos membros da Câmara Municipal, que a promulgará (art. 29, caput). Cada distrator troca um elemento: três quintos é o quórum de emenda à Constituição (art. 60, § 2º); maioria absoluta é o de lei complementar federal (art. 69); e quem promulga a Lei Orgânica é a própria Câmara, não o prefeito nem o governador. Em prova, quórum certo com promulgador errado continua errado.",
+    "tags": [
+     "constituicao-federal",
+     "questao-diaria"
+    ]
+   },
+   {
+    "front": "Eleito em outubro, um prefeito pergunta quando tomará posse e quando foi, constitucionalmente, a eleição municipal. Nos termos do art. 29, II e III, da CF/88: A) posse em 1º de outubro e eleição no primeiro domingo de janeiro seguinte. B) posse em 31 de dezembro e eleição no último domingo de outubro do ano. C) posse no primeiro domingo de outubro e eleição em 1º de janeiro seguinte. D) posse em 1º de janeiro e eleição no primeiro domingo de outubro anterior.",
+    "back": "Gabarito: D. A eleição do prefeito, do vice e dos vereadores é realizada no primeiro domingo de outubro do ano anterior ao término do mandato dos que devam suceder, para mandato de quatro anos (art. 29, II), e a posse do prefeito e do vice ocorre no dia 1º de janeiro do ano subsequente ao da eleição (art. 29, III). As alternativas erradas apenas embaralham as duas datas verdadeiras. Guarde o par: outubro elege, janeiro empossa.",
+    "tags": [
+     "constituicao-federal",
+     "questao-diaria"
+    ]
+   },
+   {
+    "front": "Um município com 14.800 habitantes quer ampliar sua Câmara e consulta o limite constitucional. Nos termos do art. 29, IV, da CF/88, o número máximo de vereadores nesse município é: A) 15 vereadores, limite da faixa de até 80.000 habitantes locais. B) 13 vereadores, limite da faixa de até 50.000 habitantes locais. C) 11 vereadores, limite da faixa de até 30.000 habitantes locais. D) 9 vereadores, limite da faixa de até 15.000 habitantes locais.",
+    "back": "Gabarito: D. O número de vereadores é proporcional à população, com limites máximos por faixa (art. 29, IV). Até 15.000 habitantes, o teto é de 9 vereadores. Os distratores são os tetos das faixas seguintes: 11 para mais de 15.000 até 30.000; 13 para mais de 30.000 até 50.000; 15 para mais de 50.000 até 80.000. Repare que a Constituição fixa o máximo, não o número exato: a Lei Orgânica pode prever menos, nunca mais. E o município de 14.800 habitantes está logo abaixo do corte — banca adora número colado no limite da faixa.",
+    "tags": [
+     "constituicao-federal",
+     "questao-diaria"
+    ]
+   },
+   {
+    "front": "Um prefeito é denunciado pela prática de crime comum durante o mandato. Nos termos do art. 29, X, da CF/88, ele será julgado perante: A) a Câmara Municipal, que julga o prefeito em qualquer tipo de crime. B) o Tribunal de Justiça, foro previsto para o julgamento do prefeito. C) o Tribunal de Contas do Estado, órgão de controle externo municipal. D) o Supremo Tribunal Federal, por ser chefe do Poder Executivo local.",
+    "back": "Gabarito: B. O art. 29, X, prevê o julgamento do prefeito perante o Tribunal de Justiça. Não confunda os três papéis que a banca mistura: a Câmara julga as contas anuais do prefeito, com o auxílio do Tribunal de Contas (art. 31); o Tribunal de Contas emite parecer prévio sobre essas contas, mas não julga o prefeito criminalmente; e o STF não é o foro do prefeito só porque ele é chefe do Executivo municipal. Crime do prefeito, Tribunal de Justiça; contas do prefeito, Câmara.",
+    "tags": [
+     "constituicao-federal",
+     "questao-diaria"
+    ]
+   },
+   {
+    "front": "Moradores de um bairro querem apresentar, por iniciativa popular, um projeto de lei de interesse específico do bairro. Nos termos do art. 29, XIII, da CF/88, o projeto exige manifestação de, pelo menos: A) 1% do eleitorado do município, como na iniciativa popular federal. B) 5% da população do município, incluídos os eleitores de 16 anos. C) 10% do eleitorado do município, por se tratar de tema de bairro. D) 5% do eleitorado do município, para tema de interesse específico.",
+    "back": "Gabarito: D. A iniciativa popular de projetos de lei de interesse específico do município, da cidade ou de bairros exige manifestação de, pelo menos, 5% do eleitorado (art. 29, XIII). Dois detalhes derrubam os distratores: a base é o eleitorado, não a população total (alternativa B), e o percentual municipal é 5%, não o 1% da iniciativa popular de lei federal perante a Câmara dos Deputados (art. 61, § 2º), que ainda exige distribuição por Estados. Percentual certo com base errada é o erro mais comum nesse tema.",
+    "tags": [
+     "constituicao-federal",
+     "questao-diaria"
+    ]
+   }
+  ]
+ },
+ {
+  "deck": "Questão Diária::TCE-GO — Legislação Institucional (amostra gratuita)",
+  "notes": [
+   {
+    "front": "Lei Orgânica do TCE-GO (Lei estadual nº 16.168/2007) · Sede e composição do Tribunal De acordo com a Lei Orgânica do Tribunal de Contas do Estado de Goiás, o Tribunal tem sede na Capital do Estado e compõe-se de: A) 7 (sete) Conselheiros. B) 5 (cinco) Conselheiros. C) 11 (onze) Conselheiros. D) 7 (sete) Conselheiros e 7 (sete) Auditores, todos com direito a voto. E) 9 (nove) Conselheiros.",
+    "back": "Gabarito: A. Art. 6º. A composição é de sete Conselheiros. B: errada, o número de Conselheiros é maior. C: errada, a composição é de sete, e não de onze. D: errada, os Auditores não integram o número de Conselheiros; só substituem Conselheiros em hipóteses previstas na Lei. E: errada, o número de Conselheiros é menor. Texto legal: “tem sede em Goiânia, Capital do Estado, e compõe-se de 7 (sete) Conselheiros.”",
+    "tags": [
+     "questao-diaria",
+     "tce-go"
+    ]
+   },
+   {
+    "front": "Lei Orgânica do TCE-GO (Lei estadual nº 16.168/2007) · Mandato do Presidente, do Vice-Presidente e do Corregedor-Geral Segundo a Lei Orgânica do TCE-GO, os Conselheiros elegem o Presidente, o Vice-Presidente e o Corregedor-Geral do Tribunal para mandato de: A) 1 (um) ano, com início em 1º de janeiro, permitida a reeleição. B) 2 (dois) anos, com início em 1º de janeiro, permitida uma reeleição. C) 2 (dois) anos, com início em 1º de janeiro, vedada a reeleição. D) 2 (dois) anos, com início em 1º de março, vedada a reeleição. E) 4 (quatro) anos, com início em 1º de janeiro, vedada a reeleição.",
+    "back": "Gabarito: C. Art. 12, caput. O mandato é de dois anos, com início em 1º de janeiro, e a reeleição é vedada. A: errada, o mandato é de dois anos, e a reeleição é vedada. B: errada, a reeleição é vedada, e não permitida. D: errada, o mandato começa em 1º de janeiro, e não em 1º de março. E: errada, o mandato é de dois anos, e não de quatro. Texto legal: “elegerão o Presidente, o Vice-Presidente e o Corregedor-Geral do Tribunal, para mandato de 2 (dois) anos”",
+    "tags": [
+     "questao-diaria",
+     "tce-go"
+    ]
+   },
+   {
+    "front": "Lei Orgânica do TCE-GO (Lei estadual nº 16.168/2007) · Eleição da cúpula do Tribunal Nos termos da Lei Orgânica do TCE-GO, a eleição do Presidente, do Vice-Presidente e do Corregedor-Geral realiza-se em escrutínio secreto: A) na última sessão ordinária do mês de outubro do último ano do mandato. B) na primeira sessão ordinária do mês de janeiro do ano de início do novo mandato. C) em sessão extraordinária convocada pelo Governador do Estado, no mês de novembro. D) na primeira sessão ordinária do mês de dezembro do último ano do mandato. E) na terceira sessão ordinária do mês de novembro do último ano do mandato.",
+    "back": "Gabarito: E. Art. 12, § 1º. A eleição ocorre na terceira sessão ordinária de novembro do último ano do mandato, exigida a presença da maioria absoluta dos membros titulares. A: errada, a Lei fixa novembro, e não outubro. B: errada, a eleição ocorre no último ano do mandato em curso, antes do início do novo mandato. C: errada, a eleição é feita pelos próprios Conselheiros; o Governador não convoca sessão. D: errada, a Lei fixa novembro, e não dezembro. Texto legal: “A eleição se realizará em escrutínio secreto, na terceira sessão ordinária do mês de novembro do último ano do mandato”",
+    "tags": [
+     "questao-diaria",
+     "tce-go"
+    ]
+   },
+   {
+    "front": "Lei Orgânica do TCE-GO (Lei estadual nº 16.168/2007) · Quórum de eleição em primeiro escrutínio Segundo a Lei Orgânica do TCE-GO, na eleição do Presidente, do Vice-Presidente e do Corregedor-Geral, considera-se eleito, em primeiro escrutínio: A) quem obtiver maioria simples dos votos dos presentes. B) quem obtiver pelo menos quatro votos. C) o Conselheiro mais antigo no cargo, independentemente do número de votos. D) quem obtiver a unanimidade dos votos dos Conselheiros presentes. E) quem obtiver pelo menos cinco votos.",
+    "back": "Gabarito: B. Art. 13, I e II. No primeiro escrutínio exigem-se pelo menos quatro votos; no segundo, basta a maioria simples dos presentes. A: errada, a maioria simples dos presentes é o critério do segundo escrutínio, e não do primeiro. C: errada, a antiguidade só serve para desempate entre os mais votados no segundo escrutínio. D: errada, a Lei não exige unanimidade. E: errada, a Lei exige pelo menos quatro votos, e não cinco. Texto legal: “em primeiro escrutínio, quem obtiver pelo menos quatro votos”",
+    "tags": [
+     "questao-diaria",
+     "tce-go"
+    ]
+   },
+   {
+    "front": "Lei Orgânica do TCE-GO (Lei estadual nº 16.168/2007) · Câmaras deliberativas A Lei Orgânica do TCE-GO determina que o Tribunal se divide em duas Câmaras deliberativas, compostas cada uma por: A) 3 (três) Conselheiros, incluído o Presidente do Tribunal. B) 5 (cinco) Conselheiros, incluído o Presidente do Tribunal. C) 4 (quatro) Conselheiros, com exclusão do Presidente do Tribunal. D) 3 (três) Conselheiros, com exclusão do Presidente do Tribunal. E) 3 (três) Conselheiros e 1 (um) Auditor, com exclusão do Presidente do Tribunal.",
+    "back": "Gabarito: D. Art. 10, caput. Cada Câmara tem três Conselheiros, e o Presidente do Tribunal não as integra. A: errada, o Presidente é excluído da composição das Câmaras. B: errada, cada Câmara tem três Conselheiros, e o Presidente fica de fora. C: errada, cada Câmara tem três Conselheiros, e não quatro. E: errada, a Lei não prevê Auditor como membro fixo das Câmaras. Texto legal: “divide-se em duas Câmaras deliberativas, compostas cada uma por 3 (três) Conselheiros, com exclusão do Presidente do Tribunal.”",
+    "tags": [
+     "questao-diaria",
+     "tce-go"
+    ]
+   },
+   {
+    "front": "Lei Orgânica do TCE-GO (Lei estadual nº 16.168/2007) · Requisito de idade para Conselheiro Para ser nomeado Conselheiro do Tribunal de Contas do Estado de Goiás, a Lei Orgânica exige, quanto à idade, ter: A) mais de 35 e menos de 70 anos. B) mais de 30 e menos de 65 anos. C) mais de 35 e menos de 75 anos. D) mais de 35 e menos de 65 anos. E) mais de 40 e menos de 65 anos.",
+    "back": "Gabarito: D. Art. 17, I. O limite mínimo é de mais de 35 anos e o máximo, de menos de 65. A: errada, o máximo é menos de 65 anos, e não de 70. B: errada, o mínimo é mais de 35 anos, e não mais de 30. C: errada, o máximo é menos de 65 anos, e não de 75. E: errada, o mínimo é mais de 35 anos, e não mais de 40. Texto legal: “ter mais de 35 (trinta e cinco) e menos de 65 (sessenta e cinco) anos de idade”",
+    "tags": [
+     "questao-diaria",
+     "tce-go"
+    ]
+   },
+   {
+    "front": "Lei Orgânica do TCE-GO (Lei estadual nº 16.168/2007) · Escolha dos Conselheiros Dos sete Conselheiros do TCE-GO, quatro são escolhidos pela Assembleia Legislativa. Os outros três são escolhidos pelo Governador, com aprovação da Assembleia Legislativa, sendo: A) dois de livre escolha e um entre Auditores, indicado em lista tríplice pelo Plenário. B) um de livre escolha e dois entre Auditores e membros do Ministério Público junto ao Tribunal, indicados em lista tríplice pelo Plenário. C) um de livre escolha e dois entre servidores efetivos do Tribunal, indicados pelo Presidente. D) um de livre escolha e dois entre Procuradores do Estado, indicados pela Assembleia Legislativa. E) três de livre escolha, sem necessidade de lista tríplice.",
+    "back": "Gabarito: B. Art. 18, I e II. Um dos três é de livre escolha; os outros dois saem de Auditores e membros do Ministério Público de Contas, em lista tríplice elaborada pelo Plenário, por antiguidade e merecimento, alternadamente. A: errada, só um é de livre escolha; os outros dois vêm de Auditores e membros do MP junto ao Tribunal. C: errada, a Lei não prevê indicação de servidores efetivos pelo Presidente. D: errada, a Lei não prevê Procuradores do Estado nessa escolha. E: errada, dois dos três vêm de lista tríplice de Auditores e membros do Ministério Público de Contas. Texto legal: “3 (três) pelo Governador, com aprovação da Assembléia Legislativa, sendo um de livre escolha e dois entre Auditores e membros do Ministério Público junto ao Tribunal, indicados em lista tríplice pelo Plenário”",
+    "tags": [
+     "questao-diaria",
+     "tce-go"
+    ]
+   },
+   {
+    "front": "Lei Orgânica do TCE-GO (Lei estadual nº 16.168/2007) · Quarentena do Conselheiro É vedado ao Conselheiro do TCE-GO exercer advocacia ou representação perante o Tribunal de Contas antes de decorrido, do afastamento do cargo por aposentadoria ou exoneração, o prazo de: A) 3 (três) anos. B) 1 (um) ano. C) 2 (dois) anos. D) 5 (cinco) anos. E) 6 (seis) meses.",
+    "back": "Gabarito: A. Art. 22, X. A vedação dura três anos contados do afastamento do cargo por aposentadoria ou exoneração. B: errada, o prazo é de três anos, e não de um. C: errada, o prazo é de três anos, e não de dois. D: errada, o prazo é de três anos, e não de cinco. E: errada, o prazo é de três anos, e não de seis meses. Texto legal: “exercer advocacia ou representação perante o Tribunal de Contas, antes de decorridos 3 (três) anos do afastamento do cargo por aposentadoria ou exoneração.”",
+    "tags": [
+     "questao-diaria",
+     "tce-go"
+    ]
+   },
+   {
+    "front": "Lei Orgânica do TCE-GO (Lei estadual nº 16.168/2007) · Estágio probatório do Procurador de Contas Na carreira de Procurador de Contas do Ministério Público junto ao TCE-GO, o período de estágio probatório é de: A) 2 (dois) anos de efetivo exercício, após o que será promovido a Procurador-Geral de Contas. B) 5 (cinco) anos de efetivo exercício, sem promoção automática de classe. C) 3 (três) anos de efetivo exercício, após o que será promovido à 1ª classe da carreira. D) 1 (um) ano de efetivo exercício, após o que será promovido à 1ª classe da carreira. E) 2 (dois) anos de efetivo exercício, após o que o Procurador de Contas será promovido à 1ª classe da carreira.",
+    "back": "Gabarito: E. Art. 28, § 3º. O estágio probatório do Procurador de Contas dura dois anos, e a 2ª classe é a inicial da carreira. Não confunda com os três anos de estágio probatório dos servidores do quadro (Lei 15.122/2005, art. 12-A). A: errada, a promoção é à 1ª classe da carreira; o Procurador-Geral é nomeado em comissão pelo Governador, mediante lista tríplice. B: errada, são dois anos, e a Lei prevê a promoção à 1ª classe. C: errada, são dois anos, e não três (três anos é o estágio dos servidores do quadro). D: errada, são dois anos, e não um. Texto legal: “O período de estágio probatório é de 2 (dois) anos de efetivo exercício no cargo, após o que o Procurador de Contas será promovido à 1ª classe da carreira.”",
+    "tags": [
+     "questao-diaria",
+     "tce-go"
+    ]
+   },
+   {
+    "front": "Lei Orgânica do TCE-GO (Lei estadual nº 16.168/2007) · Prazos para comunicação fora da Região Metropolitana Segundo a Lei Orgânica do TCE-GO, tratando-se de comunicação a realizar-se em Município fora da Região Metropolitana de Goiânia, os prazos iniciam-se: A) somente após a publicação do acórdão no Diário Oficial do Estado. B) após o decurso de 5 (cinco) dias úteis, contados na forma dos incisos do art. 55. C) após o decurso de 3 (três) dias úteis, contados na forma dos incisos do art. 55. D) após o decurso de 10 (dez) dias corridos. E) imediatamente, na data do recebimento da citação ou da intimação.",
+    "back": "Gabarito: C. Art. 55, § 1º. Para Municípios fora da Região Metropolitana de Goiânia, o prazo só começa após três dias úteis. A: errada, a publicação do acórdão é regra residual (inciso IV), e não a regra para comunicação no interior. B: errada, o acréscimo é de três dias úteis, e não de cinco. D: errada, a Lei fala em três dias úteis, e não em dez dias corridos. E: errada, a regra de início imediato vale para a Região Metropolitana de Goiânia, não para o interior. Texto legal: “Tratando-se de comunicação a realizar-se em Município fora da Região Metropolitana de Goiânia, os prazos iniciam-se após o decurso de 3 (três) dias úteis”",
+    "tags": [
+     "questao-diaria",
+     "tce-go"
+    ]
+   },
+   {
+    "front": "Lei Orgânica do TCE-GO (Lei estadual nº 16.168/2007) · Citação para alegações de defesa Verificada irregularidade nas contas com débito, a Lei Orgânica do TCE-GO prevê que o Relator ou o Tribunal ordene a citação do responsável para que apresente alegações de defesa ou recolha a quantia devida, no prazo de: A) 5 (cinco) dias. B) 30 (trinta) dias. C) 60 (sessenta) dias. D) 10 (dez) dias. E) 15 (quinze) dias.",
+    "back": "Gabarito: E. Art. 67, II. O prazo para alegações de defesa ou recolhimento do débito é de 15 dias. Se não houver débito, o prazo para razões de justificativa também é de 15 dias (art. 67, III). A: errada, o prazo é de 15 dias, e não de cinco. B: errada, o prazo é de 15 dias, e não de trinta. C: errada, o prazo é de 15 dias, e não de sessenta (esse é o prazo do parecer prévio sobre as contas do Governador). D: errada, o prazo é de 15 dias, e não de dez. Texto legal: “no prazo de 15 (quinze) dias, apresente alegações de defesa ou recolha a quantia devida”",
+    "tags": [
+     "questao-diaria",
+     "tce-go"
+    ]
+   },
+   {
+    "front": "Lei Orgânica do TCE-GO (Lei estadual nº 16.168/2007) · Contas regulares com ressalva Segundo a Lei Orgânica do TCE-GO, as contas serão julgadas regulares com ressalva quando evidenciarem: A) dano ao erário decorrente de ato de gestão ilegítimo ou antieconômico. B) omissão no dever de prestar contas. C) impropriedade ou qualquer outra falta de natureza formal de que não resulte dano ao erário. D) exatidão dos demonstrativos contábeis e legalidade, legitimidade e economicidade dos atos de gestão. E) desfalque ou desvio de dinheiros, bens ou valores públicos.",
+    "back": "Gabarito: C. Art. 73, caput. A ressalva cabe quando há falha apenas formal, sem dano ao erário; o Tribunal dá quitação e determina correções. A: errada, dano ao erário é hipótese de contas irregulares (art. 74, III). B: errada, omissão no dever de prestar contas é hipótese de contas irregulares (art. 74, I). D: errada, esse é o fundamento das contas regulares (art. 72), com quitação plena. E: errada, desfalque ou desvio é hipótese de contas irregulares (art. 74, IV). Texto legal: “As contas serão julgadas regulares com ressalva quando evidenciarem impropriedade ou qualquer outra falta de natureza formal de que não resulte dano ao erário.”",
+    "tags": [
+     "questao-diaria",
+     "tce-go"
+    ]
+   },
+   {
+    "front": "Lei Orgânica do TCE-GO (Lei estadual nº 16.168/2007) · Interrupção da prescrição Prescreve em 5 anos a pretensão punitiva do TCE-GO. Segundo a Lei Orgânica, interrompem a prescrição: A) a decretação de ofício da prescrição e a interposição de recurso. B) a citação válida do responsável e a interposição de recurso. C) somente a interposição de recurso. D) a determinação de diligência no processo e a citação válida do responsável. E) a autuação do feito no Tribunal e a determinação de diligência.",
+    "back": "Gabarito: B. Art. 107-A, § 3º. São causas de interrupção a citação válida do responsável e a interposição de recurso. A determinação de diligência apenas suspende a prescrição, até que seja cumprida (§ 2º). A: errada, a prescrição é decretada de ofício ou por provocação, mas isso não a interrompe. C: errada, a citação válida também interrompe a prescrição. D: errada, a diligência suspende a prescrição; ela não a interrompe. E: errada, a autuação é marco inicial da contagem em certos casos (§ 1º), e a diligência apenas suspende. Texto legal: “Interrompem a prescrição: I – a citação válida do responsável; II – a interposição de recurso.”",
+    "tags": [
+     "questao-diaria",
+     "tce-go"
+    ]
+   },
+   {
+    "front": "Lei Orgânica do TCE-GO (Lei estadual nº 16.168/2007) · Prazo do agravo De despacho decisório do Presidente do Tribunal, de Presidente de Câmara ou do Relator, desfavorável à parte, cabe agravo, no prazo de: A) 48 (quarenta e oito) horas, contadas da publicação da decisão. B) 30 (trinta) dias, contados na forma do art. 55 da Lei Orgânica. C) 5 (cinco) dias, contados na forma do art. 55 da Lei Orgânica. D) 10 (dez) dias, contados na forma do art. 55 da Lei Orgânica. E) 15 (quinze) dias, contados na forma do art. 55 da Lei Orgânica.",
+    "back": "Gabarito: D. Art. 128, caput. O agravo tem prazo de dez dias. Cinco dias é o prazo dos embargos de declaração; quinze dias, o do recurso de reconsideração. A: errada, a Lei fixa o prazo em dias, e não em horas. B: errada, a Lei não prevê trinta dias para o agravo. C: errada, cinco dias é o prazo dos embargos de declaração (art. 127, § 1º). E: errada, quinze dias é o prazo do recurso de reconsideração (art. 125). Texto legal: “cabe agravo, no prazo de 10 (dez) dias, contados na forma do art. 55”",
+    "tags": [
+     "questao-diaria",
+     "tce-go"
+    ]
+   },
+   {
+    "front": "Lei Orgânica do TCE-GO (Lei estadual nº 16.168/2007) · Recurso de reconsideração De decisão definitiva em processo de prestação ou tomada de contas, mesmo especial, a Lei Orgânica do TCE-GO prevê o recurso de reconsideração, que: A) tem efeito suspensivo, pode ser formulado uma só vez e por escrito, no prazo de 15 dias. B) só pode ser formulado pela Procuradoria-Geral de Contas. C) tem efeito suspensivo e deve ser interposto no prazo de 5 dias. D) não tem efeito suspensivo e pode ser formulado quantas vezes a parte desejar. E) é apreciado sempre pelo Plenário, mesmo que a decisão tenha sido de Câmara.",
+    "back": "Gabarito: A. Art. 125, caput. O recurso de reconsideração tem efeito suspensivo, é cabível uma só vez, por escrito, em 15 dias, e é apreciado pelo colegiado que proferiu a decisão. B: errada, podem recorrer a parte ou a Procuradoria-Geral de Contas. C: errada, o prazo de cinco dias é o dos embargos de declaração. D: errada, o recurso tem efeito suspensivo e só pode ser formulado uma vez. E: errada, a apreciação cabe ao colegiado que houver proferido a decisão recorrida. Texto legal: “cabe recurso de reconsideração, com efeito suspensivo, para apreciação do colegiado que houver proferido a decisão recorrida, podendo ser formulado uma só vez e por escrito, pela parte ou pela Procuradoria-Geral de Contas, dentro do prazo de 15 (quinze) dias”",
+    "tags": [
+     "questao-diaria",
+     "tce-go"
+    ]
+   },
+   {
+    "front": "Lei Orgânica do TCE-GO (Lei estadual nº 16.168/2007) · Inabilitação para cargo em comissão Segundo a Lei Orgânica do TCE-GO, quando o Tribunal, por maioria absoluta de seus membros, considerar grave a infração cometida, o responsável ficará inabilitado para o exercício de cargo em comissão ou função de confiança na administração pública estadual por período de: A) 1 (um) a 3 (três) anos. B) 5 (cinco) a 8 (oito) anos. C) 5 (cinco) a 10 (dez) anos. D) 3 (três) a 5 (cinco) anos. E) 8 (oito) a 12 (doze) anos.",
+    "back": "Gabarito: B. Art. 114. A inabilitação varia de cinco a oito anos e depende de decisão por maioria absoluta dos membros do Tribunal. A: errada, o piso é de cinco anos, e não de um. C: errada, o teto é de oito anos, e não de dez. D: errada, a faixa legal é de cinco a oito anos. E: errada, a faixa legal é de cinco a oito anos, e não de oito a doze. Texto legal: “sempre que este, por maioria absoluta de seus membros, considerar grave a infração cometida, o responsável ficará inabilitado, por um período que variará de 5 (cinco) a 8 (oito) anos”",
+    "tags": [
+     "questao-diaria",
+     "tce-go"
+    ]
+   },
+   {
+    "front": "Regimento Interno do TCE-GO (Resolução nº 22/2008) · Recesso do Tribunal De acordo com o Regimento Interno do TCE-GO, o Tribunal obedece a um recesso de suas atividades deliberativas do Plenário e das Câmaras, fixado em ato do Presidente, em período: A) não superior a 30 dias, entre a segunda quinzena de dezembro e a primeira de janeiro. B) não inferior a 16 dias, fixado pelo Plenário na primeira sessão de novembro. C) de 20 dias corridos, obrigatoriamente de 20 de dezembro a 8 de janeiro. D) não superior a 16 dias, entre a segunda quinzena de dezembro e a primeira de janeiro. E) não superior a 16 dias, entre a primeira quinzena de julho e a segunda de julho.",
+    "back": "Gabarito: D. Art. 12, § 1º. O recesso não pode passar de 16 dias e fica entre a segunda quinzena de dezembro e a primeira de janeiro. Durante ele os prazos não correm (§ 2º). A: errada, o limite é de 16 dias, e não de 30. B: errada, o limite é máximo (não superior a 16 dias), e o ato é do Presidente, e não do Plenário. C: errada, o Regimento não fixa datas exatas; fixa um limite de 16 dias e uma janela entre dezembro e janeiro. E: errada, o recesso fica entre dezembro e janeiro, e não em julho. Texto legal: “recesso de suas atividades deliberativas do Plenário e das Câmaras, em período não superior a 16 dias, fixado em ato do Presidente, entre a segunda quinzena de dezembro e a primeira de janeiro”",
+    "tags": [
+     "questao-diaria",
+     "tce-go"
+    ]
+   },
+   {
+    "front": "Regimento Interno do TCE-GO (Resolução nº 22/2008) · Quórum de deliberação do Plenário Segundo o Regimento Interno do TCE-GO, as sessões do Plenário somente podem ser abertas com o quórum mínimo de 4 Conselheiros, incluído o Presidente. Para deliberação das matérias de sua competência, o Plenário deve obedecer ao quórum mínimo de: A) 6 (seis) Conselheiros, incluído o Presidente. B) 7 (sete) Conselheiros, incluído o Presidente. C) 5 (cinco) Conselheiros, incluído o Presidente. D) 3 (três) Conselheiros, incluído o Presidente. E) 4 (quatro) Conselheiros, incluído o Presidente.",
+    "back": "Gabarito: C. Art. 113, § 1º. O quórum para abrir a sessão é de quatro; o quórum mínimo para deliberar é de cinco, incluído o Presidente. A: errada, o quórum de deliberação é de cinco, e não de seis. B: errada, o Regimento não exige a presença de todos os sete Conselheiros. D: errada, o quórum de deliberação é de cinco, e não de três. E: errada, quatro é o quórum para abrir a sessão, e não para deliberar. Texto legal: “Para deliberação das matérias de sua competência o Plenário deverá obedecer ao quórum mínimo de 5 (cinco) Conselheiros, incluído o Presidente.”",
+    "tags": [
+     "questao-diaria",
+     "tce-go"
+    ]
+   },
+   {
+    "front": "Regimento Interno do TCE-GO (Resolução nº 22/2008) · Convocação de Auditores para quórum Para obtenção do quórum nas sessões do Plenário, o Regimento Interno do TCE-GO prevê que o Presidente convocará, sempre que não houver número legal: A) até 3 (três) Auditores, podendo a convocação ser feita imediatamente antes do início da Sessão. B) todos os 7 (sete) Auditores, imediatamente antes do início da Sessão. C) até 5 (cinco) Auditores, mediante aprovação prévia do Plenário. D) até 3 (três) Procuradores de Contas, imediatamente antes do início da Sessão. E) até 2 (dois) Auditores, somente com 24 horas de antecedência.",
+    "back": "Gabarito: A. Art. 113, § 2º. O Presidente convoca até três Auditores para formar o quórum, e a convocação pode ser feita imediatamente antes da sessão. B: errada, o limite é de três, e não de todos os sete Auditores. C: errada, o limite é de três, e o Regimento não exige aprovação prévia do Plenário. D: errada, quem substitui para quórum são os Auditores, e não os Procuradores de Contas. E: errada, o limite é de três Auditores, e a convocação pode ser imediata, sem exigência de 24 horas. Texto legal: “o Presidente convocará até 3 (três) Auditores sempre que não houver número legal, podendo a convocação ser feita imediatamente antes do início da Sessão.”",
+    "tags": [
+     "questao-diaria",
+     "tce-go"
+    ]
+   },
+   {
+    "front": "Regimento Interno do TCE-GO (Resolução nº 22/2008) · Sessões plenárias ordinárias Segundo o Regimento Interno do TCE-GO, as Sessões Plenárias Ordinárias serão realizadas: A) às quartas-feiras, com início às 15h00 e sem limite de duração. B) às terças-feiras, com início às 14h00 e duração de até 3 (três) horas. C) às quartas-feiras, com início às 9h00 e duração de até 4 (quatro) horas. D) às quintas-feiras, com início às 15h00 e duração de até 2 (duas) horas. E) às quartas-feiras, com início às 15h00 e duração de até 3 (três) horas.",
+    "back": "Gabarito: E. Art. 114, caput. As sessões ordinárias do Plenário são às quartas-feiras, às 15h00, com duração de até três horas (com possível intervalo de até 30 minutos). A: errada, o Regimento limita a duração a até três horas (prorrogáveis por até 60 minutos, a critério do Plenário). B: errada, o dia é quarta-feira, e não terça-feira. C: errada, o horário de início é 15h00, e não 9h00. D: errada, o dia é quarta-feira, e não quinta-feira. Texto legal: “As Sessões Plenárias Ordinárias serão realizadas às quartas-feiras e terão início as 15h00 (quinze horas) e duração de até 3 (três) horas”",
+    "tags": [
+     "questao-diaria",
+     "tce-go"
+    ]
+   },
+   {
+    "front": "Regimento Interno do TCE-GO (Resolução nº 22/2008) · Convocação de sessão extraordinária As Sessões Extraordinárias do Plenário do TCE-GO serão convocadas pelo Presidente, de ofício, ou por proposta de Conselheiro, com antecedência mínima de: A) 12 (doze) horas. B) 72 (setenta e duas) horas. C) 24 (vinte e quatro) horas. D) 5 (cinco) dias. E) 48 (quarenta e oito) horas.",
+    "back": "Gabarito: C. Art. 118. A antecedência mínima é de 24 horas (ressalvada a hipótese do art. 114, § 1º, de sessão extraordinária reservada que interrompe a ordinária). A: errada, a antecedência é de 24 horas, e não de 12. B: errada, a antecedência é de 24 horas, e não de 72. D: errada, a antecedência é de 24 horas, e não de cinco dias. E: errada, a antecedência é de 24 horas, e não de 48 (48 horas é o prazo da declaração de voto, art. 138). Texto legal: “serão convocadas pelo Presidente, ex officio, ou por proposta de Conselheiro, com antecedência mínima de 24 (vinte e quatro) horas.”",
+    "tags": [
+     "questao-diaria",
+     "tce-go"
+    ]
+   },
+   {
+    "front": "Regimento Interno do TCE-GO (Resolução nº 22/2008) · Quórum das Câmaras As Sessões das Câmaras do TCE-GO, ordinárias e extraordinárias, somente poderão ser abertas com o quórum de: A) 3 (três) Conselheiros. B) 2 (dois) Conselheiros. C) 4 (quatro) Conselheiros. D) 3 (três) Conselheiros e 1 (um) Auditor. E) 5 (cinco) Conselheiros.",
+    "back": "Gabarito: A. Art. 143. Cada Câmara tem três Conselheiros e só abre sessão com os três, o que justifica a convocação de Auditores para substituir ausentes. B: errada, o quórum é de três, e não de dois. C: errada, o quórum de quatro é o de abertura do Plenário. D: errada, o Regimento exige três Conselheiros, e não prevê Auditor como parte do quórum-base. E: errada, cinco Conselheiros é o quórum de deliberação do Plenário. Texto legal: “As Sessões das Câmaras serão Ordinárias e Extraordinárias, e somente poderão ser abertas com o quórum de 3 (três) Conselheiros.”",
+    "tags": [
+     "questao-diaria",
+     "tce-go"
+    ]
+   },
+   {
+    "front": "Regimento Interno do TCE-GO (Resolução nº 22/2008) · Formação das Câmaras De acordo com o Regimento Interno do TCE-GO, as Câmaras são formadas: A) pela indicação do Corregedor-Geral, em sessão ordinária do mês de dezembro. B) por sorteio entre os Conselheiros, na primeira sessão ordinária de janeiro. C) pela indicação do Governador do Estado, após a posse do Presidente. D) por eleição entre os Conselheiros, na terceira sessão ordinária de novembro. E) pela indicação do Presidente do Tribunal, em sessão extraordinária realizada no primeiro dia útil após a sua posse.",
+    "back": "Gabarito: E. Art. 16, caput. O Presidente indica a composição das Câmaras em sessão extraordinária, no primeiro dia útil após a sua posse; o rodízio é bienal (art. 15). A: errada, quem indica é o Presidente do Tribunal, e não o Corregedor-Geral. B: errada, o sorteio de janeiro refere-se ao Relator das contas do Governador (art. 98), e não à formação das Câmaras. C: errada, o Governador não participa da composição das Câmaras. D: errada, a eleição de novembro escolhe o Presidente, o Vice-Presidente e o Corregedor-Geral, e não forma as Câmaras. Texto legal: “que serão formadas pela indicação do Presidente do Tribunal, em sessão extraordinária realizada no primeiro dia útil após a sua posse”",
+    "tags": [
+     "questao-diaria",
+     "tce-go"
+    ]
+   },
+   {
+    "front": "Regimento Interno do TCE-GO (Resolução nº 22/2008) · Substituição da Presidência Nas ausências ou impedimentos do Presidente e do Vice-Presidente do TCE-GO, o Regimento Interno determina que a Presidência será exercida: A) pelo Conselheiro mais idoso e, na falta deste, pelo Corregedor-Geral. B) pelo Conselheiro mais antigo e, na falta deste, pelo Diretor-Geral da Escola Superior de Controle Externo. C) pelo Presidente da Primeira Câmara e, na falta deste, pelo Presidente da Segunda Câmara. D) pelo Corregedor-Geral e, na falta deste, pelo Conselheiro há mais tempo empossado. E) pelo Procurador-Geral de Contas e, na falta deste, pelo Auditor mais antigo.",
+    "back": "Gabarito: D. Art. 25, parágrafo único. A ordem é Presidente, Vice-Presidente, Corregedor-Geral e, por fim, o Conselheiro há mais tempo empossado. A: errada, o critério é o de antiguidade na posse, e o Corregedor-Geral vem primeiro. B: errada, o Diretor-Geral da ESCOEX não integra a linha de substituição da Presidência. C: errada, os Presidentes de Câmara não estão na linha de substituição da Presidência. E: errada, o Procurador-Geral de Contas e os Auditores não assumem a Presidência. Texto legal: “a Presidência será exercida pelo Corregedor-Geral e, na falta deste, pelo Conselheiro há mais tempo empossado.”",
+    "tags": [
+     "questao-diaria",
+     "tce-go"
+    ]
+   },
+   {
+    "front": "Regimento Interno do TCE-GO (Resolução nº 22/2008) · Vencimento de prazo em dia sem expediente Segundo o Regimento Interno do TCE-GO, se o vencimento de um prazo se der em dia em que não houver expediente no Tribunal: A) o prazo será considerado vencido, cabendo ao Relator conceder novo prazo de 15 dias. B) o prazo será prorrogado até o primeiro dia útil imediato. C) o prazo será prorrogado por mais 5 (cinco) dias corridos. D) o prazo será antecipado para o último dia útil anterior. E) o prazo ficará suspenso até decisão do Presidente do Tribunal.",
+    "back": "Gabarito: B. Art. 168, § 7º. Prazo que vence em dia sem expediente é prorrogado até o primeiro dia útil imediato. A: errada, o Regimento não trata o vencimento em dia sem expediente como prazo vencido. C: errada, a prorrogação é até o primeiro dia útil, e não por cinco dias corridos. D: errada, não há antecipação de prazo. E: errada, não há suspensão dependente de decisão do Presidente. Texto legal: “Se o vencimento se der em dia que não houver expediente no Tribunal, o prazo será prorrogado até o primeiro dia útil imediato.”",
+    "tags": [
+     "questao-diaria",
+     "tce-go"
+    ]
+   },
+   {
+    "front": "Gostou da revisão? O material completo de Legislação Institucional do TCE-GO (resumo + 48 questões comentadas) e o bundle TCE-GO Controle Completo estão na Questão Diária.",
+    "back": "Acesse: https://araujo19con.github.io/questaodiaria/tce-go/?utm_source=anki&utm_medium=deck-gratuito&utm_campaign=tce-go&sck=anki_tce-go-isca — questões originais a partir da lei, material independente, sem garantia de aprovação.",
+    "tags": [
+     "questao-diaria",
+     "tce-go"
+    ]
+   }
+  ]
+ }
+]

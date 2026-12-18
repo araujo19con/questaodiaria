@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cronograma de estudos até a prova | Questão Diária</title>
+<meta name="description" content="Monte grátis um cronograma de estudos até a data da prova: dias restantes, horas disponíveis, divisão por matéria e revisões na reta final.">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="canonical" href="https://araujo19con.github.io/questaodiaria/ferramentas/cronograma-estudos/">
+<meta property="og:title" content="Cronograma de estudos até a prova">
+<meta property="og:description" content="Informe a data da prova e suas horas por dia. O plano sai na hora, sem cadastro.">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+{"@type":"WebApplication","name":"Cronograma de estudos até a prova","applicationCategory":"EducationalApplication","operatingSystem":"Web","offers":{"@type":"Offer","price":"0","priceCurrency":"BRL"},"publisher":{"@type":"Organization","name":"Questão Diária"}},
+{"@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"Como montar um cronograma até a prova?","acceptedAnswer":{"@type":"Answer","text":"Informe a data da prova, quantas horas você estuda por dia e em quais dias da semana. A ferramenta calcula os dias restantes e distribui o tempo entre estudo novo, questões e revisão."}},
+{"@type":"Question","name":"Quanto tempo reservar para revisão?","acceptedAnswer":{"@type":"Answer","text":"Uma divisão prática é 60% para conteúdo e questões novas, 25% para revisão espaçada e 15% para simulados e correção de erros, ajustando na última semana para revisão e simulado."}}]}]}
+</script>
+<style>
+:root{--bg:#f7f5ef;--card:#fff;--ink:#17202a;--muted:#5b6770;--brand:#0b5d4e;--accent:#f2b705;--line:#e3ded2}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.55}
+main{max-width:880px;margin:0 auto;padding:28px 18px 56px}h1{font-size:clamp(28px,5vw,42px);line-height:1.12;margin:.2em 0}.lead{color:var(--muted);font-size:18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px;margin:20px 0;box-shadow:0 8px 30px rgba(23,32,42,.06)}
+label{display:block;font-weight:650;margin:14px 0 6px}input,select{width:100%;padding:12px;border:1px solid #c9c2b2;border-radius:10px;font:inherit;background:#fff}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px}.days{display:flex;flex-wrap:wrap;gap:8px}.days label{font-weight:500;border:1px solid var(--line);border-radius:999px;padding:7px 12px;margin:0}.days input{width:auto}
+button,.cta{display:inline-block;background:var(--brand);color:#fff;border:0;border-radius:12px;padding:14px 20px;font:inherit;font-weight:750;cursor:pointer;text-decoration:none;margin-top:18px}
+.cta.alt{background:var(--accent);color:#17202a}.result{display:none}.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px}.kpi{background:#eef6f2;border-radius:12px;padding:14px}.kpi b{font-size:26px;display:block}
+table{width:100%;border-collapse:collapse}th,td{text-align:left;padding:10px;border-bottom:1px solid var(--line)}.small{color:var(--muted);font-size:14px}.check{display:flex;gap:10px;align-items:flex-start;font-weight:500}.check input{width:auto;margin-top:4px}
+@media print{button,.no-print{display:none}body{background:#fff}}
+</style>
+</head>
+<body><main>
+<p><strong>Questão Diária</strong> · ferramenta gratuita</p>
+<h1>Cronograma de estudos até a prova</h1>
+<p class="lead">Informe a data da prova e o tempo que você realmente tem. O plano distribui estudo novo, questões, revisão e simulado — sem promessa milagrosa, só conta honesta.</p>
+
+<section class="card" aria-label="Dados do cronograma">
+<div class="grid">
+<div><label for="data">Data da prova</label><input id="data" type="date"></div>
+<div><label for="horas">Horas de estudo por dia</label><input id="horas" type="number" min="0.5" max="16" step="0.5" value="2"></div>
+<div><label for="materias">Matérias para dividir</label><input id="materias" type="text" value="Legislação, Português, Raciocínio Lógico" aria-describedby="materias-ajuda"><p id="materias-ajuda" class="small">Separe por vírgula. A primeira recebe peso maior.</p></div>
+</div>
+<label>Dias em que você estuda</label>
+<div class="days" id="dias">
+<label><input type="checkbox" value="1" checked> seg</label><label><input type="checkbox" value="2" checked> ter</label>
+<label><input type="checkbox" value="3" checked> qua</label><label><input type="checkbox" value="4" checked> qui</label>
+<label><input type="checkbox" value="5" checked> sex</label><label><input type="checkbox" value="6" checked> sáb</label>
+<label><input type="checkbox" value="0"> dom</label></div>
+<button id="gerar" type="button">Montar meu cronograma</button>
+<p id="erro" class="small" role="alert"></p>
+</section>
+
+<section class="card result" id="resultado" aria-live="polite">
+<h2>Seu plano</h2><div class="kpis" id="kpis"></div>
+<h3>Divisão do tempo</h3><div id="divisao"></div>
+<h3>Por matéria</h3><div id="por-materia"></div>
+<h3>Reta final</h3><div id="reta"></div>
+<button type="button" onclick="window.print()">Imprimir ou salvar em PDF</button>
+<a class="cta alt" href="https://araujo19con.github.io/questaodiaria/?utm_source=ferramenta&amp;utm_medium=cronograma&amp;utm_campaign=ferramentas-gratuitas&amp;sck=ferramenta_cronograma">Ver materiais de legislação comentada</a>
+</section>
+
+<section class="card no-print">
+<h2>Quer receber o plano e uma questão por dia?</h2>
+<p class="small">Opcional. Só enviamos se você marcar a caixa e confirmar o cadastro. Sem spam e com descadastro em todo e-mail.</p>
+<!-- INTEGRAÇÃO: defina EMAIL_ENDPOINT no script abaixo com a URL do provedor (ex.: formulário do serviço de e-mail). Enquanto estiver vazio, nada é enviado. -->
+<p class="small"><strong>Cadastro por e-mail ainda não está ativo:</strong> se você preencher, nada é enviado nem guardado por enquanto.</p>
+<form id="email-form">
+<label for="email">Seu e-mail</label><input id="email" type="email" autocomplete="email" placeholder="voce@exemplo.com">
+<label class="check"><input id="consent" type="checkbox"> <span>Quero receber o cronograma, questões comentadas e ofertas da Questão Diária. Posso descadastrar quando quiser.</span></label>
+<button type="submit">Quero receber</button><p id="email-msg" class="small" role="status"></p>
+</form></section>
+
+<section class="card"><h2>Perguntas frequentes</h2>
+<h3>Como montar um cronograma até a prova?</h3><p>Informe a data, suas horas por dia e os dias de estudo. A ferramenta calcula os dias úteis de estudo restantes e distribui o tempo entre conteúdo novo, questões, revisão e simulado.</p>
+<h3>Quanto tempo reservar para revisão?</h3><p>Uma divisão prática é 60% para conteúdo e questões novas, 25% para revisão espaçada e 15% para simulados e correção de erros. Na última semana, inverta: revisão e simulado mandam.</p>
+<h3>E se faltar pouco tempo?</h3><p>Com menos de 14 dias, priorize questões comentadas dos temas que mais caem e revisão dos erros. Cronograma não cria tempo; ele só evita desperdiçar o que existe.</p>
+</section>
+<p class="small">Ferramenta de organização. Confira sempre data, conteúdo e regras no edital oficial da sua prova.</p>
+</main>
+<script>
+const EMAIL_ENDPOINT=""; // TODO publicação: URL do provedor de e-mail (opt-in). Vazio = captura desativada.
+const $=id=>document.getElementById(id);
+const fmt=n=>n.toLocaleString("pt-BR",{maximumFractionDigits:1});
+$("gerar").addEventListener("click",()=>{
+  const erro=$("erro"); erro.textContent="";
+  const prova=new Date($("data").value+"T12:00:00"); const horas=parseFloat($("horas").value);
+  const dias=[...document.querySelectorAll("#dias input:checked")].map(i=>+i.value);
+  const materias=$("materias").value.split(",").map(s=>s.trim()).filter(Boolean);
+  if(isNaN(prova)||prova<=new Date()){erro.textContent="Escolha uma data de prova futura.";return;}
+  if(!horas||horas<=0){erro.textContent="Informe quantas horas você estuda por dia.";return;}
+  if(!dias.length){erro.textContent="Marque pelo menos um dia de estudo.";return;}
+  if(!materias.length){erro.textContent="Informe pelo menos uma matéria.";return;}
+  let diasEstudo=0; const hoje=new Date(); hoje.setHours(12,0,0,0);
+  for(let d=new Date(hoje);d<prova;d.setDate(d.getDate()+1)) if(dias.includes(d.getDay())) diasEstudo++;
+  const corridos=Math.ceil((prova-hoje)/864e5), total=diasEstudo*horas, semanas=Math.max(1,Math.ceil(corridos/7));
+  $("kpis").innerHTML=[["Dias até a prova",corridos],["Dias de estudo",diasEstudo],["Horas no total",fmt(total)+"h"],["Horas por semana",fmt(total/semanas)+"h"]]
+    .map(([l,v])=>`<div class="kpi"><b>${v}</b>${l}</div>`).join("");
+  const blocos=[["Conteúdo novo + questões",.60],["Revisão espaçada",.25],["Simulado + correção de erros",.15]];
+  $("divisao").innerHTML="<table><tr><th>Bloco</th><th>Horas</th><th>Por dia de estudo</th></tr>"+
+    blocos.map(([n,p])=>`<tr><td>${n}</td><td>${fmt(total*p)}h</td><td>${fmt(horas*p)}h</td></tr>`).join("")+"</table>";
+  const pesos=materias.map((_,i)=>materias.length-i), soma=pesos.reduce((a,b)=>a+b,0);
+  $("por-materia").innerHTML="<table><tr><th>Matéria</th><th>Horas até a prova</th></tr>"+
+    materias.map((m,i)=>`<tr><td>${m.replace(/</g,"&lt;")}</td><td>${fmt(total*pesos[i]/soma)}h</td></tr>`).join("")+"</table>";
+  $("reta").innerHTML=corridos<=14
+    ?"<p><strong>Reta final curta:</strong> questões comentadas dos temas mais cobrados, revisão dos erros e um simulado cronometrado. Nada de matéria nova na véspera.</p>"
+    :`<p>Reserve os últimos <strong>7 dias</strong> para revisão e simulado, e o dia anterior para descanso e conferência de local, documento e horário no edital.</p>`;
+  $("resultado").style.display="block"; if(window.qdEvento)qdEvento("ferramenta-uso/cronograma-estudos"); $("resultado").scrollIntoView({behavior:"smooth"});
+});
+$("email-form").addEventListener("submit",async e=>{
+  e.preventDefault(); const msg=$("email-msg");
+  if(!$("consent").checked){msg.textContent="Marque a caixa de consentimento para receber. Sem marcar, nada é enviado.";return;}
+  if(!EMAIL_ENDPOINT){msg.textContent="Cadastro por e-mail ainda não está ativo nesta página. Seu e-mail não foi enviado nem guardado.";return;}
+  const r=await fetch(EMAIL_ENDPOINT,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({email:$("email").value,origem:"cronograma-estudos",consentimento:true})});
+  msg.textContent=r.ok?"Recebido. Confirme no link que enviamos para o seu e-mail.":"Não deu para cadastrar agora. Tente de novo em instantes.";
+});
+</script><script data-goatcounter="https://questaodiaria.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+<script src="/questaodiaria/assets/utm-sck.js" defer></script>
+<script>window.qdEvento=function(p){try{if(window.goatcounter&&goatcounter.count){goatcounter.count({path:p,title:p,event:true})}}catch(e){}};</script>
+</body></html>

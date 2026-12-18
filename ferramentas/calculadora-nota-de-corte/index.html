@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Calculadora de nota de corte e percentual de acertos | Questão Diária</title>
+<meta name="description" content="Calcule grátis seu percentual de acertos, quantas questões faltam para a nota de corte e quanto você precisa acertar no próximo simulado.">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="canonical" href="https://araujo19con.github.io/questaodiaria/ferramentas/calculadora-nota-de-corte/">
+<meta property="og:title" content="Calculadora de nota de corte">
+<meta property="og:description" content="Acertos, percentual e distância até o corte, calculados na hora.">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+{"@type":"WebApplication","name":"Calculadora de nota de corte","applicationCategory":"EducationalApplication","operatingSystem":"Web","offers":{"@type":"Offer","price":"0","priceCurrency":"BRL"},"publisher":{"@type":"Organization","name":"Questão Diária"}},
+{"@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"Como calcular o percentual de acertos?","acceptedAnswer":{"@type":"Answer","text":"Divida os acertos pelo total de questões e multiplique por 100. Por exemplo, 42 acertos em 60 questões são 70%."}},
+{"@type":"Question","name":"Nota de corte é o mesmo que nota mínima?","acceptedAnswer":{"@type":"Answer","text":"Não necessariamente. Nota mínima é a exigida no edital para não ser eliminado; nota de corte é a nota do último classificado e só se conhece depois do resultado."}}]}]}
+</script>
+<style>
+:root{--bg:#f7f5ef;--card:#fff;--ink:#17202a;--muted:#5b6770;--brand:#0b5d4e;--accent:#f2b705;--line:#e3ded2}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.55}
+main{max-width:880px;margin:0 auto;padding:28px 18px 56px}h1{font-size:clamp(28px,5vw,42px);line-height:1.12;margin:.2em 0}.lead{color:var(--muted);font-size:18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px;margin:20px 0;box-shadow:0 8px 30px rgba(23,32,42,.06)}
+label{display:block;font-weight:650;margin:14px 0 6px}input{width:100%;padding:12px;border:1px solid #c9c2b2;border-radius:10px;font:inherit}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px}
+button,.cta{display:inline-block;background:var(--brand);color:#fff;border:0;border-radius:12px;padding:14px 20px;font:inherit;font-weight:750;cursor:pointer;text-decoration:none;margin-top:18px}
+.cta.alt{background:var(--accent);color:#17202a}.result{display:none}.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:12px}
+.kpi{background:#eef6f2;border-radius:12px;padding:14px}.kpi b{font-size:28px;display:block}.bar{height:18px;background:#e9e4d6;border-radius:999px;overflow:hidden;margin:14px 0}
+.bar i{display:block;height:100%;background:var(--brand);width:0;transition:width .4s}.small{color:var(--muted);font-size:14px}
+.check{display:flex;gap:10px;align-items:flex-start;font-weight:500}.check input{width:auto;margin-top:4px}
+</style>
+</head>
+<body><main>
+<p><strong>Questão Diária</strong> · ferramenta gratuita</p>
+<h1>Calculadora de nota de corte</h1>
+<p class="lead">Veja seu percentual de acertos e quantas questões faltam para o corte que você está mirando. Conta simples, leitura honesta.</p>
+
+<section class="card">
+<div class="grid">
+<div><label for="total">Total de questões da prova</label><input id="total" type="number" min="1" max="500" value="60"></div>
+<div><label for="acertos">Seus acertos no último simulado</label><input id="acertos" type="number" min="0" max="500" value="42"></div>
+<div><label for="corte">Corte que você quer atingir (%)</label><input id="corte" type="number" min="1" max="100" step="0.5" value="75"></div>
+<div><label for="peso">Peso de cada questão (pontos)</label><input id="peso" type="number" min="0.1" step="0.1" value="1"></div>
+</div>
+<button id="calcular" type="button">Calcular</button>
+<p id="erro" class="small" role="alert"></p>
+</section>
+
+<section class="card result" id="resultado" aria-live="polite">
+<h2>Resultado</h2><div class="kpis" id="kpis"></div>
+<div class="bar" aria-hidden="true"><i id="barra"></i></div>
+<p id="leitura"></p>
+<a class="cta alt" href="https://araujo19con.github.io/questaodiaria/?utm_source=ferramenta&amp;utm_medium=nota-de-corte&amp;utm_campaign=ferramentas-gratuitas&amp;sck=ferramenta_nota-corte">Treinar com questões comentadas</a>
+</section>
+
+<section class="card">
+<h2>Quer acompanhar sua evolução?</h2>
+<p class="small">Opcional: uma questão comentada por dia e aviso de reta final. Só com seu consentimento, descadastro em todo e-mail.</p>
+<!-- INTEGRAÇÃO: defina EMAIL_ENDPOINT no script. Vazio = nada é enviado nem guardado. -->
+<p class="small"><strong>Cadastro por e-mail ainda não está ativo:</strong> se você preencher, nada é enviado nem guardado por enquanto.</p>
+<form id="email-form">
+<label for="email">Seu e-mail</label><input id="email" type="email" autocomplete="email" placeholder="voce@exemplo.com">
+<label class="check"><input id="consent" type="checkbox"> <span>Quero receber questões comentadas e ofertas da Questão Diária. Posso descadastrar quando quiser.</span></label>
+<button type="submit">Quero receber</button><p id="email-msg" class="small" role="status"></p>
+</form></section>
+
+<section class="card"><h2>Perguntas frequentes</h2>
+<h3>Como calcular o percentual de acertos?</h3><p>Divida os acertos pelo total de questões e multiplique por 100. Exemplo: 42 acertos em 60 questões são 70%.</p>
+<h3>Nota de corte é o mesmo que nota mínima?</h3><p>Não necessariamente. A nota mínima é a exigida no edital para não ser eliminado. A nota de corte é a do último classificado e só se conhece depois do resultado — por isso mire acima da mínima.</p>
+<h3>Quanto acima do corte devo mirar?</h3><p>Em simulado, mire de 5 a 10 pontos percentuais acima do corte esperado. No dia da prova, nervosismo e questão anulada comem margem.</p>
+</section>
+<p class="small">Estimativa de estudo. Critérios de aprovação, pesos e eliminação valem os do edital oficial.</p>
+</main>
+<script>
+const EMAIL_ENDPOINT=""; // TODO publicação: URL do provedor de e-mail (opt-in).
+const $=id=>document.getElementById(id);
+$("calcular").addEventListener("click",()=>{
+  const total=+$("total").value, acertos=+$("acertos").value, corte=+$("corte").value, peso=+$("peso").value;
+  const erro=$("erro"); erro.textContent="";
+  if(!total||total<1){erro.textContent="Informe o total de questões.";return;}
+  if(acertos<0||acertos>total){erro.textContent="Os acertos precisam estar entre 0 e o total de questões.";return;}
+  if(!peso||peso<=0){erro.textContent="Informe o peso de cada questão (maior que zero).";return;}
+  if(!corte||corte<1||corte>100){erro.textContent="Informe um corte entre 1% e 100%.";return;}
+  const pct=acertos/total*100, precisa=Math.ceil(total*corte/100), faltam=Math.max(0,precisa-acertos);
+  const pontos=acertos*peso, pontosCorte=precisa*peso;
+  $("kpis").innerHTML=[["Seu percentual",pct.toFixed(1).replace(".",",")+"%"],["Sua nota",pontos.toLocaleString("pt-BR")+" pts"],
+    ["Acertos para o corte",precisa+" de "+total],["Faltam",faltam===0?"0 — você já está lá":faltam+" questões"]]
+    .map(([l,v])=>`<div class="kpi"><b>${v}</b>${l}</div>`).join("");
+  $("barra").style.width=Math.min(100,pct)+"%";
+  $("leitura").textContent=faltam===0
+    ?`Você está ${Math.max(0,pct-corte).toFixed(1).replace(".",",")} pontos percentuais acima do corte mirado. Mantenha simulado cronometrado e revise os erros: margem some rápido no dia da prova.`
+    :`Faltam ${faltam} acertos (${(corte-pct).toFixed(1).replace(".",",")} pontos percentuais) para ${precisa} de ${total}, ou ${pontosCorte.toLocaleString("pt-BR")} pontos. Ataque primeiro os temas dos seus erros: é o acerto mais barato.`;
+  $("resultado").style.display="block"; if(window.qdEvento)qdEvento("ferramenta-uso/calculadora-nota-de-corte");
+});
+$("email-form").addEventListener("submit",async e=>{
+  e.preventDefault(); const msg=$("email-msg");
+  if(!$("consent").checked){msg.textContent="Marque a caixa de consentimento para receber. Sem marcar, nada é enviado.";return;}
+  if(!EMAIL_ENDPOINT){msg.textContent="Cadastro por e-mail ainda não está ativo nesta página. Seu e-mail não foi enviado nem guardado.";return;}
+  const r=await fetch(EMAIL_ENDPOINT,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({email:$("email").value,origem:"calculadora-nota-de-corte",consentimento:true})});
+  msg.textContent=r.ok?"Recebido. Confirme no link que enviamos para o seu e-mail.":"Não deu para cadastrar agora. Tente de novo em instantes.";
+});
+</script><script data-goatcounter="https://questaodiaria.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+<script src="/questaodiaria/assets/utm-sck.js" defer></script>
+<script>window.qdEvento=function(p){try{if(window.goatcounter&&goatcounter.count){goatcounter.count({path:p,title:p,event:true})}}catch(e){}};</script>
+</body></html>

@@ -795,3 +795,10 @@ Guias complementares com links de afiliado Amazon identificados; sem preço/aval
 ## Planilha de controle MEI + IRPF 2027
 
 - https://araujo19con.github.io/questaodiaria/planilha-controle-mei-irpf-2027/ — planilha xlsx de 10 abas por R$ 14,90, checkout https://pay.hotmart.com/Q109028867O?checkoutMode=10&sck=site_planilha-mei-irpf; order bump do guia MEI + IRPF canônico, total R$ 44,80 sem cupom ou R$ 38,82 com LANCAMENTO20 no guia até 24/12/2026. Edição preparatória: teto condicionado, DAS depende do salário-mínimo e IRPF depende da instrução normativa.
+
+## Ferramentas gratuitas
+
+- https://araujo19con.github.io/questaodiaria/ferramentas/ — hub de ferramentas gratuitas, sem cadastro para usar.
+- https://araujo19con.github.io/questaodiaria/ferramentas/cronograma-estudos/ — cronograma de estudos até a data da prova (dias, horas e divisão 60/25/15).
+- https://araujo19con.github.io/questaodiaria/ferramentas/calculadora-nota-de-corte/ — percentual de acertos e quantas questões faltam para a nota de corte.
+- https://araujo19con.github.io/questaodiaria/ferramentas/quiz-etica-oab/ — quiz diagnóstico de Ética da OAB, 10 questões comentadas da Lei 8.906/1994.

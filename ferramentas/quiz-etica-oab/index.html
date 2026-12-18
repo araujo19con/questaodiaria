@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Você passaria em Ética da OAB? Quiz com 10 questões | Questão Diária</title>
+<meta name="description" content="Teste grátis seu nível em Ética e Estatuto da OAB com 10 questões comentadas da Lei 8.906/1994 e veja onde você está perdendo ponto.">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="canonical" href="https://araujo19con.github.io/questaodiaria/ferramentas/quiz-etica-oab/">
+<meta property="og:title" content="Você passaria em Ética da OAB?">
+<meta property="og:description" content="10 questões comentadas do Estatuto da OAB. Resultado na hora.">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+{"@type":"Quiz","name":"Você passaria em Ética da OAB?","about":{"@type":"Thing","name":"Estatuto da Advocacia e da OAB, Lei 8.906/1994"},"publisher":{"@type":"Organization","name":"Questão Diária"}},
+{"@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"Quantas questões de Ética caem no Exame de Ordem?","acceptedAnswer":{"@type":"Answer","text":"Ética profissional é um dos blocos mais cobrados da primeira fase, com questões do Estatuto da Advocacia (Lei 8.906/1994), do Código de Ética e Disciplina e do Regulamento Geral."}},
+{"@type":"Question","name":"O resultado do quiz garante aprovação?","acceptedAnswer":{"@type":"Answer","text":"Não. O quiz é um diagnóstico rápido de 10 questões para mostrar onde revisar. Aprovação depende do conjunto da prova e do edital vigente."}}]}]}
+</script>
+<style>
+:root{--bg:#f7f5ef;--card:#fff;--ink:#17202a;--muted:#5b6770;--brand:#0b5d4e;--accent:#f2b705;--line:#e3ded2;--ok:#0b5d4e;--bad:#b3261e}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.55}
+main{max-width:820px;margin:0 auto;padding:28px 18px 56px}h1{font-size:clamp(28px,5vw,42px);line-height:1.12;margin:.2em 0}.lead{color:var(--muted);font-size:18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px;margin:20px 0;box-shadow:0 8px 30px rgba(23,32,42,.06)}
+.progress{height:10px;background:#e9e4d6;border-radius:999px;overflow:hidden}.progress i{display:block;height:100%;background:var(--brand);width:0;transition:width .3s}
+.opt{display:block;width:100%;text-align:left;background:#fff;border:1px solid #c9c2b2;border-radius:12px;padding:14px 16px;margin:10px 0;font:inherit;cursor:pointer}
+.opt:hover{border-color:var(--brand)}.opt.certa{border-color:var(--ok);background:#eef6f2}.opt.errada{border-color:var(--bad);background:#fdecea}
+.opt:disabled{cursor:default;opacity:.92}.comentario{display:none;background:#fbf8ef;border-left:4px solid var(--accent);padding:14px 16px;border-radius:8px;margin:14px 0}
+button,.cta{display:inline-block;background:var(--brand);color:#fff;border:0;border-radius:12px;padding:14px 20px;font:inherit;font-weight:750;cursor:pointer;text-decoration:none;margin-top:14px}
+.cta.alt{background:var(--accent);color:#17202a}.small{color:var(--muted);font-size:14px}.score{font-size:52px;font-weight:850;line-height:1}
+label{display:block;font-weight:650;margin:14px 0 6px}input[type=email]{width:100%;padding:12px;border:1px solid #c9c2b2;border-radius:10px;font:inherit}
+.check{display:flex;gap:10px;align-items:flex-start;font-weight:500}.check input{margin-top:4px}.hidden{display:none}
+</style>
+</head>
+<body><main>
+<p><strong>Questão Diária</strong> · quiz gratuito</p>
+<h1>Você passaria em Ética da OAB?</h1>
+<p class="lead">10 questões do Estatuto da Advocacia (Lei 8.906/1994), com comentário e artigo em cada resposta. Sem cadastro para jogar.</p>
+
+<section class="card" id="quiz-card">
+<div class="progress" aria-hidden="true"><i id="barra"></i></div>
+<p class="small" id="contador"></p>
+<h2 id="pergunta"></h2>
+<div id="opcoes"></div>
+<div class="comentario" id="comentario" aria-live="polite"></div>
+<button id="proxima" class="hidden" type="button">Próxima questão</button>
+</section>
+
+<section class="card hidden" id="resultado" aria-live="polite">
+<p class="score" id="placar"></p>
+<h2 id="faixa"></h2><p id="leitura"></p>
+<a class="cta alt" href="https://araujo19con.github.io/questaodiaria/etica-oab/?utm_source=quiz&amp;utm_medium=diagnostico&amp;utm_campaign=etica-oab&amp;sck=quiz_etica-oab">Ver o material de Ética para a OAB</a>
+<button id="compartilhar" type="button">Compartilhar meu resultado</button>
+<p class="small" id="share-msg" role="status"></p>
+<h3>Quer uma questão comentada por dia até a prova?</h3>
+<!-- INTEGRAÇÃO: defina EMAIL_ENDPOINT no script. Vazio = nada é enviado nem guardado. -->
+<p class="small"><strong>Cadastro por e-mail ainda não está ativo:</strong> se você preencher, nada é enviado nem guardado por enquanto.</p>
+<form id="email-form">
+<label for="email">Seu e-mail</label><input id="email" type="email" autocomplete="email" placeholder="voce@exemplo.com">
+<label class="check"><input id="consent" type="checkbox"> <span>Quero receber questões comentadas e ofertas da Questão Diária. Posso descadastrar quando quiser.</span></label>
+<button type="submit">Quero receber</button><p id="email-msg" class="small" role="status"></p>
+</form>
+</section>
+
+<section class="card"><h2>Perguntas frequentes</h2>
+<h3>Quantas questões de Ética caem no Exame de Ordem?</h3><p>Ética profissional é um dos blocos mais cobrados da primeira fase, com questões do Estatuto da Advocacia (Lei 8.906/1994), do Código de Ética e Disciplina e do Regulamento Geral.</p>
+<h3>O resultado do quiz garante aprovação?</h3><p>Não. É um diagnóstico rápido de 10 questões para mostrar onde revisar. Aprovação depende do conjunto da prova e do edital vigente.</p>
+</section>
+<p class="small">Questões próprias, com base na Lei 8.906/1994. Confira sempre o edital vigente do Exame de Ordem.</p>
+</main>
+<script>
+const EMAIL_ENDPOINT=""; // TODO publicação: URL do provedor de e-mail (opt-in).
+const QUESTOES=[
+{q:"Segundo o Estatuto, o advogado é indispensável à administração da justiça. Isso significa que ele:",o:["Pode ser substituído pelo juiz em causas simples","Presta serviço público e exerce função social","Só atua quando nomeado pelo Estado","Não responde por seus atos no exercício profissional"],c:1,e:"Art. 2º, §1º, da Lei 8.906/1994: no exercício da profissão, o advogado presta serviço público e exerce função social, mesmo em ministério privado."},
+{q:"Para exercer a advocacia em todo o território nacional, o bacharel precisa, entre outros requisitos:",o:["Apenas diploma de Direito registrado no MEC e no cartório","Ter dois anos de estágio forense comprovado em juízo","Ser nomeado por uma seccional","Aprovação no Exame de Ordem e inscrição na OAB"],c:3,e:"Arts. 3º e 8º: o exercício da advocacia exige inscrição na OAB, e um dos requisitos é a aprovação no Exame de Ordem."},
+{q:"A procuração para o foro em geral, outorgada ao advogado, habilita-o a praticar:",o:["Todos os atos do processo, salvo poderes especiais","Somente atos de mera administração do escritório","Apenas a audiência de conciliação","Atos criminais praticados em nome do cliente constituído"],c:0,e:"Art. 5º, §2º: a procuração para o foro em geral habilita a todos os atos do processo, exceto os que exigem poderes especiais, como confessar ou transigir."},
+{q:"É direito do advogado, no exercício da profissão:",o:["Examinar autos de processo findo sem procuração, em qualquer hipótese","Entrar armado em fórum por prerrogativa funcional","Comunicar-se reservadamente com cliente preso, sem procuração","Recusar-se a cumprir prazo por discordar da lei"],c:2,e:"Art. 7º, III: comunicação pessoal e reservada com cliente preso é direito do advogado, mesmo sem procuração."},
+{q:"A inscrição principal do advogado deve ser feita no Conselho Seccional:",o:["Do local onde nasceu","Onde estabelecerá seu domicílio profissional","Na capital federal, sempre, sede do Conselho Federal","Onde fez a graduação"],c:1,e:"Art. 10: a inscrição principal é no Conselho Seccional em cujo território o advogado pretende estabelecer o domicílio profissional."},
+{q:"O cancelamento da inscrição na OAB ocorre, entre outras hipóteses, quando o advogado:",o:["Exerce atividade incompatível em caráter definitivo","Muda de endereço comercial","Atrasa uma anuidade","Atua em outro Estado, com inscrição suplementar regular"],c:0,e:"Art. 11, IV: cancela-se a inscrição de quem passa a exercer, em caráter definitivo, atividade incompatível com a advocacia. Temporária, seria licença (art. 12, II)."},
+{q:"Sobre a sociedade de advogados, é correto afirmar que ela:",o:["Pode adotar nome fantasia livremente, como empresa comum","Dispensa registro se tiver CNPJ","Pode ter sócio não advogado minoritário","Tem personalidade jurídica após registro na OAB"],c:3,e:"Art. 15: a sociedade de advogados adquire personalidade jurídica com o registro aprovado de seus atos constitutivos no Conselho Seccional."},
+{q:"Quanto aos honorários advocatícios, o Estatuto prevê que eles:",o:["Pertencem ao cliente, que repassa ao advogado","Só podem ser cobrados após o trânsito em julgado","Têm natureza alimentar, como crédito trabalhista","São fixados livremente pelo juiz, sem contrato"],c:2,e:"Art. 22, §9º: honorários têm natureza alimentar e gozam dos mesmos privilégios dos créditos oriundos da legislação do trabalho, em qualquer concurso de credores."},
+{q:"Constitui infração disciplinar, segundo o art. 34 do Estatuto:",o:["Violar, sem justa causa, sigilo profissional","Cobrar honorários acima da tabela, em qualquer caso","Recusar causa por motivo de consciência","Fazer sustentação oral por videoconferência"],c:0,e:"Art. 34, VII: violar, sem justa causa, sigilo profissional é infração disciplinar. Recusar causa, ao contrário, é direito."},
+{q:"A sanção de exclusão dos quadros da OAB é aplicável, por exemplo, em caso de:",o:["Atraso no pagamento da anuidade","Condenação por crime infamante","Falta a uma audiência sem justificativa","Publicidade moderada nas redes sociais"],c:1,e:"Art. 38, II: a exclusão é aplicável em caso de condenação por crime infamante, com decisão de dois terços do Conselho Seccional."}
+];
+let i=0, acertos=0, respondeu=false;
+const $=id=>document.getElementById(id);
+function mostrar(){
+  respondeu=false; const item=QUESTOES[i];
+  $("contador").textContent=`Questão ${i+1} de ${QUESTOES.length} · acertos até aqui: ${acertos}`;
+  $("barra").style.width=(i/QUESTOES.length*100)+"%";
+  $("pergunta").textContent=item.q;
+  $("comentario").style.display="none"; $("proxima").classList.add("hidden");
+  $("opcoes").innerHTML="";
+  item.o.forEach((texto,idx)=>{
+    const b=document.createElement("button"); b.type="button"; b.className="opt";
+    b.textContent="ABCD"[idx]+") "+texto;
+    b.addEventListener("click",()=>responder(idx,b));
+    $("opcoes").appendChild(b);
+  });
+}
+function responder(idx,botao){
+  if(respondeu)return; respondeu=true; const item=QUESTOES[i];
+  const botoes=[...document.querySelectorAll(".opt")];
+  botoes.forEach(b=>b.disabled=true);
+  botoes[item.c].classList.add("certa");
+  if(idx===item.c){acertos++;}else{botao.classList.add("errada");}
+  $("comentario").innerHTML="<strong>"+(idx===item.c?"Certa. ":"Não foi essa. ")+"</strong>"+item.e;
+  $("comentario").style.display="block";
+  $("proxima").textContent=i===QUESTOES.length-1?"Ver meu resultado":"Próxima questão";
+  $("proxima").classList.remove("hidden");
+}
+$("proxima").addEventListener("click",()=>{
+  if(i<QUESTOES.length-1){i++;mostrar();return;}
+  if(window.qdEvento)qdEvento("ferramenta-uso/quiz-etica-oab-concluido"); $("quiz-card").classList.add("hidden"); $("resultado").classList.remove("hidden");
+  $("placar").textContent=acertos+"/10";
+  const faixa=acertos>=8?["Nível de prova","Você domina a base do Estatuto. Agora é simulado cronometrado e revisão dos artigos que você errou, para não perder ponto bobo."]
+    :acertos>=5?["No caminho, com buracos","A base existe, mas Ética é bloco que não pode vazar ponto. Revise os artigos dos seus erros e faça questões comentadas até fechar o Estatuto."]
+    :["Sinal de alerta","Ética está custando ponto que é dos mais baratos da prova. Comece pelo Estatuto comentado, artigo por artigo, e refaça o quiz em uma semana."];
+  $("faixa").textContent=faixa[0]; $("leitura").textContent=faixa[1];
+});
+$("compartilhar").addEventListener("click",async()=>{
+  const texto=`Fiz ${acertos}/10 no quiz de Ética da OAB da Questão Diária. Você passaria?`;
+  const url="https://araujo19con.github.io/questaodiaria/ferramentas/quiz-etica-oab/?utm_source=quiz&utm_medium=compartilhamento&utm_campaign=etica-oab";
+  if(navigator.share){try{await navigator.share({title:"Você passaria em Ética da OAB?",text:texto,url});}catch(e){}}
+  else{try{await navigator.clipboard.writeText(texto+" "+url);$("share-msg").textContent="Texto copiado. É só colar onde quiser.";}catch(e){$("share-msg").textContent=texto+" "+url;}}
+});
+$("email-form").addEventListener("submit",async e=>{
+  e.preventDefault(); const msg=$("email-msg");
+  if(!$("consent").checked){msg.textContent="Marque a caixa de consentimento para receber. Sem marcar, nada é enviado.";return;}
+  if(!EMAIL_ENDPOINT){msg.textContent="Cadastro por e-mail ainda não está ativo nesta página. Seu e-mail não foi enviado nem guardado.";return;}
+  const r=await fetch(EMAIL_ENDPOINT,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({email:$("email").value,origem:"quiz-etica-oab",consentimento:true})});
+  msg.textContent=r.ok?"Recebido. Confirme no link que enviamos para o seu e-mail.":"Não deu para cadastrar agora. Tente de novo em instantes.";
+});
+mostrar();
+</script><script data-goatcounter="https://questaodiaria.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+<script src="/questaodiaria/assets/utm-sck.js" defer></script>
+<script>window.qdEvento=function(p){try{if(window.goatcounter&&goatcounter.count){goatcounter.count({path:p,title:p,event:true})}}catch(e){}};</script>
+</body></html>

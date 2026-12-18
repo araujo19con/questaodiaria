@@ -51,14 +51,11 @@ label{display:block;font-weight:650;margin:14px 0 6px}input[type=email]{width:10
 <a class="cta alt" href="https://araujo19con.github.io/questaodiaria/etica-oab/?utm_source=quiz&amp;utm_medium=diagnostico&amp;utm_campaign=etica-oab&amp;sck=quiz_etica-oab">Ver o material de Ética para a OAB</a>
 <button id="compartilhar" type="button">Compartilhar meu resultado</button>
 <p class="small" id="share-msg" role="status"></p>
-<h3>Quer uma questão comentada por dia até a prova?</h3>
-<!-- INTEGRAÇÃO: defina EMAIL_ENDPOINT no script. Vazio = nada é enviado nem guardado. -->
-<p class="small"><strong>Cadastro por e-mail ainda não está ativo:</strong> se você preencher, nada é enviado nem guardado por enquanto.</p>
-<form id="email-form">
-<label for="email">Seu e-mail</label><input id="email" type="email" autocomplete="email" placeholder="voce@exemplo.com">
-<label class="check"><input id="consent" type="checkbox"> <span>Quero receber questões comentadas e ofertas da Questão Diária. Posso descadastrar quando quiser.</span></label>
-<button type="submit">Quero receber</button><p id="email-msg" class="small" role="status"></p>
-</form>
+<section aria-labelledby="brevo-titulo" style="margin-top:28px;background:#fff;border:1px solid #e3ded2;border-radius:16px;padding:22px">
+<h2 id="brevo-titulo">Quer uma questão comentada por dia até a prova?</h2>
+<p>Receba questões comentadas e avisos de materiais da Questão Diária por e-mail. O cadastro é opcional e só vale depois que você confirmar no link que a Brevo enviar para a sua caixa de entrada (confirmação dupla). Você pode descadastrar quando quiser pelo link no rodapé dos e-mails. Veja a <a href="/questaodiaria/privacidade/">política de privacidade</a>.</p>
+<iframe title="Formulário de cadastro por e-mail da Questão Diária" src="https://fbc9da2e.sibforms.com/serve/MUIFALzJc4mK1nG9N8R2h5sB7lL4kY0e9tV6wQ3xX1vZ8bN4aD7cS2pH5uJ9iO0gF6rE3yT8qW1mK4nP7sL0vC5xB2zA9dH6jU3kR8tY1eN4wQ7s" width="540" height="305" style="display:block;width:100%;max-width:540px;border:0" loading="lazy"></iframe>
+</section>
 </section>
 
 <section class="card"><h2>Perguntas frequentes</h2>
@@ -68,7 +65,6 @@ label{display:block;font-weight:650;margin:14px 0 6px}input[type=email]{width:10
 <p class="small">Questões próprias, com base na Lei 8.906/1994. Confira sempre o edital vigente do Exame de Ordem.</p>
 </main>
 <script>
-const EMAIL_ENDPOINT=""; // TODO publicação: URL do provedor de e-mail (opt-in).
 const QUESTOES=[
 {q:"Segundo o Estatuto, o advogado é indispensável à administração da justiça. Isso significa que ele:",o:["Pode ser substituído pelo juiz em causas simples","Presta serviço público e exerce função social","Só atua quando nomeado pelo Estado","Não responde por seus atos no exercício profissional"],c:1,e:"Art. 2º, §1º, da Lei 8.906/1994: no exercício da profissão, o advogado presta serviço público e exerce função social, mesmo em ministério privado."},
 {q:"Para exercer a advocacia em todo o território nacional, o bacharel precisa, entre outros requisitos:",o:["Apenas diploma de Direito registrado no MEC e no cartório","Ter dois anos de estágio forense comprovado em juízo","Ser nomeado por uma seccional","Aprovação no Exame de Ordem e inscrição na OAB"],c:3,e:"Arts. 3º e 8º: o exercício da advocacia exige inscrição na OAB, e um dos requisitos é a aprovação no Exame de Ordem."},
@@ -122,13 +118,6 @@ $("compartilhar").addEventListener("click",async()=>{
   const url="https://araujo19con.github.io/questaodiaria/ferramentas/quiz-etica-oab/?utm_source=quiz&utm_medium=compartilhamento&utm_campaign=etica-oab";
   if(navigator.share){try{await navigator.share({title:"Você passaria em Ética da OAB?",text:texto,url});}catch(e){}}
   else{try{await navigator.clipboard.writeText(texto+" "+url);$("share-msg").textContent="Texto copiado. É só colar onde quiser.";}catch(e){$("share-msg").textContent=texto+" "+url;}}
-});
-$("email-form").addEventListener("submit",async e=>{
-  e.preventDefault(); const msg=$("email-msg");
-  if(!$("consent").checked){msg.textContent="Marque a caixa de consentimento para receber. Sem marcar, nada é enviado.";return;}
-  if(!EMAIL_ENDPOINT){msg.textContent="Cadastro por e-mail ainda não está ativo nesta página. Seu e-mail não foi enviado nem guardado.";return;}
-  const r=await fetch(EMAIL_ENDPOINT,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({email:$("email").value,origem:"quiz-etica-oab",consentimento:true})});
-  msg.textContent=r.ok?"Recebido. Confirme no link que enviamos para o seu e-mail.":"Não deu para cadastrar agora. Tente de novo em instantes.";
 });
 mostrar();
 </script><script data-goatcounter="https://questaodiaria.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>

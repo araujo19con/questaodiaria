@@ -66,12 +66,12 @@ User-agent: Amazonbot
 Allow: /
 Disallow: /d/
 
-Sitemap: https://araujo19con.github.io/questaodiaria/sitemap.xml
-Sitemap: https://araujo19con.github.io/questaodiaria/sitemap-images.xml
-# llms.txt: https://araujo19con.github.io/questaodiaria/llms.txt
-# llms-index.txt (enxuto): https://araujo19con.github.io/questaodiaria/llms-index.txt
-# feeds: https://araujo19con.github.io/questaodiaria/feed.xml https://araujo19con.github.io/questaodiaria/feed-provas.xml https://araujo19con.github.io/questaodiaria/rss.xml
-# llms-full.txt: https://araujo19con.github.io/questaodiaria/llms-full.txt
+Sitemap: https://questaodiaria.com.br/sitemap.xml
+Sitemap: https://questaodiaria.com.br/sitemap-images.xml
+# llms.txt: https://questaodiaria.com.br/llms.txt
+# llms-index.txt (enxuto): https://questaodiaria.com.br/llms-index.txt
+# feeds: https://questaodiaria.com.br/feed.xml https://questaodiaria.com.br/feed-provas.xml https://questaodiaria.com.br/rss.xml
+# llms-full.txt: https://questaodiaria.com.br/llms-full.txt
 
 User-agent: GoogleOther
 Allow: /
@@ -116,9 +116,9 @@ Disallow: /d/
 User-agent: ICC-Crawler
 Allow: /
 Disallow: /d/
-Sitemap: https://araujo19con.github.io/questaodiaria/sitemap-index.xml
-Sitemap: https://araujo19con.github.io/questaodiaria/sitemap-prioridade.xml
-Sitemap: https://araujo19con.github.io/questaodiaria/sitemap-perenes.xml
-Sitemap: https://araujo19con.github.io/questaodiaria/sitemap-sazonais.xml
-Sitemap: https://araujo19con.github.io/questaodiaria/sitemap-internacional.xml
-Sitemap: https://araujo19con.github.io/questaodiaria/sitemap-arquivo.xml
+Sitemap: https://questaodiaria.com.br/sitemap-index.xml
+Sitemap: https://questaodiaria.com.br/sitemap-prioridade.xml
+Sitemap: https://questaodiaria.com.br/sitemap-perenes.xml
+Sitemap: https://questaodiaria.com.br/sitemap-sazonais.xml
+Sitemap: https://questaodiaria.com.br/sitemap-internacional.xml
+Sitemap: https://questaodiaria.com.br/sitemap-arquivo.xml

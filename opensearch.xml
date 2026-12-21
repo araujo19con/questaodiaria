@@ -3,6 +3,6 @@
 <ShortName>Questão Diária</ShortName>
 <Description>Buscar legislação e questões para concursos no Questão Diária Concursos</Description>
 <InputEncoding>UTF-8</InputEncoding>
-<Image width="32" height="32" type="image/png">https://araujo19con.github.io/questaodiaria/img/favicon-32.png</Image>
-<Url type="text/html" method="get" template="https://www.google.com/search?q=site:araujo19con.github.io/questaodiaria+{searchTerms}"/>
+<Image width="32" height="32" type="image/png">https://questaodiaria.com.br/img/favicon-32.png</Image>
+<Url type="text/html" method="get" template="https://www.google.com/search?q=site:questaodiaria.com.br+{searchTerms}"/>
 </OpenSearchDescription>

@@ -2,6 +2,11 @@
    Convencao sck: distribuicao/04-utm-sck-por-canal.md
    sck={canal}_{slug}_{id_conteudo}  ex.: yt_camara-tupaciguara_t1
    Sem UTM reconhecida, nao mexe no sck fixo da pagina (site_...).
+   P0 rastreio (21/12/2026): fonte unica: copias identicas em /assets/ e
+   /questaodiaria/assets/ (trava de hash na publicacao). sck explicito na URL
+   (?sck=) e respeitado e propagado; canal desconhecido vira prefixo proprio
+   (nunca cai em site_); google sem gclid nao e ads; ancoras internas fora
+   da propagacao de UTM.
    Passo 61 (21/12/2026): arquivo servido em /questaodiaria/assets/ (caminho
    que as 1.019 paginas ja referenciam; sem ele, 404 pos-virada de dominio e
    o utm_content nao chegava ao sck). Regra do sck com UTM reconhecida:
@@ -24,7 +29,9 @@
   var CANAIS = {
     youtube: 'yt', tiktok: 'tt', instagram: 'ig', telegram: 'tg',
     x: 'x', twitter: 'x', pinterest: 'pin', site: 'site',
-    'google-ads': 'ads', googleads: 'ads', google: 'ads'
+    'google-ads': 'ads', googleads: 'ads',
+    whatsapp: 'wa', facebook: 'fb', brevo: 'email', email: 'email',
+    anki: 'anki'
   };
   function limpo(v, max) {
     return String(v || '').toLowerCase().normalize('NFD')
@@ -86,9 +93,15 @@
   /* ---------- UTM -> sck ---------- */
   function montarSck() {
     var q = new URLSearchParams(location.search);
+    var explicito = limpo(q.get('sck'), 80);
+    if (explicito) {
+      return { canal: explicito.split('_')[0], slug: slugDaPagina(),
+               id: 'explicito', q: q, base: explicito, explicito: true };
+    }
     var source = limpo(q.get('utm_source'), 30);
     var canal = CANAIS[source];
     if (!canal && (q.get('gclid') || q.get('gbraid') || q.get('wbraid'))) canal = 'ads';
+    if (!canal && source) canal = limpo(source.replace(/-/g, ''), 12);
     if (!canal) return null;
     var id = limpo(q.get('utm_content'), 40) || limpo(q.get('utm_campaign'), 40) ||
              limpo(q.get('utm_medium'), 40) || 'hub';
@@ -96,6 +109,7 @@
              base: canal + '_' + slugDaPagina() + '_' + id };
   }
   function sckFinal(sckAtual, info) {
+    if (info.explicito) return info.base;
     var atual = String(sckAtual || '');
     if (!atual) return info.base;
     if (atual.indexOf('site_') !== 0) return atual; // ja especifico: preserva
@@ -120,11 +134,17 @@
     });
     document.querySelectorAll('a[href]').forEach(function (a) {
       try {
+        var bruto = a.getAttribute('href') || '';
+        if (bruto.charAt(0) === '#') return; // ancora pura: nao polui/re-carrega
         var u = new URL(a.href, location.href);
         if (u.origin !== location.origin || u.searchParams.has('utm_source')) return;
+        if (u.pathname === location.pathname && u.hash) return; // ancora na pagina
         ['utm_source', 'utm_medium', 'utm_campaign', 'utm_content'].forEach(function (k) {
           if (info.q.get(k)) u.searchParams.set(k, info.q.get(k));
         });
+        if (info.explicito && !u.searchParams.has('sck')) {
+          u.searchParams.set('sck', info.base);
+        }
         a.href = u.toString();
       } catch (e) { /* ignora */ }
     });

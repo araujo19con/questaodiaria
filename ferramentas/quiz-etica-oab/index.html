@@ -5,10 +5,10 @@
 <title>Você passaria em Ética da OAB? Quiz com 10 questões | Questão Diária</title>
 <meta name="description" content="Teste grátis seu nível em Ética e Estatuto da OAB com 10 questões comentadas da Lei 8.906/1994 e veja onde você está perdendo ponto.">
 <meta name="robots" content="index, follow, max-image-preview:large">
-<link rel="canonical" href="https://araujo19con.github.io/questaodiaria/ferramentas/quiz-etica-oab/">
+<link rel="canonical" href="https://questaodiaria.com.br/ferramentas/quiz-etica-oab/">
 <meta property="og:title" content="Você passaria em Ética da OAB?">
 <meta property="og:description" content="10 questões comentadas do Estatuto da OAB. Resultado na hora.">
-<meta property="og:image" content="https://araujo19con.github.io/questaodiaria/img/logo.png">
+<meta property="og:image" content="https://questaodiaria.com.br/img/logo.png">
 <meta property="og:type" content="website">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@graph":[
@@ -49,7 +49,7 @@ label{display:block;font-weight:650;margin:14px 0 6px}input[type=email]{width:10
 <section class="card hidden" id="resultado" aria-live="polite">
 <p class="score" id="placar"></p>
 <h2 id="faixa"></h2><p id="leitura"></p>
-<a class="cta alt" href="https://araujo19con.github.io/questaodiaria/etica-oab/?utm_source=quiz&amp;utm_medium=diagnostico&amp;utm_campaign=etica-oab&amp;sck=quiz_etica-oab">Ver o material de Ética para a OAB</a>
+<a class="cta alt" href="https://questaodiaria.com.br/etica-oab/?utm_source=quiz&amp;utm_medium=diagnostico&amp;utm_campaign=etica-oab&amp;sck=quiz_etica-oab">Ver o material de Ética para a OAB</a>
 <button id="compartilhar" type="button">Compartilhar meu resultado</button>
 <p class="small" id="share-msg" role="status"></p>
 <section aria-labelledby="brevo-titulo" style="margin-top:28px;background:#fff;border:1px solid #e3ded2;border-radius:16px;padding:22px">
@@ -116,7 +116,7 @@ $("proxima").addEventListener("click",()=>{
 });
 $("compartilhar").addEventListener("click",async()=>{
   const texto=`Fiz ${acertos}/10 no quiz de Ética da OAB da Questão Diária. Você passaria?`;
-  const url="https://araujo19con.github.io/questaodiaria/ferramentas/quiz-etica-oab/?utm_source=quiz&utm_medium=compartilhamento&utm_campaign=etica-oab";
+  const url="https://questaodiaria.com.br/ferramentas/quiz-etica-oab/?utm_source=quiz&utm_medium=compartilhamento&utm_campaign=etica-oab";
   if(navigator.share){try{await navigator.share({title:"Você passaria em Ética da OAB?",text:texto,url});}catch(e){}}
   else{try{await navigator.clipboard.writeText(texto+" "+url);$("share-msg").textContent="Texto copiado. É só colar onde quiser.";}catch(e){$("share-msg").textContent=texto+" "+url;}}
 });

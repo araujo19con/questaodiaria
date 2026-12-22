@@ -62,3 +62,6 @@ Feeds: https://questaodiaria.com.br/feed.xml · https://questaodiaria.com.br/fee
 - [Câmara de São Francisco do Sul/SC](https://questaodiaria.com.br/camara-sao-francisco-do-sul/): prova 24/01/2027, banca FURB.
 - [GCM Angra dos Reis/RJ](https://questaodiaria.com.br/gcm-angra-dos-reis/): prova 31/01/2027, banca IDIB.
 - [Polícia Penal PE 2027](https://questaodiaria.com.br/policia-penal-pe/) · [Câmara de Simões Filho/BA 2027](https://questaodiaria.com.br/camara-simoes-filho/) · [CRC-PE 2027](https://questaodiaria.com.br/crc-pe-legislacao-etica/): prova 04/04/2027, banca Quadrix.
+
+- [Exame de Suficiência CFC 2027.1](https://questaodiaria.com.br/exame-suficiencia-cfc-contabilidade-geral-custos/): prova 14/03/2027, Contabilidade Geral, Custos e Gerencial, 50 questões comentadas.
+- [Nova CPA ANBIMA 2027](https://questaodiaria.com.br/nova-cpa-anbima-2027/): nova certificação de entrada, 4 blocos oficiais, 50 questões contextualizadas comentadas.

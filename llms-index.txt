@@ -69,3 +69,4 @@ Feeds: https://questaodiaria.com.br/feed.xml · https://questaodiaria.com.br/fee
 - [Nova CPA ANBIMA 2027](https://questaodiaria.com.br/nova-cpa-anbima-2027/): nova certificação de entrada, 4 blocos oficiais, 50 questões contextualizadas comentadas.
 
 - [Reforma tributária adiada para março de 2027](https://questaodiaria.com.br/reforma-tributaria-adiada-marco-2027-concurso/): CBS, novas alíquotas do IBS e Imposto Seletivo só em 01/03/2027 (ADIs 8.053 e 8.071); jan-fev/2027 regime de 31/12/2026; referendo plenário pendente.
+- [CCSE 2027 — Manual: las 23 preguntas que cambian](https://questaodiaria.com.br/es/ccse/manual-2027-cambios/): 13 respuestas nuevas y 10 cambios de redacción sobre el manual de 2026, examen 28/01/2027, 10 simulacros comentados, 10,39 € con CCSE20 hasta 28/01/2027, muestra gratuita.

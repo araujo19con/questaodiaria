@@ -1,6 +1,6 @@
 # Questão Diária Concursos — índice enxuto
 
-> Materiais independentes de legislação para concursos (Câmaras Municipais, guardas municipais, polícias, assembleias legislativas, tribunais e OAB): resumos esquematizados com o artigo de cada regra e questões inéditas no estilo da banca. Sem vínculo com os órgãos ou as bancas. Não garante aprovação. Atualizado em 2026-12-22.
+> Materiais independentes de legislação para concursos (Câmaras Municipais, guardas municipais, polícias, assembleias legislativas, tribunais e OAB): resumos esquematizados com o artigo de cada regra e questões inéditas no estilo da banca. Sem vínculo com os órgãos ou as bancas. Não garante aprovação. Atualizado em 2026-12-23.
 
 Índice completo (todas as páginas): https://questaodiaria.com.br/llms.txt
 
@@ -12,7 +12,7 @@ Feeds: https://questaodiaria.com.br/feed.xml · https://questaodiaria.com.br/fee
 
 ## Hubs
 
-- [Índice completo](https://questaodiaria.com.br/indice/): todas as 1020 páginas agrupadas por concurso e tema.
+- [Índice completo](https://questaodiaria.com.br/indice/): todas as 1023 páginas agrupadas por concurso e tema.
 - [Calendário de provas](https://questaodiaria.com.br/calendario-de-provas/): próximas provas, com banca e cidade.
 - [Câmaras Municipais](https://questaodiaria.com.br/camaras-municipais/) · [Guardas Municipais](https://questaodiaria.com.br/guardas-municipais/) · [OAB](https://questaodiaria.com.br/oab/) · [Por banca](https://questaodiaria.com.br/bancas/) · [Por tema](https://questaodiaria.com.br/temas/) · [Por órgão](https://questaodiaria.com.br/orgaos/) · [Simulados finais](https://questaodiaria.com.br/simulados-finais/) · [Ferramentas gratuitas](https://questaodiaria.com.br/ferramentas/)
 

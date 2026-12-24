@@ -8303,7 +8303,7 @@ R: In § 107.51, which says the small unmanned aircraft must comply with all of 
 ## What is inside an unofficial Part 107 remote pilot study guide?
 URL: https://questaodiaria.com.br/us/part-107-study-guide/
 Atualizado em: 2026-12-15
-What an unofficial Part 107 remote pilot study guide covers: 320 practice questions quoting the rule, 3 practice exams, limits stated plainly.
+What an unofficial Part 107 remote pilot study guide covers: 50 original practice questions with explained answers citing 14 CFR Part 107, a concise rule summary, limits stated plainly.
 
 Seções: What you get | Topics covered | What it does not do | Frequently asked questions | Related questions
 P: Is this affiliated with the FAA?
@@ -8313,7 +8313,7 @@ R: No. It is a digital study guide of practice questions. It is not a course, is
 P: What does the guide not cover?
 R: It has no questions on lithium battery handling or maintenance procedures, and no questions that depend on charts or figures.
 P: Is the material up to date with the 2021 rule changes?
-R: The 14 CFR Part 107 questions quote the rule text checked on December 11, 2026, including Subpart D on operations over human beings. The FAA Remote Pilot Study Guide used is the August 2016 edition, so nothing about night operations, operations over people or Remote ID was taken from it.
+R: The explained answers cite 14 CFR Part 107, including Subpart D on operations over human beings.
 
 ## What is the visual line of sight rule under Part 107?
 URL: https://questaodiaria.com.br/us/part-107-visual-line-of-sight/

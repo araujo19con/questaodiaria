@@ -695,6 +695,7 @@ Resposta rápida citável no topo de cada página, com fonte e data de conferên
 - https://questaodiaria.com.br/prova-teorica-cnh/quantos-acertos-para-passar/
 - https://questaodiaria.com.br/reciclagem-vigilante/de-quanto-em-quanto-tempo-reciclar/
 - https://questaodiaria.com.br/reciclagem-vigilante/o-que-cai-na-reciclagem-de-vigilante/
+- https://questaodiaria.com.br/reciclagem-vigilante/quantas-questoes-preciso-acertar/
 - https://questaodiaria.com.br/reciclagem-vigilante/quanto-tempo-dura-a-reciclagem/
 - https://questaodiaria.com.br/reciclagem-vigilante/quem-paga-a-reciclagem-do-vigilante/
 - https://questaodiaria.com.br/reciclagem-vigilante/reciclagem-vigilante-vencida-o-que-fazer/
@@ -713,23 +714,23 @@ Simulados finais (30 questões originais novas comentadas, cronômetro e gabarit
 - Simulado final de Prefeitura de Chapecó/SC (prova em 14/02/2027 (Instituto Objetiva)): https://questaodiaria.com.br/prefeitura-chapeco/simulados-finais/ · À venda: R$ 14,90, checkout https://pay.hotmart.com/M109030643P?checkoutMode=10
 - Simulado final de Prefeitura e Câmara de Nova Mamoré/RO (prova em 21/02/2027): https://questaodiaria.com.br/nova-mamore/simulados-finais/ · À venda: R$ 14,90, checkout https://pay.hotmart.com/B109032381P?checkoutMode=10
 - Simulado final de Câmara de Taboão da Serra/SP (prova em 28/02/2027): https://questaodiaria.com.br/camara-taboao-da-serra/simulados-finais/ · À venda: R$ 14,90, checkout https://pay.hotmart.com/E109033179L?off=lr5e7psp&checkoutMode=10
-- Simulado final de GCM Balneário Camboriú/SC (prova em 28/02/2027 (FURB)): https://questaodiaria.com.br/gcm-balneario-camboriu/simulados-finais/ · À venda: R$ 14,90, checkout https://pay.hotmart.com/F109032909V?checkoutMode=10
+- Simulado final de GCM Balneário Camboriú/SC (prova em 28/02/2027 (FURB)): https://questaodiaria.com.br/gcm-balneario-camboriu/simulados-finais/ · À venda: R$ 14,90, checkout https://pay.hotmart.com/F109032909V?checkoutMode=10&off=erqxae9z
 - Simulado final de Câmara de Itaperuna/RJ (prova em 21/03/2027): https://questaodiaria.com.br/camara-itaperuna/simulados-finais/ · À venda: R$ 14,90, checkout https://pay.hotmart.com/Q109035426C?off=s7k8np7s&checkoutMode=10
 - Simulado final de Câmara de Sertãozinho/SP (prova em 21/03/2027 (Vunesp)): https://questaodiaria.com.br/camara-sertaozinho/simulados-finais/ · À venda: R$ 14,90, checkout https://pay.hotmart.com/J109035702A?off=xapnd1jt&checkoutMode=10
-- Simulado final de GCM Campinas/SP (prova em 21/03/2027 (Vunesp)): https://questaodiaria.com.br/gcm-campinas/simulados-finais/ · À venda: R$ 14,90, checkout https://pay.hotmart.com/W109035971A?checkoutMode=10
+- Simulado final de GCM Campinas/SP (prova em 21/03/2027 (Vunesp)): https://questaodiaria.com.br/gcm-campinas/simulados-finais/ · À venda: R$ 14,90, checkout https://pay.hotmart.com/W109035971A?checkoutMode=10&off=29uo5ufp
 - Simulado final de Prefeitura de São José dos Pinhais/PR (prova em 04/04/2027 (AOCP)): https://questaodiaria.com.br/prefeitura-sao-jose-dos-pinhais/simulados-finais/ · À venda: R$ 14,90, checkout https://pay.hotmart.com/A109038555M?checkoutMode=10
-- Simulado final de GCM Parnaíba/PI (prova em 11/04/2027 (IGEDUC)): https://questaodiaria.com.br/gcm-parnaiba/simulados-finais/ · À venda: R$ 14,90, checkout https://pay.hotmart.com/H109038121N?checkoutMode=10
+- Simulado final de GCM Parnaíba/PI (prova em 11/04/2027 (IGEDUC)): https://questaodiaria.com.br/gcm-parnaiba/simulados-finais/ · À venda: R$ 14,90, checkout https://pay.hotmart.com/H109038121N?checkoutMode=10&off=6vma6jcg
 - Simulado final de Prefeitura de Extrema/MG (provas em 18 e 25/04/2027 (Instituto Consulplan)): https://questaodiaria.com.br/prefeitura-extrema/simulados-finais/ · À venda: R$ 14,90, checkout https://pay.hotmart.com/S109038391S?checkoutMode=10
 - Simulado final de Ética OAB recorrente (para o Exame de Ordem, em qualquer edição): https://questaodiaria.com.br/etica-oab-recorrente/simulados-finais/ · À venda: R$ 14,90, checkout https://pay.hotmart.com/R109038994U?off=api0fnbq&checkoutMode=10
 - Simulado final de Constituição Federal para concursos municipais (base perene para editais municipais): https://questaodiaria.com.br/constituicao-concursos-municipais/simulados-finais/ · À venda: R$ 14,90, checkout https://pay.hotmart.com/D109039292I?off=p7ylaqnw&checkoutMode=10
-- Simulado final de Lei nº 14.133/2021 — Licitações e Contratos (base perene para concursos): https://questaodiaria.com.br/lei-14133-licitacoes-concursos/simulados-finais/ · À venda: R$ 14,90, checkout https://pay.hotmart.com/W109039446D?checkoutMode=10
+- Simulado final de Lei nº 14.133/2021 — Licitações e Contratos (base perene para concursos): https://questaodiaria.com.br/lei-14133-licitacoes-concursos/simulados-finais/ · À venda: R$ 14,90, checkout https://pay.hotmart.com/W109039446D?checkoutMode=10&off=wxr667ni
 - Simulado final de Português para concursos municipais (base perene para editais municipais): https://questaodiaria.com.br/portugues-concursos-municipais/simulados-finais/ · À venda: R$ 14,90, checkout https://pay.hotmart.com/I108968622D?checkoutMode=10
 - Simulado final de Raciocínio Lógico para concursos municipais (base perene para editais municipais): https://questaodiaria.com.br/raciocinio-logico-concursos-municipais/simulados-finais/ · À venda: R$ 14,90, checkout https://pay.hotmart.com/F109039782X?checkoutMode=10
-- Simulado final de Informática para concursos (base perene para concursos): https://questaodiaria.com.br/informatica-concursos/simulados-finais/ · À venda: R$ 14,90, checkout https://pay.hotmart.com/V109039888U?checkoutMode=10
-- Simulado final de Lei nº 8.112/1990 — Regime Jurídico dos Servidores Federais (base perene para concursos federais): https://questaodiaria.com.br/lei-8112-concursos/simulados-finais/ · À venda: R$ 14,90, checkout https://pay.hotmart.com/Q109040076Q?checkoutMode=10
-- Simulado final de Improbidade Administrativa — Lei nº 8.429/1992 (base perene para concursos): https://questaodiaria.com.br/improbidade-administrativa-concursos/simulados-finais/ · À venda: R$ 14,90, checkout https://pay.hotmart.com/E109040243I?checkoutMode=10
-- Simulado final de LGPD para concursos — Lei nº 13.709/2018 (base perene para concursos): https://questaodiaria.com.br/lgpd-concursos/simulados-finais/ · À venda: R$ 14,90, checkout https://pay.hotmart.com/E109040356S?checkoutMode=10
-- Simulado final de Lei Maria da Penha para concursos — Lei nº 11.340/2006 (base perene para concursos): https://questaodiaria.com.br/maria-da-penha-concursos/simulados-finais/ · À venda: R$ 14,90, checkout https://pay.hotmart.com/S109040426G?checkoutMode=10
+- Simulado final de Informática para concursos (base perene para concursos): https://questaodiaria.com.br/informatica-concursos/simulados-finais/ · À venda: R$ 14,90, checkout https://pay.hotmart.com/V109039888U?checkoutMode=10&off=rn9ts4ys
+- Simulado final de Lei nº 8.112/1990 — Regime Jurídico dos Servidores Federais (base perene para concursos federais): https://questaodiaria.com.br/lei-8112-concursos/simulados-finais/ · À venda: R$ 14,90, checkout https://pay.hotmart.com/Q109040076Q?checkoutMode=10&off=l8el2nth
+- Simulado final de Improbidade Administrativa — Lei nº 8.429/1992 (base perene para concursos): https://questaodiaria.com.br/improbidade-administrativa-concursos/simulados-finais/ · À venda: R$ 14,90, checkout https://pay.hotmart.com/E109040243I?checkoutMode=10&off=1j4j5qg0
+- Simulado final de LGPD para concursos — Lei nº 13.709/2018 (base perene para concursos): https://questaodiaria.com.br/lgpd-concursos/simulados-finais/ · À venda: R$ 14,90, checkout https://pay.hotmart.com/E109040356S?checkoutMode=10&off=0y5vgw0f
+- Simulado final de Lei Maria da Penha para concursos — Lei nº 11.340/2006 (base perene para concursos): https://questaodiaria.com.br/maria-da-penha-concursos/simulados-finais/ · À venda: R$ 14,90, checkout https://pay.hotmart.com/S109040426G?checkoutMode=10&off=x3wpoc8k
 
 ## Pacotes novos com página de distribuição (adicionados em 2026-12-16)
 

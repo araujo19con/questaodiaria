@@ -7,13 +7,16 @@
 <meta name="description" content="Página não encontrada.">
 <link rel="canonical" href="https://questaodiaria.com.br/404.html">
 <meta name="robots" content="noindex">
-<script>/*trafego-404-20261222*/
-(function(){var p=location.pathname;
+<script>/*trafego-404-20261222+trafego-404-20261225-amp*/
+(function(){var p=location.pathname,q=location.search;
 var alias={"/bncc/":"/bncc-na-pratica-concursos-educacao/","/mei-irpf/":"/mei-irpf-questoes-comentadas/","/direito-administrativo/":"/direito-administrativo-concursos/","/psp-gnr/":"/pt-pt/psp-gnr/","/nacionalidade-espanhola/":"/es/ccse/"};
+/* '&' colado no caminho (Google Alerts/Discover sem '?'): separa a query */
+var i=p.indexOf("&");
+if(i>0){q="?"+p.slice(i+1).replace(/^\/+/, "")+(q?"&"+q.slice(1):"");p=p.slice(0,i);if(p.slice(-1)!=="/")p+="/";}
 var alvo=null;
 if(p.indexOf("/questaodiaria/")===0 && p.indexOf("/questaodiaria/assets/")!==0){alvo="/"+p.slice(15);}
-else if(alias[p]){alvo=alias[p];}
-if(alvo && alvo!==p){location.replace(alvo+location.search+location.hash);}
+else{var k=p.replace(/\.html$/,"");if(k.slice(-1)!=="/")k+="/";if(alias[k])alvo=alias[k];else if(i>0)alvo=p;}
+if(alvo && (alvo!==location.pathname||q!==location.search)){location.replace(alvo+q+location.hash);}
 })();
 </script>
 

@@ -55,14 +55,14 @@ DESCRIPTION:Prova: 10/01/2027 (1ª fase, data provável)\nBanca: FGV\n10 questõ
 URL:https://araujo19con.github.io/questaodiaria/etica-oab/
 END:VEVENT
 BEGIN:VEVENT
-UID:camara-petrolina-2027-01-17@araujo19con.github.io
-DTSTAMP:20261217T022000Z
-DTSTART;VALUE=DATE:20270117
-DTEND;VALUE=DATE:20270118
-SUMMARY:Prova — Câmara Municipal de Petrolina/PE
-LOCATION:Petrolina/PE
-DESCRIPTION:Prova: 17/01/2027\nBanca: IDECAN\n10 questões grátis de legislação específica.\nConfira o edital e as retificações da banca.\nhttps://araujo19con.github.io/questaodiaria/camara-petrolina/
-URL:https://araujo19con.github.io/questaodiaria/camara-petrolina/
+UID:petrolandia-pe-educacao-2027-2027-01-15@araujo19con.github.io
+DTSTAMP:20261226T045500Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Prova — Professor de Petrolândia/PE
+LOCATION:Petrolândia/PE
+DESCRIPTION:Prova: 15/01/2027\nBanca: IGEDUC\namostra grátis.\nConfira o edital e as retificações da banca.\nhttps://araujo19con.github.io/questaodiaria/petrolandia-pe-educacao-2027/
+URL:https://araujo19con.github.io/questaodiaria/petrolandia-pe-educacao-2027/
 END:VEVENT
 BEGIN:VEVENT
 UID:camara-pires-do-rio-2027-01-17@araujo19con.github.io
@@ -272,6 +272,16 @@ SUMMARY:Prova — GCM Balneário Camboriú/SC
 LOCATION:Balneário Camboriú/SC
 DESCRIPTION:Prova: 28/02/2027\nBanca: FURB\nresumo grátis de legislação específica.\nConfira o edital e as retificações da banca.\nhttps://araujo19con.github.io/questaodiaria/gcm-balneario-camboriu/
 URL:https://araujo19con.github.io/questaodiaria/gcm-balneario-camboriu/
+END:VEVENT
+BEGIN:VEVENT
+UID:camara-petrolina-2027-02-28@araujo19con.github.io
+DTSTAMP:20261226T045500Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:Prova — Câmara Municipal de Petrolina/PE
+LOCATION:Petrolina/PE
+DESCRIPTION:Prova: 28/02/2027\nBanca: IDECAN\n10 questões grátis de legislação específica.\nConfira o edital e as retificações da banca.\nhttps://araujo19con.github.io/questaodiaria/camara-petrolina/
+URL:https://araujo19con.github.io/questaodiaria/camara-petrolina/
 END:VEVENT
 BEGIN:VEVENT
 UID:pc-pe-legislacao-estadual-2027-03-07@araujo19con.github.io

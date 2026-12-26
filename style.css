@@ -225,3 +225,5 @@ p { margin: 0 0 1rem; }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .card { transition: none; } }
 @media print { .top, .sticky-buy, .foot, .cta-row, .pbox { display: none; } .gab-body { display: block; } }
+.hero .byline-aeo { color: #dbe7f3; }
+.hero .byline-aeo a { color: #fff; }

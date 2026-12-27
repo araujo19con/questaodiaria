@@ -158,3 +158,70 @@
   window.__qdAplicarSck = aplicar;
   window.__qdEvento = evento;
 })();
+
+/* Barra de compra no celular (escala-26-12). So aparece em pagina pt-BR que vende
+   o proprio material e ainda nao tem barra (.sticky-buy ou #oferta-barra). Copia o
+   primeiro botao de compra da pagina: mesmo preco, cupom e checkout; sck + "_barra".
+   Pagina de prova passada so tem o modulo base (I108862802D) e fica sem barra. */
+(function () {
+  'use strict';
+  var FORA = /^\/(questaodiaria\/)?($|index\.html|bancas|questoes-banca|guardas-municipais\/|camaras-municipais|planilhas|trilha-|tribunais|policia-militar\/|alepa|temas|calendario|advogados|posts-para-advogados|us\/|en\/|es\/|pt\/|pt-pt\/|d\/)/;
+  function visivel(e) { return !!(e.offsetWidth || e.offsetHeight); }
+  function montar() {
+    var path = location.pathname;
+    if (FORA.test(path) || document.documentElement.lang !== 'pt-BR') return;
+    if (document.querySelector('.sticky-buy, #oferta-barra, .qd-barra')) return;
+    var simulados = path.indexOf('simulado') >= 0;
+    var federal = path.indexOf('/legislacao-federal') >= 0;
+    var links = [].filter.call(document.querySelectorAll('a[href*="pay.hotmart.com/"]'), function (a) {
+      if (!visivel(a)) return false;
+      if (!federal && a.href.indexOf('I108862802D') >= 0) return false;
+      return simulados || !/simulado|flashcard|compre junto/i.test(a.textContent);
+    });
+    var base = links[0];
+    if (simulados) base = links.filter(function (a) { return /simulado/i.test(a.textContent + a.href); })[0] || base;
+    var preco = base && base.textContent.replace(/\u00a0/g, ' ').match(/R\$ ?\d+,\d\d/);
+    if (!preco) return;
+    var u;
+    try { u = new URL(base.href); } catch (e) { return; }
+    ['sck', 'src'].forEach(function (k) {
+      var v = u.searchParams.get(k);
+      if (v) u.searchParams.set(k, v + (k === 'sck' ? '_barra' : '-barra'));
+    });
+    var css = document.createElement('style');
+    css.textContent = '.qd-barra{display:none}@media screen and (max-width:719px){' +
+      '.qd-barra{position:fixed;left:0;right:0;bottom:0;z-index:20;display:flex;align-items:center;justify-content:space-between;gap:12px;' +
+      'padding:8px 16px calc(8px + env(safe-area-inset-bottom));background:rgba(7,42,77,.97);color:#fff;font:800 1.05rem/1.2 system-ui,sans-serif;box-shadow:0 -4px 16px rgba(0,0,0,.18)}' +
+      '.qd-barra[hidden]{display:none}.qd-barra a{background:#FFC107;color:#14202e;border-radius:10px;padding:12px 20px;text-decoration:none;font-weight:800}' +
+      'body.qd-com-barra{padding-bottom:72px}}';
+    document.head.appendChild(css);
+    var barra = document.createElement('div');
+    barra.className = 'qd-barra';
+    barra.setAttribute('data-qd', 'escala-26-12');
+    var rotulo = document.createElement('span');
+    rotulo.textContent = preco[0] + (path.indexOf('planilha') >= 0 ? '' : ' · PDF');
+    var a = document.createElement('a');
+    a.href = u.toString();
+    a.target = '_blank';
+    a.rel = 'nofollow noopener';
+    if (base.getAttribute('data-cupom')) a.setAttribute('data-cupom', base.getAttribute('data-cupom'));
+    a.textContent = 'Comprar';
+    barra.appendChild(rotulo);
+    barra.appendChild(a);
+    document.body.appendChild(barra);
+    document.body.classList.add('qd-com-barra');
+    if (!window.IntersectionObserver) return;
+    var naTela = [];                         // some enquanto um botao de compra da pagina esta visivel
+    var obs = new IntersectionObserver(function (es) {
+      es.forEach(function (e) {
+        var i = naTela.indexOf(e.target);
+        if (e.isIntersecting && i < 0) naTela.push(e.target);
+        if (!e.isIntersecting && i >= 0) naTela.splice(i, 1);
+      });
+      barra.hidden = naTela.length > 0;
+    });
+    links.forEach(function (l) { obs.observe(l); });
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', montar);
+  else montar();
+})();

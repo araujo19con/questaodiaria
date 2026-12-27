@@ -232,3 +232,7 @@ p { margin: 0 0 1rem; }
 /* escala-26-12: link de texto sobre o topo azul-escuro (antes saia azul no azul) */
 .hero a:not(.btn) { color: #fff; }
 .hero section:not(.resposta-rapida) a:not(.btn), .hero .qd-links-contexto a:not(.btn), .hero [style*="background"] a:not(.btn) { color: #0b3d6e; }
+/* legibilidade-27-12: caixas claras dentro do topo azul-escuro herdavam o texto branco */
+.hero :is(.band, .qd-conversao-topo, .qd-links-contexto, .qd-resposta-rapida, .resposta-rapida, [data-qd="reta-final-27-12"]),
+.hero :is(.band, .qd-conversao-topo, .qd-resposta-rapida, .resposta-rapida) :is(p, li, h2, h3, details, summary) { color: #1a2633; }
+.hero .offer a:not(.btn) { color: #0b3d6e; }

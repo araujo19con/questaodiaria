@@ -225,3 +225,39 @@
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', montar);
   else montar();
 })();
+
+/* Botao "Mandar no grupo" (distribuicao-27-12): paginas pt-BR de simulado, questoes,
+   edital, conteudo, data de prova e calendario. Abre o WhatsApp do visitante com o
+   titulo e o link da pagina; a visita que volta chega como utm_source=whatsapp
+   (sck wa_...). Evento: clique-enviar@<pathname>. Para desligar, apagar este bloco. */
+(function () {
+  'use strict';
+  var ONDE = /simulado|questoes|edital|conteudo|o-que-cai|data-da-prova|calendario/;
+  var FORA = /amostra|resumo-gratis|\/(us|en|es|pt|pt-pt|d|advogados|posts-para-advogados)\//;
+  function montar() {
+    var path = location.pathname;
+    if (!ONDE.test(path) || FORA.test(path) || document.documentElement.lang !== 'pt-BR') return;
+    var main = document.querySelector('main');
+    var h1 = document.querySelector('h1');
+    if (!main || !h1 || document.querySelector('.qd-enviar, a[href^="https://wa.me/?text="]')) return;
+    var url = 'https://questaodiaria.com.br' + path.replace(/index\.html$/, '') +
+      '?utm_source=whatsapp&utm_medium=organico&utm_campaign=botao-enviar';
+    var caixa = document.createElement('p');
+    caixa.className = 'qd-enviar';
+    caixa.style.cssText = 'margin:28px 0;text-align:center';
+    var a = document.createElement('a');
+    a.href = 'https://wa.me/?text=' + encodeURIComponent(h1.textContent.trim() + '\n' + url);
+    a.target = '_blank';
+    a.rel = 'nofollow noopener';
+    a.textContent = 'Mandar esta página no grupo do WhatsApp';
+    a.style.cssText = 'display:inline-block;padding:12px 20px;border:2px solid #128C4B;border-radius:10px;' +
+      'color:#0b6b39;background:#fff;font-weight:700;text-decoration:none';
+    a.addEventListener('click', function () {
+      if (window.__qdEvento) window.__qdEvento('clique-enviar@' + path, 'Clique Enviar no grupo');
+    });
+    caixa.appendChild(a);
+    main.appendChild(caixa);
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', montar);
+  else montar();
+})();

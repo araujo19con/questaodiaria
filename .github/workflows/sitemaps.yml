@@ -1,0 +1,50 @@
+name: Sitemaps e IndexNow
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+
+concurrency:
+  group: sitemaps
+  cancel-in-progress: false
+
+jobs:
+  sitemaps:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - name: Refazer e validar os sitemaps
+        env:
+          ANTES: ${{ github.event.before }}
+        run: |
+          if git cat-file -e "$ANTES^{commit}" 2>/dev/null; then
+            python3 scripts/sitemaps.py --desde "$ANTES"
+          else
+            python3 scripts/sitemaps.py
+          fi
+      - name: Publicar o que mudou
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if git diff --quiet -- 'sitemap*.xml'; then exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -qm "Sitemaps atualizados automaticamente" -- 'sitemap*.xml'
+          git pull -q --rebase --autostash origin main
+          git push -q origin HEAD:main
+          # commit feito pelo GITHUB_TOKEN nao dispara o GitHub Pages sozinho
+          gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds" || echo "::warning::nao consegui pedir o build do Pages"
+      - name: Avisar o IndexNow
+        run: |
+          if [ -s .indexnow-urls ]; then
+            sleep 120
+            python3 scripts/sitemaps.py --indexnow
+          fi

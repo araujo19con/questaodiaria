@@ -157,11 +157,11 @@ END:VEVENT
 BEGIN:VEVENT
 UID:gcm-angra-dos-reis-2027-01-24@araujo19con.github.io
 DTSTAMP:20261217T022000Z
-DTSTART;VALUE=DATE:20270124
-DTEND;VALUE=DATE:20270125
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
 SUMMARY:Prova — Guarda Civil Municipal de Angra dos Reis/RJ
 LOCATION:Angra dos Reis/RJ
-DESCRIPTION:Prova: 24/01/2027\nBanca: IDIB\namostra em PDF de legislação específica.\nConfira o edital e as retificações da banca.\nhttps://araujo19con.github.io/questaodiaria/gcm-angra-dos-reis/
+DESCRIPTION:Prova: 31/01/2027\nBanca: IDIB\namostra em PDF de legislação específica.\nConfira o edital e as retificações da banca.\nhttps://araujo19con.github.io/questaodiaria/gcm-angra-dos-reis/
 URL:https://araujo19con.github.io/questaodiaria/gcm-angra-dos-reis/
 END:VEVENT
 BEGIN:VEVENT

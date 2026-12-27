@@ -1302,7 +1302,7 @@ Seção gerada a partir do índice completo: toda página do site que ainda não
 - [OAB 48º (FGV) — as 9 matérias de 2 questões](https://questaodiaria.com.br/oab-48-materias-2-questoes/): 1ª fase em 10/01/2027, Consumidor/ECA/Ambiental/Eleitoral/Previdenciário/Financeiro/Internacional/Direitos Humanos/Filosofia somam 18 das 80 questões, 54 questões comentadas, R$ 23,92 com RETAFINAL20 até 10/01/2027, amostra grátis.
 - [O que cai na prova de guarda municipal 2027](https://questaodiaria.com.br/guardas-municipais/o-que-cai-na-prova/): não há programa nacional único; núcleo comum é a Lei 13.022/2014 e o restante é lei do município (Salvador 17/01, Santana 17/01, Marabá 24/01, Angra 31/01, Campinas 21/03/2027), com treino por concurso.
 
-### seedf (15)
+### seedf (16)
 - [Concurso SEEDF 2027: inscrição, provas, vagas e leis](https://questaodiaria.com.br/seedf/): Concurso SEEDF 2027 (Quadrix): inscrições de 26/01 a 08/03, taxa de R$ 80 a R$ 190, provas em 16/05 e 06/06, vagas e legislação cobrada.
 - [Inscrição e taxa do concurso SEEDF 2027: prazo e isenção](https://questaodiaria.com.br/seedf/inscricao-e-taxa-concurso-seedf/): Inscrição SEEDF 2027 de 26/01 a 08/03, com pagamento até 09/03. Taxas de R$ 80, R$ 100 e R$ 190. Isenção só em 07 e 08/01.
 - [Data da prova da SEEDF 2027 e banca Quadrix](https://questaodiaria.com.br/seedf/data-e-banca-da-prova-seedf/): Prova da SEEDF: 16/05/2027 para professor e orientador, 06/06/2027 para analista e gestor. Banca Quadrix, 120 itens de Certo ou Errado.
@@ -1317,4 +1317,5 @@ Seção gerada a partir do índice completo: toda página do site que ainda não
 - [Lei 4.751/2012 do DF: gestão democrática e novo mandato](https://questaodiaria.com.br/seedf/lei-4751-2012-gestao-democratica/): Lei 4.751/2012 do DF: o mandato do conselheiro escolar voltou a 4 anos em 2026. Veja órgãos colegiados, votos, prazos e itens.
 - [Lei 5.106/2013 do DF: carreira de Analista e Gestor](https://questaodiaria.com.br/seedf/lei-5106-2013-politicas-publicas-gestao-educacional/): Lei 5.106/2013 do DF: novo nome da carreira, escolaridade, jornada do Monitor, remoção anual e progressão, com artigos e itens.
 - [Resolução CEDF 2/2023: resumo para a SEEDF 2027](https://questaodiaria.com.br/seedf/resolucao-cedf-2-2023/): Resolução CEDF 2/2023: carga horária, frequência de 75%, avaliação, conselho de classe e regimento escolar, com artigos e itens.
-- [Questões da SEEDF grátis: 15 itens de legislação do DF](https://questaodiaria.com.br/seedf/questoes-gratis-legislacao-seedf/): 15 itens grátis de Certo ou Errado de legislação do DF para a SEEDF 2027, com gabarito comentado e o artigo de cada resposta.
+- [Questões da SEEDF grátis: 15 itens de legislação](https://questaodiaria.com.br/seedf/questoes-gratis-legislacao-seedf/): 15 itens grátis de Certo ou Errado de leis do DF e federais para a SEEDF 2027, com gabarito comentado e o artigo de cada resposta.
+- [Lei Maria da Penha na SEEDF 2027: o que mudou em 2026](https://questaodiaria.com.br/seedf/lei-maria-da-penha-concurso-seedf/): Lei Maria da Penha para a SEEDF 2027: violência vicária, monitoração eletrônica, prazo de 12 meses, matrícula na escola e itens comentados.

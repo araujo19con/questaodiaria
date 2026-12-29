@@ -244,13 +244,13 @@ DESCRIPTION:Prova: 28/02/2027\nBanca: Instituto ACCESS\n10 questões grátis de 
 URL:https://araujo19con.github.io/questaodiaria/camara-cachoeiro-de-itapemirim/
 END:VEVENT
 BEGIN:VEVENT
-UID:camara-santa-rita-do-sapucai-2027-02-28@araujo19con.github.io
+UID:camara-santa-rita-do-sapucai-2027-04-25@araujo19con.github.io
 DTSTAMP:20261217T022000Z
-DTSTART;VALUE=DATE:20270228
-DTEND;VALUE=DATE:20270301
+DTSTART;VALUE=DATE:20270425
+DTEND;VALUE=DATE:20270426
 SUMMARY:Prova — Câmara Municipal de Santa Rita do Sapucaí/MG
 LOCATION:Santa Rita do Sapucaí/MG
-DESCRIPTION:Prova: 28/02/2027\nConfira o edital e as retificações da banca.\nhttps://araujo19con.github.io/questaodiaria/camara-santa-rita-do-sapucai/
+DESCRIPTION:Prova: 25/04/2027\nConfira o edital e as retificações da banca.\nhttps://araujo19con.github.io/questaodiaria/camara-santa-rita-do-sapucai/
 URL:https://araujo19con.github.io/questaodiaria/camara-santa-rita-do-sapucai/
 END:VEVENT
 BEGIN:VEVENT

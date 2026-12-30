@@ -274,13 +274,13 @@ DESCRIPTION:Prova: 28/02/2027\nBanca: FURB\nresumo grátis de legislação espec
 URL:https://araujo19con.github.io/questaodiaria/gcm-balneario-camboriu/
 END:VEVENT
 BEGIN:VEVENT
-UID:camara-petrolina-2027-02-28@araujo19con.github.io
+UID:camara-petrolina-2027-03-14@araujo19con.github.io
 DTSTAMP:20261226T045500Z
-DTSTART;VALUE=DATE:20270228
-DTEND;VALUE=DATE:20270301
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
 SUMMARY:Prova — Câmara Municipal de Petrolina/PE
 LOCATION:Petrolina/PE
-DESCRIPTION:Prova: 28/02/2027\nBanca: IDECAN\n10 questões grátis de legislação específica.\nConfira o edital e as retificações da banca.\nhttps://araujo19con.github.io/questaodiaria/camara-petrolina/
+DESCRIPTION:Prova: 14/03/2027\nBanca: IDECAN\n10 questões grátis de legislação específica.\nConfira o edital e as retificações da banca.\nhttps://araujo19con.github.io/questaodiaria/camara-petrolina/
 URL:https://araujo19con.github.io/questaodiaria/camara-petrolina/
 END:VEVENT
 BEGIN:VEVENT

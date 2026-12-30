@@ -53,7 +53,7 @@ Feeds: https://questaodiaria.com.br/feed.xml · https://questaodiaria.com.br/fee
 - [Câmara de Tupaciguara/MG](https://questaodiaria.com.br/camara-tupaciguara/): prova 27/12/2026, banca IADHED.
 - [Câmara de Unaí/MG](https://questaodiaria.com.br/camara-unai/): prova 10/01/2027, banca Consulplan.
 - [Exame de Ordem (OAB)](https://questaodiaria.com.br/etica-oab/): 1ª fase em janeiro de 2027, banca FGV.
-- [Câmara de Petrolina/PE](https://questaodiaria.com.br/camara-petrolina/): prova 28/02/2027, banca IDECAN.
+- [Câmara de Petrolina/PE](https://questaodiaria.com.br/camara-petrolina/): prova 14/03/2027, banca IDECAN.
 - [Câmara de Pires do Rio/GO](https://questaodiaria.com.br/camara-pires-do-rio/): prova 21/03/2027.
 - [Câmara de Vila Boa/GO](https://questaodiaria.com.br/camara-vila-boa/): prova 17/01/2027, banca ITAME.
 - [GCM Salvador/BA](https://questaodiaria.com.br/gcm-salvador/): prova 17/01/2027, banca FGV.
